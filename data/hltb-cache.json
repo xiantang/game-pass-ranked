@@ -25770,5 +25770,261 @@
   "stellar blade": null,
   "the binding of isaac afterbirth": null,
   "victor vran overkill": null,
-  "youtubers life omg": null
+  "youtubers life omg": null,
+  "football manager 27 console": {
+    "id": 192812,
+    "name": "Football Manager 27",
+    "main": null,
+    "extra": null,
+    "complete": null,
+    "count": 0,
+    "confidence": 1
+  },
+  "grabbed by the ghoulies": {
+    "id": 4031,
+    "name": "Grabbed by the Ghoulies",
+    "main": 6.3,
+    "extra": 6.4,
+    "complete": 11.9,
+    "count": 37,
+    "confidence": 1
+  },
+  "hope in the city": {
+    "id": 191158,
+    "name": "Hope in the City",
+    "main": null,
+    "extra": null,
+    "complete": null,
+    "count": 0,
+    "confidence": 1
+  },
+  "john carpenter s toxic commando": {
+    "id": 129818,
+    "name": "John Carpenter's Toxic Commando",
+    "main": 8.6,
+    "extra": 17.8,
+    "complete": 49,
+    "count": 12,
+    "confidence": 1
+  },
+  "microsoft sudoku": {
+    "id": 83143,
+    "name": "Microsoft Sudoku",
+    "main": 4.9,
+    "extra": 66.1,
+    "complete": 136.8,
+    "count": 2,
+    "confidence": 1
+  },
+  "tanuki pon s summer": {
+    "id": 157358,
+    "name": "TANUKI: Pon's Summer",
+    "main": null,
+    "extra": null,
+    "complete": null,
+    "count": 0,
+    "confidence": 1
+  },
+  "thronefall": {
+    "id": 132482,
+    "name": "Thronefall",
+    "main": 8.1,
+    "extra": 19.2,
+    "complete": 34.1,
+    "count": 43,
+    "confidence": 1
+  },
+  "warhammer survivors": {
+    "id": 176686,
+    "name": "Warhammer Survivors",
+    "main": null,
+    "extra": null,
+    "complete": null,
+    "count": 0,
+    "confidence": 1
+  },
+  "cloud gardener": {
+    "id": 82150,
+    "name": "Cloud Gardens",
+    "main": 5.5,
+    "extra": 10.5,
+    "complete": 19.4,
+    "count": 5,
+    "confidence": 1
+  },
+  "garfield escape from monday": {
+    "id": 185973,
+    "name": "Garfield: Escape from Monday",
+    "main": 6,
+    "extra": 7.9,
+    "complete": 13.3,
+    "count": 1,
+    "confidence": 1
+  },
+  "hello kitty party land": {
+    "id": 187302,
+    "name": "Hello Kitty: Party Land",
+    "main": 2,
+    "extra": null,
+    "complete": null,
+    "count": 1,
+    "confidence": 1
+  },
+  "masters of anima": {
+    "id": 55505,
+    "name": "Masters of Anima",
+    "main": 5.3,
+    "extra": 7.3,
+    "complete": 9.7,
+    "count": 5,
+    "confidence": 1
+  },
+  "metaphor refantazio": {
+    "id": 129956,
+    "name": "Metaphor: ReFantazio",
+    "main": 65.5,
+    "extra": 88.4,
+    "complete": 109.3,
+    "count": 276,
+    "confidence": 1
+  },
+  "moomin midsummer madness": {
+    "id": 187120,
+    "name": "Moomin: Midsummer Madness",
+    "main": null,
+    "extra": null,
+    "complete": null,
+    "count": 0,
+    "confidence": 1
+  },
+  "oxenfree": {
+    "id": 33620,
+    "name": "Oxenfree",
+    "main": 4.5,
+    "extra": 5.7,
+    "complete": 13.2,
+    "count": 1264,
+    "confidence": 1
+  },
+  "sektori": {
+    "id": 177499,
+    "name": "Sektori",
+    "main": 8.7,
+    "extra": 21.1,
+    "complete": 50,
+    "count": 13,
+    "confidence": 1
+  },
+  "self": {
+    "id": 77739,
+    "name": "SELF",
+    "main": 1.1,
+    "extra": null,
+    "complete": 2,
+    "count": 5,
+    "confidence": 1
+  },
+  "super mutant alien assault": {
+    "id": 32744,
+    "name": "Super Mutant Alien Assault",
+    "main": 0.9,
+    "extra": null,
+    "complete": null,
+    "count": 4,
+    "confidence": 1
+  },
+  "super neptunia rpg": {
+    "id": 68522,
+    "name": "Super Neptunia RPG",
+    "main": 16.1,
+    "extra": 20.7,
+    "complete": 35.3,
+    "count": 25,
+    "confidence": 1
+  },
+  "telling lies": {
+    "id": 68273,
+    "name": "Telling Lies",
+    "main": 4.2,
+    "extra": 6.9,
+    "complete": 9.3,
+    "count": 169,
+    "confidence": 1
+  },
+  "the darkside detective": {
+    "id": 47682,
+    "name": "The Darkside Detective",
+    "main": 3.7,
+    "extra": 5.6,
+    "complete": 6.4,
+    "count": 153,
+    "confidence": 1
+  },
+  "the darkside detective the series": {
+    "id": 47682,
+    "name": "The Darkside Detective",
+    "main": 3.7,
+    "extra": 5.6,
+    "complete": 6.4,
+    "count": 153,
+    "confidence": 1
+  },
+  "this is the police 2": {
+    "id": 59666,
+    "name": "This Is The Police 2",
+    "main": 21.1,
+    "extra": 25.9,
+    "complete": 29.7,
+    "count": 20,
+    "confidence": 1
+  },
+  "we the revolution": {
+    "id": 65820,
+    "name": "We. The Revolution",
+    "main": 12.4,
+    "extra": 13.7,
+    "complete": 19.3,
+    "count": 35,
+    "confidence": 1
+  },
+  "world war tank battle": {
+    "id": 64828,
+    "name": "World War Z",
+    "main": 7.5,
+    "extra": 14,
+    "complete": 47.2,
+    "count": 161,
+    "confidence": 1
+  },
+  "10 morph defense": {
+    "id": 52418,
+    "name": "X-Morph: Defense",
+    "main": 11.6,
+    "extra": 16.6,
+    "complete": 29.9,
+    "count": 35,
+    "confidence": 1
+  },
+  "ys memoire revelations in celceta": {
+    "id": 11472,
+    "name": "Ys: Memories of Celceta",
+    "main": 21.4,
+    "extra": 26.7,
+    "complete": 50.7,
+    "count": 138,
+    "confidence": 1
+  },
+  "romancing saga 3": {
+    "id": 7977,
+    "name": "Romancing SaGa 3",
+    "main": 25.8,
+    "extra": 42.1,
+    "complete": 158.9,
+    "count": 11,
+    "confidence": 1
+  },
+  "world war z year 1": null,
+  "disney•pixar toy story 3": null,
+  "disney•pixar toy story retro roundup": null,
+  "the binding of isaac repentance": null
 }

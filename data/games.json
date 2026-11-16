@@ -1,10 +1,10 @@
 {
   "service": "xgp",
   "market": "SG",
-  "fetchedAt": "2026-11-09T09:02:20.015Z",
-  "scoredAt": "2026-11-09T09:02:21.435Z",
-  "total": 806,
-  "scored": 676,
+  "fetchedAt": "2026-11-16T08:57:55.765Z",
+  "scoredAt": "2026-11-16T08:57:57.679Z",
+  "total": 812,
+  "scored": 680,
   "games": [
     {
       "productId": "9NPDN9R45JX4",
@@ -87,7 +87,7 @@
     {
       "productId": "9NNM7PKZN3JF",
       "playAnywhere": false,
-      "title": "9 Kings (Game Preview)",
+      "title": "9 Kings",
       "developer": "Sad Socket",
       "publisher": "Hooded Horse",
       "shortDescription": "A fast-paced roguelike kingdom builder. Grow your empire and fight massive battles against powerful rival kings. Break the game with thousands of insane builds to become the King of Kings.",
@@ -96,10 +96,10 @@
         "Role playing",
         "Card & board"
       ],
-      "releaseDate": "2025-08-14T13:00:00.0000000Z",
-      "image": "https://store-images.s-microsoft.com/image/apps.35509.13735777332261166.046c4476-2fdb-4636-af17-eba2edfec19a.b42db9c9-6f64-4b73-87f2-50f1121929ce",
+      "releaseDate": "2026-11-12T13:00:00.0000000Z",
+      "image": "https://store-images.s-microsoft.com/image/apps.59638.13735777332261166.ccc1adb2-25e3-4d4c-82ac-c5a7a8061a9f.ce3dc6c1-ae4a-4e2d-adfc-a1449dc8667f",
       "storeUrl": "https://www.xbox.com/en-us/games/store/_/9NNM7PKZN3JF",
-      "titleZh": "九王 9 Kings",
+      "titleZh": "九王",
       "shortDescriptionZh": "一款快节奏的王国建造类Roguelike游戏，数百张独特卡牌，数千种疯狂构筑，突破游戏规则……与九王史诗对决、赢得战斗、扩展帝国，成就众王之王！",
       "platforms": [
         "pc"
@@ -1351,7 +1351,7 @@
       "shortDescription": "An epic story of family, vengeance and conspiracy set in the pristine, yet brutal, backdrop of a Renaissance Italy. \n",
       "categories": [
         "Action & adventure",
-        "Role playing"
+        "Classics"
       ],
       "releaseDate": "2010-03-01T00:00:00.0000000Z",
       "image": "https://store-images.s-microsoft.com/image/apps.59152.13751698123876051.fbe31682-3a2b-47ef-81cd-f2d61eb7eccd.67d94a70-f098-406f-a757-bae7f5255ea5",
@@ -1392,7 +1392,7 @@
       "shortDescription": "Live and breathe as Ezio, a legendary Master Assassin, in his enduring struggle against the powerful Templar Order. He must journey into Italy’s greatest city, Rome, center of power, greed and corruption to strike at the heart of the enemy.",
       "categories": [
         "Action & adventure",
-        "Role playing"
+        "Classics"
       ],
       "releaseDate": "2011-03-17T00:00:00.0000000Z",
       "image": "https://store-images.s-microsoft.com/image/apps.2419.14182493191097406.7e77106d-bcfc-475c-afe3-bd8477990762.d6955c36-8647-49db-8a51-b905e3c817d2",
@@ -1652,7 +1652,8 @@
       "publisher": "Ubisoft",
       "shortDescription": "In this action-adventure game, set sail for Ancient Greece to alter its fate. Fight in visceral battles on land and sea, shape your destiny from outcast to legend, and uncover secrets of your past.",
       "categories": [
-        "Action & adventure"
+        "Action & adventure",
+        "Role playing"
       ],
       "releaseDate": "2018-10-05T00:00:00.0000000Z",
       "image": "https://store-images.s-microsoft.com/image/apps.51903.71972716530068101.ccdcadf1-1d2a-49f2-9c37-0b0a27e5a53c.08e06d2d-1104-4c80-b879-91facf8348d5",
@@ -1771,8 +1772,7 @@
       "shortDescription": "Ezio Auditore walks in the footsteps of the legendary mentor Altair, on a dangerous journey of discovery and revelation.",
       "categories": [
         "Action & adventure",
-        "Classics",
-        "Role playing"
+        "Classics"
       ],
       "releaseDate": "2011-12-01T00:00:00.0000000Z",
       "image": "https://store-images.s-microsoft.com/image/apps.38310.13875414365680118.dc1c62ca-becf-4817-a707-13cb603d2f0b.a24e17fd-0005-4b48-9be3-ccc6ed074e41",
@@ -2406,7 +2406,8 @@
       "publisher": "Ubisoft",
       "shortDescription": "Make history as the legendary Master Assassin, Ezio Auditore da Firenze, in this compelling collection including Assassin’s Creed 2, Assassin’s Creed Brotherhood and Assassin’s Creed Revelations acclaimed single-player campaigns plus all DLCs, with enhanced graphics. Also enjoy two short movies, Assassin’s Creed Lineage® and Assassin’s Creed Embers™  for the complete Ezio experience.\r\nDoes not include multiplayer content.",
       "categories": [
-        "Action & adventure"
+        "Action & adventure",
+        "Classics"
       ],
       "releaseDate": "2016-11-17T00:00:00.0000000Z",
       "image": "https://store-images.s-microsoft.com/image/apps.38337.69011092827716296.e9190db7-6f4c-478c-8555-3edad4336a39.c312dbb9-bd59-403b-9161-3d058274b782",
@@ -11042,95 +11043,12 @@
       }
     },
     {
-      "productId": "9PD0Z90216RJ",
-      "playAnywhere": false,
-      "title": "Football Manager 26",
-      "developer": "Sports Interactive",
-      "publisher": "SEGA",
-      "shortDescription": "Step into the dugout and experience the future of football management.  ",
-      "categories": [
-        "Simulation",
-        "Sports"
-      ],
-      "releaseDate": "2025-11-04T16:00:00.0000000Z",
-      "image": "https://store-images.s-microsoft.com/image/apps.16795.14159410862978133.08a7ac44-5c17-4c0d-a8d6-c3e247e74fcb.a9467371-4bb3-44ec-b989-4ed9a79314e9",
-      "storeUrl": "https://www.xbox.com/en-us/games/store/_/9PD0Z90216RJ",
-      "titleZh": "足球经理26",
-      "shortDescriptionZh": "站在替补席前全面体验未来足球经理生涯。",
-      "platforms": [
-        "pc"
-      ],
-      "xboxOne": false,
-      "xboxSeries": false,
-      "metacritic": {
-        "score": 68,
-        "title": "Football Manager 26",
-        "url": "https://www.metacritic.com/game/football-manager-26/",
-        "mustPlay": false,
-        "genres": [
-          "Soccer Management"
-        ],
-        "confidence": 1,
-        "releaseDate": "2025-11-04",
-        "userScore": 2.9,
-        "userReviewCount": 205
-      },
-      "titleZhSource": "store",
-      "playtime": {
-        "main": 125.1,
-        "extra": 241.7,
-        "complete": 298
-      }
-    },
-    {
-      "productId": "9NMNZ4CK59DM",
-      "playAnywhere": true,
-      "title": "Football Manager 26 Console",
-      "developer": "Sports Interactive",
-      "publisher": "SEGA",
-      "shortDescription": "Step into the dugout and experience the future of football management",
-      "categories": [
-        "Simulation",
-        "Sports"
-      ],
-      "releaseDate": "2025-11-04T16:00:00.0000000Z",
-      "image": "https://store-images.s-microsoft.com/image/apps.63033.13754609462095808.6e939a74-099e-490d-b009-02e7105155bd.6e09f097-e938-4a50-85b4-6e14b4800029",
-      "storeUrl": "https://www.xbox.com/en-us/games/store/_/9NMNZ4CK59DM",
-      "titleZh": "足球经理26主机版",
-      "shortDescriptionZh": "亲临教练席，全面体验未来足球经理生涯。",
-      "platforms": [
-        "console",
-        "pc"
-      ],
-      "xboxOne": true,
-      "xboxSeries": true,
-      "metacritic": {
-        "score": 68,
-        "title": "Football Manager 26",
-        "url": "https://www.metacritic.com/game/football-manager-26/",
-        "mustPlay": false,
-        "genres": [
-          "Soccer Management"
-        ],
-        "confidence": 0.821,
-        "releaseDate": "2025-11-04",
-        "userScore": 2.9,
-        "userReviewCount": 205
-      },
-      "titleZhSource": "store",
-      "playtime": {
-        "main": 125.1,
-        "extra": 241.7,
-        "complete": 298
-      }
-    },
-    {
       "productId": "9N4NKMXDZCX6",
       "playAnywhere": false,
       "title": "Football Manager 27",
       "developer": "Sports Interactive",
       "publisher": "SEGA",
-      "shortDescription": "Choose the club. Shape the squad. Set the tactics. Chase the future only you can see. \r\nFM27 is where your footballing beliefs become a reality. Make The Call.",
+      "shortDescription": "Choose the club. Shape the squad. Set the tactics as the manager of the world’s greatest football clubs. FM27 is where footballing beliefs become reality in a living breathing football world that blends strategy with RPG in the ultimate sport simulation game.",
       "categories": [
         "Simulation",
         "Sports"
@@ -11139,7 +11057,7 @@
       "image": "https://store-images.s-microsoft.com/image/apps.47586.13984136076613493.b5146129-a992-4e04-8b43-ffa40460c569.40797f8e-48ea-47e2-aab8-9ea6e13f5a79",
       "storeUrl": "https://www.xbox.com/en-us/games/store/_/9N4NKMXDZCX6",
       "titleZh": "足球经理27",
-      "shortDescriptionZh": "选择球队，塑造阵容，制定战术，追逐愿景中的未来。\r\n在《FM27》中让自己的足球理念成为现实。做出决断。",
+      "shortDescriptionZh": "选择你的俱乐部。打造你的理想阵容。制定专属战术，执掌世界顶级足球俱乐部，开启你的执教生涯。在《FM27》中，你的足球理念将成为现实。置身于一个真实鲜活的足球世界，体验策略与角色扮演元素深度融合的足球模拟游戏，让你的每一个决定都影响球队的未来。",
       "platforms": [
         "pc"
       ],
@@ -11159,6 +11077,44 @@
         "userReviewCount": null
       },
       "titleZhSource": "wikidata",
+      "playtime": null
+    },
+    {
+      "productId": "9N5DDTDLTWCL",
+      "playAnywhere": true,
+      "title": "Football Manager 27 Console",
+      "developer": "Sports Interactive",
+      "publisher": "SEGA",
+      "shortDescription": "Choose the club. Set the tactics. Shape the squad. Make the call.",
+      "categories": [
+        "Simulation",
+        "Sports"
+      ],
+      "releaseDate": "2026-11-10T16:00:00.0000000Z",
+      "image": "https://store-images.s-microsoft.com/image/apps.33382.14035709193149319.c0b48782-5397-43ae-95b7-be2ecd468b49.f531ab0a-2ff2-42b3-9b12-e108b709763d",
+      "storeUrl": "https://www.xbox.com/en-us/games/store/_/9N5DDTDLTWCL",
+      "titleZh": "足球经理27 主机版",
+      "shortDescriptionZh": "践行你的足球理念，看看你会取得怎样的佳绩。游戏将于11月11日起发售。",
+      "platforms": [
+        "console",
+        "pc"
+      ],
+      "xboxOne": false,
+      "xboxSeries": true,
+      "metacritic": {
+        "score": 80,
+        "title": "Football Manager 27",
+        "url": "https://www.metacritic.com/game/football-manager-27/",
+        "mustPlay": false,
+        "genres": [
+          "Soccer Management"
+        ],
+        "confidence": 0.821,
+        "releaseDate": "2026-11-10",
+        "userScore": null,
+        "userReviewCount": null
+      },
+      "titleZhSource": "store",
       "playtime": null
     },
     {
@@ -12471,6 +12427,47 @@
         "main": 7.8,
         "extra": 13.6,
         "complete": 21.6
+      }
+    },
+    {
+      "productId": "BTHC2G28X9H4",
+      "playAnywhere": true,
+      "title": "Grabbed by the Ghoulies™",
+      "developer": "Rare®",
+      "publisher": "Microsoft",
+      "shortDescription": "Xbox 360 hard drive is required to use this item GAME-PLAY ALERT: This game has been fully tested to successfully play on your Xbox 360 console. However, in some cases, you may see some minor irregularities with audio/video for brief periods. For more details, see www.xbox.com/xboxoriginals. Take on the role of Cooper, a kid on a mission to rescue his girlfriend, who has been \"grabbed by the ghoulies.\" Venture through haunted and ominous Ghoulhaven Hall and battle it out with a variety of monst…",
+      "categories": [
+        "Action & adventure"
+      ],
+      "releaseDate": "2009-02-16T00:00:00.0000000Z",
+      "image": "https://store-images.s-microsoft.com/image/apps.59433.70863828853700397.56ab1f4a-a316-4055-8172-52200337d56f.d0e37ded-a86f-4757-9ed4-1f68d310e177",
+      "storeUrl": "https://www.xbox.com/en-us/games/store/_/BTHC2G28X9H4",
+      "titleZh": "鬼屋大冒险",
+      "shortDescriptionZh": "遊戲進行警示：本遊戲已通過完整測試，可在 Xbox 360 主機上順利進行。不過，有時候您可能會在音訊/視訊方面碰到一些小問題。如需詳細資訊，請參閱 www.xbox.com/xboxoriginals。 在遊戲中玩家將化身年輕的 Cooper，任務是營救出被惡鬼抓走的女友。玩家將要冒險通過一個既鬧鬼又令人毛骨悚然的古屋，並與各式各樣的妖怪搏鬥！您需要躲避沿路上各種的詭計、陷阱、以及突如其來的驚嚇。 本遊戲無法退款。如需詳細資訊，請參閱 www.xbox.com/live/accounts。",
+      "platforms": [
+        "console",
+        "pc"
+      ],
+      "xboxOne": true,
+      "xboxSeries": true,
+      "metacritic": {
+        "score": 66,
+        "title": "Grabbed by the Ghoulies",
+        "url": "https://www.metacritic.com/game/grabbed-by-the-ghoulies/",
+        "mustPlay": false,
+        "genres": [
+          "Linear Action Adventure"
+        ],
+        "confidence": 1,
+        "releaseDate": "2003-10-21",
+        "userScore": 8.4,
+        "userReviewCount": 41
+      },
+      "titleZhSource": "store",
+      "playtime": {
+        "main": 6.3,
+        "extra": 6.4,
+        "complete": 11.9
       }
     },
     {
@@ -13968,6 +13965,32 @@
       }
     },
     {
+      "productId": "9P1S707BPW6W",
+      "playAnywhere": true,
+      "title": "Hope in the City",
+      "developer": "Lofty Sky Games",
+      "publisher": "Lofty Sky Games and NAGA Games",
+      "shortDescription": "17-year-old Hope Song thought the national exams were her biggest worry... until she got home to a ransacked apartment and two missing parents. Investigate through the eyes of an artist, turn sketches into evidence, and watch her family's mystery grow stranger and darker with every answer.",
+      "categories": [
+        "Action & adventure",
+        "Puzzle & trivia"
+      ],
+      "releaseDate": "2026-11-11T18:00:00.0000000Z",
+      "image": "https://store-images.s-microsoft.com/image/apps.18291.14501332661010356.1878bbae-b86e-4579-a4ee-b6e5b6f9498a.006155a7-c92b-46e3-8067-ae5260091bde",
+      "storeUrl": "https://www.xbox.com/en-us/games/store/_/9P1S707BPW6W",
+      "titleZh": null,
+      "shortDescriptionZh": "17 岁的宋希望原本以为高考才是她最大的烦恼……直到她回到家，发现家里一片狼藉，父母也不知所踪。以画家的视角展开调查，将速写转化为关键线索；随着一个个谜团被解开，她家庭背后的秘密也变得愈发离奇与阴暗。",
+      "platforms": [
+        "console",
+        "pc"
+      ],
+      "xboxOne": false,
+      "xboxSeries": true,
+      "metacritic": null,
+      "titleZhSource": null,
+      "playtime": null
+    },
+    {
       "productId": "9NBFGKQLMV33",
       "playAnywhere": true,
       "title": "House Flipper",
@@ -14572,6 +14595,48 @@
       }
     },
     {
+      "productId": "9MTGCZ84M503",
+      "playAnywhere": true,
+      "title": "John Carpenter's Toxic Commando",
+      "developer": "Saber Interactive",
+      "publisher": "Focus Entertainment",
+      "shortDescription": "Pick a character and team up with three friends ‘cause it’s time to save the world. Experience intense FPS action as you obliterate hordes of terrifying monsters! You may not be on the best team of mercenaries, but you are… a Toxic Commando!",
+      "categories": [
+        "Action & adventure",
+        "Shooter"
+      ],
+      "releaseDate": "2026-03-12T10:00:00.0000000Z",
+      "image": "https://store-images.s-microsoft.com/image/apps.29766.13813225504277272.60187aa7-cee5-4670-9406-da8555a77e6d.c837b95c-ea53-45ca-8a1d-e10bea8f2ff1",
+      "storeUrl": "https://www.xbox.com/en-us/games/store/_/9MTGCZ84M503",
+      "titleZh": "约翰卡本特 剧毒突击队",
+      "shortDescriptionZh": "选择一个角色，和最多三名好友组队去拯救世界。在这款刺激的 FPS 动作游戏中，歼灭可怕的怪物大军吧！您也许不是最好的雇佣兵团的一员，但至少您是... 毒液突击队的一员！ ",
+      "platforms": [
+        "console",
+        "pc"
+      ],
+      "xboxOne": false,
+      "xboxSeries": true,
+      "metacritic": {
+        "score": 72,
+        "title": "John Carpenter's Toxic Commando",
+        "url": "https://www.metacritic.com/game/john-carpenters-toxic-commando/",
+        "mustPlay": false,
+        "genres": [
+          "FPS"
+        ],
+        "confidence": 1,
+        "releaseDate": "2026-03-12",
+        "userScore": 7.4,
+        "userReviewCount": 77
+      },
+      "titleZhSource": "wikidata",
+      "playtime": {
+        "main": 8.6,
+        "extra": 17.8,
+        "complete": 49
+      }
+    },
+    {
       "productId": "C1ZWH2BZ9TSF",
       "playAnywhere": false,
       "title": "Joy Ride Turbo",
@@ -14961,13 +15026,14 @@
       "playAnywhere": true,
       "title": "Kiln",
       "developer": "Double Fine Productions",
-      "publisher": "Xbox Game Studios",
-      "shortDescription": "An online multiplayer, pottery party brawler where teams of colorful spirits sculpt ceramic battle armor on a pottery wheel, and the size and shape of your pots determine your play-style and abilities",
+      "publisher": "Double Fine Productions",
+      "shortDescription": "A multiplayer pottery party brawler all about creation and destruction. Assemble a team, sculpt your pot body out of clay, and enter the fray with one of three online modes or with some local co-op.",
       "categories": [
-        "Action & adventure"
+        "Action & adventure",
+        "Fighting"
       ],
       "releaseDate": "2026-04-23T15:00:00.0000000Z",
-      "image": "https://store-images.s-microsoft.com/image/apps.8202.13846114870355423.c6d5bbc2-3a52-4589-8bbf-606749aa483c.212d1263-476d-49c3-972d-3bc343d29dc0",
+      "image": "https://store-images.s-microsoft.com/image/apps.48716.13846114870355423.e43ee5b3-300f-4323-b45f-d8368f69215d.b91169a5-fc95-467b-998b-0635ba722f98",
       "storeUrl": "https://www.xbox.com/en-us/games/store/_/9MW53ZKZH168",
       "titleZh": null,
       "shortDescriptionZh": "这是一款在线多人“陶艺派对”格斗游戏。五彩斑斓的神灵队伍齐聚一堂，在陶轮上亲手捏塑陶瓷战甲。你手下陶器的尺寸与形状，将直接决定你的战斗风格与独特技能。",
@@ -16502,6 +16568,30 @@
       }
     },
     {
+      "productId": "9WZDNCRFHV60",
+      "playAnywhere": false,
+      "title": "Microsoft Sudoku",
+      "developer": null,
+      "publisher": "Xbox Game Studios",
+      "shortDescription": "Microsoft Sudoku has turned up the brilliance! With NEW levels of difficulty, FOUR (4) themes to choose from, DAILY Challenges, and ALL NEW Irregular and Ice Breaker modes, you may never go back to playing the classic way again. Keep your mind sharp across hundreds of brain training puzzles in bright, FUN colors. Play at your own pace or strive to become a GRANDMASTER today!",
+      "categories": [
+        "Puzzle & trivia"
+      ],
+      "releaseDate": "2014-03-06T03:02:24.7472301Z",
+      "image": "https://store-images.s-microsoft.com/image/apps.33703.9007199266248115.9cbeff43-bb4e-48be-abec-06ddec39f69e.c5690b38-509d-45a5-b5a3-0bdf1d0e74ec",
+      "storeUrl": "https://www.xbox.com/en-us/games/store/_/9WZDNCRFHV60",
+      "titleZh": null,
+      "shortDescriptionZh": "Microsoft Sudoku 展现出了十足的魅力！全新难度级别，四（4）种主题供您选择，还有每日挑战及全新不规则和破冰模式，或许您再也不想回到经典的游戏模式之中了。清新的配色，数百个大脑训练谜题，让您保持敏锐的思维。快来以自己的节奏进行游戏，或是努力向宗师之路进发吧！",
+      "platforms": [
+        "pc"
+      ],
+      "xboxOne": false,
+      "xboxSeries": false,
+      "metacritic": null,
+      "titleZhSource": null,
+      "playtime": null
+    },
+    {
       "productId": "9MVXMVT8ZKWC",
       "playAnywhere": false,
       "title": "Minecraft",
@@ -16977,7 +17067,7 @@
         "Fighting"
       ],
       "releaseDate": "2026-07-30T01:00:00.0000000Z",
-      "image": "https://store-images.s-microsoft.com/image/apps.46876.14079456565345641.e3e3713f-53d2-4829-9bd5-395a291216ac.cc590df2-b04c-4c5a-9ac2-7446c5c83b6f",
+      "image": "https://store-images.s-microsoft.com/image/apps.1812.14079456565345641.6e8f7d58-d469-40c4-827b-64e8dcbdeb18.c5036d3e-caf8-4aff-b693-3e1f93ea2ec8",
       "storeUrl": "https://www.xbox.com/en-us/games/store/_/9P8X6TVW9ZW8",
       "titleZh": "雾影猎人",
       "shortDescriptionZh": "《雾影猎人》是一款黑暗奇幻动作搜打撤游戏。\n根据不同职业精心搭配技能、天赋、装备，领略第三人称视角下的精彩动作战斗！或与队友密切配合，或孤身一人加入战场，唯有杀出重围，方能满载而归。猎金人，祝你好运。",
@@ -18544,7 +18634,7 @@
         "Action & adventure"
       ],
       "releaseDate": "2026-08-25T18:00:00.0000000Z",
-      "image": "https://store-images.s-microsoft.com/image/apps.6246.13916126641198036.09cb027a-0db0-4ac0-8459-ee6b87dc11cc.41b67786-ad5b-43c9-acbb-7ea6151faf32",
+      "image": "https://store-images.s-microsoft.com/image/apps.17259.13916126641198036.7e5a4785-388f-47fb-b99e-33d1a78b811a.4b270173-ed40-4d92-9b17-05fd926d9aef",
       "storeUrl": "https://www.xbox.com/en-us/games/store/_/9N0QWXC09MPT",
       "titleZh": "七日世界",
       "shortDescriptionZh": "Once Human is a multiplayer survival game set in the strange worlds.Join forces with friends to fight for survival, construct your sanctuary, and conquer terrifying aberrations to unravel the truth behind the apocalypse. ",
@@ -24508,6 +24598,45 @@
       }
     },
     {
+      "productId": "9NRBW3FJSJWT",
+      "playAnywhere": true,
+      "title": "TANUKI: Pon's Summer",
+      "developer": "Denkiworks",
+      "publisher": "CRITICAL REFLEX",
+      "shortDescription": "The Tanuki Festival is just a month away, and the shrine is in disrepair. Follow Pon, a well meaning, if a bit lazy Tanuki with a part-time job at the Post Office, as he works to restore the shrine before summer ends. Deliver packages, make friends, and get the shrine ready for the big festival!\n\n",
+      "categories": [
+        "Action & adventure",
+        "Family & kids",
+        "Platformer"
+      ],
+      "releaseDate": "9998-12-30T00:00:00.0000000Z",
+      "image": "https://store-images.s-microsoft.com/image/apps.55068.14390224744653316.b8cfc87d-5763-4e3b-9506-f6dc3b4f7735.9e7b7cab-1918-46f7-a5a7-258279566820",
+      "storeUrl": "https://www.xbox.com/en-us/games/store/_/9NRBW3FJSJWT",
+      "titleZh": "狸狸：胖哒的夏日",
+      "shortDescriptionZh": "距离狸猫庆典只剩一个月，可神社却还是破破烂烂的。跟随心地善良但有点懒散的兼职邮差胖哒一路递送包裹，广结善缘，赶在庆典来临之前给神社来个大变样吧！",
+      "platforms": [
+        "console",
+        "pc"
+      ],
+      "xboxOne": true,
+      "xboxSeries": true,
+      "metacritic": {
+        "score": 77,
+        "title": "TANUKI: Pon's Summer",
+        "url": "https://www.metacritic.com/game/tanuki-pons-summer/",
+        "mustPlay": false,
+        "genres": [
+          "Open-World Action"
+        ],
+        "confidence": 1,
+        "releaseDate": "2026-11-10",
+        "userScore": null,
+        "userReviewCount": null
+      },
+      "titleZhSource": "steam",
+      "playtime": null
+    },
+    {
       "productId": "9P9GX5D8H9DW",
       "playAnywhere": true,
       "title": "TCG Card Shop Simulator",
@@ -26617,6 +26746,47 @@
         "main": 24.6,
         "extra": 78.2,
         "complete": 172
+      }
+    },
+    {
+      "productId": "9NWWL1CBWFCG",
+      "playAnywhere": true,
+      "title": "Thronefall",
+      "developer": "Mythwright",
+      "publisher": "Mythwright",
+      "shortDescription": "A minimalist game about building and defending your little kingdom.",
+      "categories": [
+        "Strategy"
+      ],
+      "releaseDate": "2026-11-11T14:00:00.0000000Z",
+      "image": "https://store-images.s-microsoft.com/image/apps.6680.14441309410256211.99377474-23f3-49c1-b8b5-99ac2efbc206.679c84e1-8453-4a86-a0d9-73938d5be9ad",
+      "storeUrl": "https://www.xbox.com/en-us/games/store/_/9NWWL1CBWFCG",
+      "titleZh": "王权陨落",
+      "shortDescriptionZh": "一款关于建造并保卫你的小王国的极简风格游戏。",
+      "platforms": [
+        "console",
+        "pc"
+      ],
+      "xboxOne": false,
+      "xboxSeries": true,
+      "metacritic": {
+        "score": 92,
+        "title": "Thronefall",
+        "url": "https://www.metacritic.com/game/thronefall/",
+        "mustPlay": false,
+        "genres": [
+          "Defense"
+        ],
+        "confidence": 1,
+        "releaseDate": "2024-10-11",
+        "userScore": 8,
+        "userReviewCount": 43
+      },
+      "titleZhSource": "steam",
+      "playtime": {
+        "main": 8.1,
+        "extra": 19.2,
+        "complete": 34.1
       }
     },
     {
@@ -28782,7 +28952,7 @@
         "Simulation"
       ],
       "releaseDate": "2018-10-23T00:00:00.0000000Z",
-      "image": "https://store-images.s-microsoft.com/image/apps.30829.63381296256995371.9e10cdbd-1881-4099-9f20-0b0885c216a7.cea534d7-08cd-4f3f-9bed-765c2c2534cc",
+      "image": "https://store-images.s-microsoft.com/image/apps.31569.63381296256995371.63fd92c7-ca2f-4730-a89d-ce2b9c6e5a2b.74335df6-275b-4eab-9f85-3553275f2c77",
       "storeUrl": "https://www.xbox.com/en-us/games/store/_/BX1DTCBD1HXJ",
       "titleZh": "战争雷霆",
       "shortDescriptionZh": "War Thunder is the most comprehensive free-to-play MMO military game dedicated to aviation, armoured vehicles, and naval craft from World War II and the Cold War. Join now and take part in major battles on land, in the air, and at sea, fighting with millions of players from all over the world in an ever-evolving environment.",
@@ -29028,6 +29198,43 @@
         "extra": 15.7,
         "complete": 64.8
       }
+    },
+    {
+      "productId": "9MZZWGTF7V65",
+      "playAnywhere": true,
+      "title": "Warhammer Survivors",
+      "developer": "Auroch Digital",
+      "publisher": "Auroch Digital",
+      "shortDescription": "Become the embodiment of bullet hell in Warhammer Survivors, a fast-paced roguelite survivors game. Play as characters from the Warhammer 40,000 and Warhammer: Age of Sigmar universes, collect and evolve iconic weapons and destroy endless swarms of enemies.",
+      "categories": [
+        "Action & adventure"
+      ],
+      "releaseDate": "9998-12-30T00:00:00.0000000Z",
+      "image": "https://store-images.s-microsoft.com/image/apps.63012.13865289401901694.ec4fd4fe-95aa-4110-a6b3-96d9a78df1a3.0a17bc32-56e3-46a1-8aae-d4edfc5689e8",
+      "storeUrl": "https://www.xbox.com/en-us/games/store/_/9MZZWGTF7V65",
+      "titleZh": "战锤幸存者",
+      "shortDescriptionZh": "《Warhammer Survivors》是一款快节奏轻肉鸽生存游戏，快来在游戏中化身弹幕地狱吧。扮演《战锤40,000》和《战锤：西格玛时代》宇宙中的角色，收集进化标志性武器，消灭层出不穷的敌人。",
+      "platforms": [
+        "console",
+        "pc"
+      ],
+      "xboxOne": false,
+      "xboxSeries": true,
+      "metacritic": {
+        "score": 79,
+        "title": "Warhammer Survivors",
+        "url": "https://www.metacritic.com/game/warhammer-survivors/",
+        "mustPlay": false,
+        "genres": [
+          "Top-Down Shoot-'Em-Up"
+        ],
+        "confidence": 1,
+        "releaseDate": "2026-11-10",
+        "userScore": 5.9,
+        "userReviewCount": 10
+      },
+      "titleZhSource": "steam",
+      "playtime": null
     },
     {
       "productId": "BXZWT67JBZJH",
@@ -30310,16 +30517,16 @@
     {
       "productId": "9PLCL2VB2SC0",
       "playAnywhere": true,
-      "title": "World War Z: Aftermath",
+      "title": "World War Z: Year 1 Edition",
       "developer": "Saber Interactive Inc.",
       "publisher": "Saber Interactive Inc.",
-      "shortDescription": "World War Z: Aftermath is the ultimate co-op zombie shooter and the next evolution of the original hit World War Z that has captivated over 20 million players.  Fight off hordes of zombies in intense story episodes across new zombie-ravaged locations around the world.",
+      "shortDescription": "World War Z: Year 1 Edition is a great way to experience the first year of story content from the breakout co-op zombie shooter hit that has now captivated over 25 million players.",
       "categories": [],
       "releaseDate": "2021-09-21T13:00:00.0000000Z",
-      "image": "https://store-images.s-microsoft.com/image/apps.52097.14315814591543581.e259272c-6394-43a0-9fcb-744c0a35683f.74727990-a7ec-4dbd-8bc9-29b0b83eebee",
+      "image": "https://store-images.s-microsoft.com/image/apps.11303.14315814591543581.7abfbd86-71c6-4582-a8ef-26d2cba60921.fd262ff0-3854-4d0d-b014-2d434eb6a2ca",
       "storeUrl": "https://www.xbox.com/en-us/games/store/_/9PLCL2VB2SC0",
       "titleZh": null,
-      "shortDescriptionZh": "《僵尸世界大战：劫后余生》是一款制作精良的合作类僵尸射击游戏，也是对《僵尸世界大战》的再度升级，后者吸引的玩家达2000万之众。跟随紧张激烈的故事主线，前往世界各地最新涌现的僵尸肆虐地，击退成群僵尸。",
+      "shortDescriptionZh": "入手《僵尸世界大战：第一年度版》，畅玩这款现象级僵尸合作射击游戏首年的剧情内容，体验这场已吸引超过2500万名玩家的生存激战。",
       "platforms": [
         "console",
         "pc"
@@ -30327,24 +30534,20 @@
       "xboxOne": true,
       "xboxSeries": true,
       "metacritic": {
-        "score": 80,
-        "title": "World War Z: Aftermath",
-        "url": "https://www.metacritic.com/game/world-war-z-aftermath/",
+        "score": 68,
+        "title": "World War Z Game of the Year Edition",
+        "url": "https://www.metacritic.com/game/world-war-z-game-of-the-year-edition/",
         "mustPlay": false,
         "genres": [
           "Tactical Third Person Shooter"
         ],
-        "confidence": 1,
-        "releaseDate": "2021-09-21",
-        "userScore": 6.6,
-        "userReviewCount": 115
+        "confidence": 0.97,
+        "releaseDate": "2020-05-05",
+        "userScore": 5.7,
+        "userReviewCount": 16
       },
       "titleZhSource": null,
-      "playtime": {
-        "main": 10.4,
-        "extra": 19.5,
-        "complete": 72.5
-      }
+      "playtime": null
     },
     {
       "productId": "BRJNRZ9N734V",
@@ -30522,7 +30725,7 @@
         "Role playing"
       ],
       "releaseDate": "2026-07-09T20:00:00.0000000Z",
-      "image": "https://store-images.s-microsoft.com/image/apps.41355.14597666972638877.5bceb6f8-6cdc-4d7b-bf47-6857fe6c0434.7ed514f5-984b-48f8-9420-0aff88f34e7f",
+      "image": "https://store-images.s-microsoft.com/image/apps.892.14597666972638877.997ecdaf-86da-490b-9c6a-bb00a16ac10c.22e253a7-e520-4052-80f1-986412b0a6c1",
       "storeUrl": "https://www.xbox.com/en-us/games/store/_/9P41GS5W1C6L",
       "titleZh": "鸣潮",
       "shortDescriptionZh": "《鸣潮》是一款跨平台开放世界动作游戏，主打高自由度的动作战斗玩法与丰富多样的开放世界探索。而你，在这个世界苏醒的漂泊者，将在找回记忆、寻找自我身份的同时结识无数的共鸣者同伴，并和伙伴一起踏上改变这个世界的旅途。",

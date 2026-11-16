@@ -1,7 +1,7 @@
 {
   "service": "psplus",
   "market": "SG",
-  "fetchedAt": "2026-11-09T09:02:21.887Z",
+  "fetchedAt": "2026-11-16T08:57:58.041Z",
   "games": [
     {
       "productId": "10007645",
@@ -168,11 +168,11 @@
       "publisher": null,
       "categories": [
         "SHOOTER",
-        "SHOOTER",
+        "ACTION",
         "ACTION"
       ],
-      "releaseDate": "2016-04-26T17:00:00Z",
-      "image": "https://image.api.playstation.com/cdn/EP9000/CUSA00062_00/8kRHcVcBnkj3YKFmtiHR9tvZjk0xRVJ3vP2MsK8csuKwwxEIVFg56EL9T5QhUlFd.png",
+      "releaseDate": "2016-06-19T17:00:00Z",
+      "image": "https://image.api.playstation.com/cdn/HP9000/CUSA04430_00/xdoAJoYUOZwDSxDDx8Bs1h2XDRqcKNHctCLYRxMPrz8k87fAd5VZEIU6vk8t2whX.png",
       "storeUrl": "https://store.playstation.com/en-sg/concept/206089",
       "ps4": true,
       "ps5": false,
@@ -813,8 +813,8 @@
       "categories": [
         "ROLE_PLAYING_GAMES"
       ],
-      "releaseDate": "2023-03-22T16:00:00Z",
-      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202209/0107/qiiQyVfE5FrUO1loLJZkn7t7.png",
+      "releaseDate": "2023-03-23T16:00:00Z",
+      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202209/0107/w3plTnuSWMWg5jJbIUe6UMLW.png",
       "storeUrl": "https://store.playstation.com/en-sg/concept/10005432",
       "ps4": true,
       "ps5": true,
@@ -894,7 +894,7 @@
         "ACTION"
       ],
       "releaseDate": "2025-10-15T16:00:00Z",
-      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202608/0616/83415751927d95046612da39ab5f997a0416087b402220fc.png",
+      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202508/1322/ed38f43e59207b000be12dd171ef864936a85d323b736a8a.png",
       "storeUrl": "https://store.playstation.com/en-sg/concept/10016190",
       "ps4": false,
       "ps5": true,
@@ -914,11 +914,11 @@
         "ADVENTURE",
         "ACTION"
       ],
-      "releaseDate": "2023-10-18T16:00:00Z",
+      "releaseDate": "2024-03-04T16:00:00Z",
       "image": "https://image.api.playstation.com/vulcan/ap/rnd/202310/1811/5229d8907463bde18583fdccfcaaa98cd7e6be2cff107f67.png",
       "storeUrl": "https://store.playstation.com/en-sg/concept/10006478",
-      "ps4": true,
-      "ps5": false,
+      "ps4": false,
+      "ps5": true,
       "tier": 2,
       "lists": [
         "catalog"
@@ -3214,25 +3214,6 @@
         "catalog"
       ],
       "titleZh": "《燧石枪：黎明之围》Flintlock: The Siege of Dawn"
-    },
-    {
-      "productId": "10014519",
-      "title": "Football Manager 26 Console",
-      "developer": null,
-      "publisher": null,
-      "categories": [
-        "SPORTS"
-      ],
-      "releaseDate": "2025-11-04T16:00:00Z",
-      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202509/0112/e1a7a09b0d6a2adbcd22d206e82aefa406d34723c9eb2b38.png",
-      "storeUrl": "https://store.playstation.com/en-sg/concept/10014519",
-      "ps4": false,
-      "ps5": true,
-      "tier": 2,
-      "lists": [
-        "catalog"
-      ],
-      "titleZh": "足球经理26主机版"
     },
     {
       "productId": "221694",
@@ -6886,8 +6867,8 @@
       "releaseDate": "2022-02-24T09:00:00Z",
       "image": "https://image.api.playstation.com/vulcan/ap/rnd/202111/1813/FHhoyE3vgSQ9MZqIlxK8XMT9.png",
       "storeUrl": "https://store.playstation.com/en-sg/concept/10001348",
-      "ps4": true,
-      "ps5": false,
+      "ps4": false,
+      "ps5": true,
       "tier": 2,
       "lists": [
         "catalog"
@@ -10070,7 +10051,7 @@
       "lists": [
         "catalog"
       ],
-      "titleZh": "World War Z: Aftermath"
+      "titleZh": "World War Z: Year 1 Edition"
     },
     {
       "productId": "10004898",
@@ -10137,7 +10118,7 @@
       "categories": [
         "STRATEGY"
       ],
-      "releaseDate": "2022-05-22T18:00:00Z",
+      "releaseDate": "2025-07-24T09:00:00Z",
       "image": "https://image.api.playstation.com/vulcan/ap/rnd/202204/2814/1EyzC0GmUPfAM0hil6CVcnLf.png",
       "storeUrl": "https://store.playstation.com/en-sg/concept/10004900",
       "ps4": true,

@@ -7337,5 +7337,43 @@
   "marvelsguardiansofthegalaxyencoreedition": null,
   "joeandmacretrocollection": null,
   "stellarbladecompleteedition": null,
-  "steinsgatereboot": null
+  "steinsgatereboot": null,
+  "johncarpenterstoxiccommando": {
+    "name": "约翰卡本特 剧毒突击队",
+    "source": "wikidata"
+  },
+  "grabbedbytheghoulies": {
+    "name": "鬼屋大冒险",
+    "source": "wikidata"
+  },
+  "metaphorrefantazio": {
+    "name": "暗喻幻想：ReFantazio",
+    "source": "wikidata"
+  },
+  "hopeinthecity": null,
+  "9kings": {
+    "name": "九王",
+    "source": "steam"
+  },
+  "microsoftsudoku": null,
+  "tanukiponssummer": {
+    "name": "狸狸：胖哒的夏日",
+    "source": "steam"
+  },
+  "thronefall": {
+    "name": "Thronefall《王权陨落》",
+    "source": "steam"
+  },
+  "worldwarzgameoftheyearedition": null,
+  "warhammersurvivors": {
+    "name": "戰鎚倖存者",
+    "source": "steam"
+  },
+  "hellokittypartyland": null,
+  "garfieldescapefrommonday": null,
+  "thebindingofisaacrepentanceonline": null,
+  "moominmidsummermadness": {
+    "name": "姆明：疯狂夏日",
+    "source": "steam"
+  }
 }

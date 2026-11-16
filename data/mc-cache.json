@@ -12807,5 +12807,102 @@
     ],
     "mustPlay": false,
     "confidence": 1
+  },
+  "football manager 27 console": {
+    "title": "Football Manager 27",
+    "slug": "football-manager-27",
+    "score": 80,
+    "url": "https://www.metacritic.com/game/football-manager-27/",
+    "releaseDate": "2026-11-10",
+    "genres": [
+      "Soccer Management"
+    ],
+    "mustPlay": false,
+    "confidence": 0.821
+  },
+  "microsoft sudoku": null,
+  "grabbed by the ghoulies": {
+    "title": "Grabbed by the Ghoulies",
+    "slug": "grabbed-by-the-ghoulies",
+    "score": 66,
+    "url": "https://www.metacritic.com/game/grabbed-by-the-ghoulies/",
+    "releaseDate": "2003-10-21",
+    "genres": [
+      "Linear Action Adventure"
+    ],
+    "mustPlay": false,
+    "confidence": 1
+  },
+  "hope in the city": {
+    "title": "Hope in the City",
+    "slug": "hope-in-the-city",
+    "score": null,
+    "url": "https://www.metacritic.com/game/hope-in-the-city/",
+    "releaseDate": "2026-11-11",
+    "genres": [
+      "Adventure"
+    ],
+    "mustPlay": false,
+    "confidence": 1
+  },
+  "thronefall": {
+    "title": "Thronefall",
+    "slug": "thronefall",
+    "score": 92,
+    "url": "https://www.metacritic.com/game/thronefall/",
+    "releaseDate": "2024-10-11",
+    "genres": [
+      "Defense"
+    ],
+    "mustPlay": false,
+    "confidence": 1
+  },
+  "warhammer survivors": {
+    "title": "Warhammer Survivors",
+    "slug": "warhammer-survivors",
+    "score": 79,
+    "url": "https://www.metacritic.com/game/warhammer-survivors/",
+    "releaseDate": "2026-11-10",
+    "genres": [
+      "Top-Down Shoot-'Em-Up"
+    ],
+    "mustPlay": false,
+    "confidence": 1
+  },
+  "john carpenter s toxic commando": {
+    "title": "John Carpenter's Toxic Commando",
+    "slug": "john-carpenters-toxic-commando",
+    "score": 72,
+    "url": "https://www.metacritic.com/game/john-carpenters-toxic-commando/",
+    "releaseDate": "2026-03-12",
+    "genres": [
+      "FPS"
+    ],
+    "mustPlay": false,
+    "confidence": 1
+  },
+  "tanuki pon s summer": {
+    "title": "TANUKI: Pon's Summer",
+    "slug": "tanuki-pons-summer",
+    "score": 77,
+    "url": "https://www.metacritic.com/game/tanuki-pons-summer/",
+    "releaseDate": "2026-11-10",
+    "genres": [
+      "Open-World Action"
+    ],
+    "mustPlay": false,
+    "confidence": 1
+  },
+  "world war z year 1": {
+    "title": "World War Z Game of the Year Edition",
+    "slug": "world-war-z-game-of-the-year-edition",
+    "score": 68,
+    "url": "https://www.metacritic.com/game/world-war-z-game-of-the-year-edition/",
+    "releaseDate": "2020-05-05",
+    "genres": [
+      "Tactical Third Person Shooter"
+    ],
+    "mustPlay": false,
+    "confidence": 0.97
   }
 }
