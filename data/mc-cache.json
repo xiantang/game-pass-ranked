@@ -12904,5 +12904,89 @@
     ],
     "mustPlay": false,
     "confidence": 0.97
+  },
+  "paw patrol dino world": {
+    "title": "PAW Patrol: Dino World",
+    "slug": "paw-patrol-dino-world",
+    "score": 76,
+    "url": "https://www.metacritic.com/game/paw-patrol-dino-world/",
+    "releaseDate": "2026-07-31",
+    "genres": [
+      "Open-World Action"
+    ],
+    "mustPlay": false,
+    "confidence": 1
+  },
+  "hell let loose": {
+    "title": "Hell Let Loose",
+    "slug": "hell-let-loose",
+    "score": 79,
+    "url": "https://www.metacritic.com/game/hell-let-loose/",
+    "releaseDate": "2021-07-27",
+    "genres": [
+      "Tactical FPS"
+    ],
+    "mustPlay": false,
+    "confidence": 1
+  },
+  "motogp 26": {
+    "title": "MotoGP 26",
+    "slug": "motogp-26",
+    "score": 75,
+    "url": "https://www.metacritic.com/game/motogp-26/",
+    "releaseDate": "2026-04-29",
+    "genres": [
+      "Auto Racing Sim"
+    ],
+    "mustPlay": false,
+    "confidence": 1
+  },
+  "dragon quest 3 hd 2d remake": {
+    "title": "Dragon Quest III HD-2D Remake",
+    "slug": "dragon-quest-iii-hd-2d-remake",
+    "score": 84,
+    "url": "https://www.metacritic.com/game/dragon-quest-iii-hd-2d-remake/",
+    "releaseDate": "2024-11-14",
+    "genres": [
+      "JRPG"
+    ],
+    "mustPlay": false,
+    "confidence": 1
+  },
+  "freedom wars": {
+    "title": "Freedom Wars Remastered",
+    "slug": "freedom-wars-remastered",
+    "score": 73,
+    "url": "https://www.metacritic.com/game/freedom-wars-remastered/",
+    "releaseDate": "2025-01-10",
+    "genres": [
+      "Action RPG"
+    ],
+    "mustPlay": false,
+    "confidence": 1
+  },
+  "soul reaver 2": {
+    "title": "Soul Reaver 2",
+    "slug": "soul-reaver-2",
+    "score": 80,
+    "url": "https://www.metacritic.com/game/soul-reaver-2/",
+    "releaseDate": "2001-10-31",
+    "genres": [
+      "Open-World Action"
+    ],
+    "mustPlay": false,
+    "confidence": 1
+  },
+  "death stranding 2 on the beach": {
+    "title": "Death Stranding 2: On The Beach",
+    "slug": "death-stranding-2-on-the-beach",
+    "score": 89,
+    "url": "https://www.metacritic.com/game/death-stranding-2-on-the-beach/",
+    "releaseDate": "2025-06-26",
+    "genres": [
+      "Open-World Action"
+    ],
+    "mustPlay": false,
+    "confidence": 1
   }
 }

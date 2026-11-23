@@ -4945,5 +4945,40 @@
     "score": 8,
     "reviewCount": 43,
     "sentiment": "Generally favorable"
+  },
+  "paw-patrol-dino-world": {
+    "score": 6.2,
+    "reviewCount": 9,
+    "sentiment": "Mixed or average"
+  },
+  "freedom-wars-remastered": {
+    "score": 6.4,
+    "reviewCount": 27,
+    "sentiment": "Mixed or average"
+  },
+  "soul-reaver-2": {
+    "score": 8.5,
+    "reviewCount": 97,
+    "sentiment": "Generally favorable"
+  },
+  "hell-let-loose": {
+    "score": 6.6,
+    "reviewCount": 312,
+    "sentiment": "Mixed or average"
+  },
+  "motogp-26": {
+    "score": 6.7,
+    "reviewCount": 11,
+    "sentiment": "Mixed or average"
+  },
+  "dragon-quest-iii-hd-2d-remake": {
+    "score": 7.3,
+    "reviewCount": 350,
+    "sentiment": "Mixed or average"
+  },
+  "death-stranding-2-on-the-beach": {
+    "score": 8.7,
+    "reviewCount": 4372,
+    "sentiment": "Generally favorable"
   }
 }

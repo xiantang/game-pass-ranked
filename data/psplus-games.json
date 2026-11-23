@@ -1,10 +1,10 @@
 {
   "service": "psplus",
   "market": "SG",
-  "fetchedAt": "2026-11-16T08:57:58.041Z",
-  "scoredAt": "2026-11-16T08:57:58.139Z",
-  "total": 520,
-  "scored": 442,
+  "fetchedAt": "2026-11-23T10:14:26.220Z",
+  "scoredAt": "2026-11-23T10:14:31.680Z",
+  "total": 525,
+  "scored": 446,
   "games": [
     {
       "productId": "10007645",
@@ -1432,8 +1432,8 @@
       "categories": [
         "ROLE_PLAYING_GAMES"
       ],
-      "releaseDate": "2023-03-23T16:00:00Z",
-      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202209/0107/w3plTnuSWMWg5jJbIUe6UMLW.png",
+      "releaseDate": "2023-03-22T16:00:00Z",
+      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202209/0107/qiiQyVfE5FrUO1loLJZkn7t7.png",
       "storeUrl": "https://store.playstation.com/en-sg/concept/10005432",
       "ps4": true,
       "ps5": true,
@@ -1488,6 +1488,44 @@
         "main": 11.1,
         "extra": 19.3,
         "complete": 28.7
+      }
+    },
+    {
+      "productId": "10007896",
+      "title": "Atomfall",
+      "developer": null,
+      "publisher": null,
+      "categories": [
+        "ADVENTURE"
+      ],
+      "releaseDate": "2025-03-27T14:00:00Z",
+      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202501/0709/b2ee4642335bdc52702636666f5dd4af74a50ea71987f7c9.png",
+      "storeUrl": "https://store.playstation.com/en-sg/concept/10007896",
+      "ps4": true,
+      "ps5": true,
+      "tier": 2,
+      "lists": [
+        "catalog"
+      ],
+      "titleZh": "原子能降临",
+      "metacritic": {
+        "score": 74,
+        "title": "Atomfall",
+        "url": "https://www.metacritic.com/game/atomfall/",
+        "mustPlay": false,
+        "genres": [
+          "Open-World Action"
+        ],
+        "confidence": 1,
+        "releaseDate": "2025-03-27",
+        "userScore": 6.6,
+        "userReviewCount": 325
+      },
+      "titleZhSource": "wikidata",
+      "playtime": {
+        "main": 10.7,
+        "extra": 17.9,
+        "complete": 27.1
       }
     },
     {
@@ -2995,16 +3033,16 @@
       }
     },
     {
-      "productId": "10008264",
-      "title": "Cricket 24",
+      "productId": "10013889",
+      "title": "Cricket 26 - The Official Game of the Ashes",
       "developer": null,
       "publisher": null,
       "categories": [
         "SPORTS"
       ],
-      "releaseDate": "2023-10-04T13:00:00Z",
-      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202309/0813/81ab4b5e5fc8aeba84d3ce3fb7aeede9f00bbab93d9c9c60.png",
-      "storeUrl": "https://store.playstation.com/en-sg/concept/10008264",
+      "releaseDate": "2025-11-19T14:00:00Z",
+      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202510/1410/eade5a7a3e4292d77b5c60771f68c45870f8b6c33058c74b.png",
+      "storeUrl": "https://store.playstation.com/en-sg/concept/10013889",
       "ps4": true,
       "ps5": true,
       "tier": 2,
@@ -3012,25 +3050,9 @@
         "catalog"
       ],
       "titleZh": null,
-      "metacritic": {
-        "score": 57,
-        "title": "Cricket 24",
-        "url": "https://www.metacritic.com/game/cricket-24/",
-        "mustPlay": false,
-        "genres": [
-          "Cricket"
-        ],
-        "confidence": 1,
-        "releaseDate": "2023-10-05",
-        "userScore": 6.3,
-        "userReviewCount": 35
-      },
+      "metacritic": null,
       "titleZhSource": null,
-      "playtime": {
-        "main": 12.4,
-        "extra": null,
-        "complete": 60
-      }
+      "playtime": null
     },
     {
       "productId": "10004424",
@@ -3527,6 +3549,44 @@
         "main": 24.7,
         "extra": 35,
         "complete": 44.5
+      }
+    },
+    {
+      "productId": "10001538",
+      "title": "DEATH STRANDING 2: ON THE BEACH",
+      "developer": null,
+      "publisher": null,
+      "categories": [
+        "ACTION"
+      ],
+      "releaseDate": "2025-06-25T16:00:00Z",
+      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202502/2711/cbc6c3135660ec68eacc766959a766b36d7ce3fa6010ca88.png",
+      "storeUrl": "https://store.playstation.com/en-sg/concept/10001538",
+      "ps4": false,
+      "ps5": true,
+      "tier": 2,
+      "lists": [
+        "catalog"
+      ],
+      "titleZh": "死亡搁浅2：冥滩之上",
+      "metacritic": {
+        "score": 89,
+        "title": "Death Stranding 2: On The Beach",
+        "url": "https://www.metacritic.com/game/death-stranding-2-on-the-beach/",
+        "mustPlay": false,
+        "genres": [
+          "Open-World Action"
+        ],
+        "confidence": 1,
+        "releaseDate": "2025-06-26",
+        "userScore": 8.7,
+        "userReviewCount": 4372
+      },
+      "titleZhSource": "wikidata",
+      "playtime": {
+        "main": 35.8,
+        "extra": 64.1,
+        "complete": 117.8
       }
     },
     {
@@ -4325,6 +4385,44 @@
       }
     },
     {
+      "productId": "10010018",
+      "title": "DRAGON QUEST III HD-2D Remake",
+      "developer": null,
+      "publisher": null,
+      "categories": [
+        "ROLE_PLAYING_GAMES"
+      ],
+      "releaseDate": "2024-11-13T16:00:00Z",
+      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202405/1508/2d8a60c46eb99acc83c22ebd4024acec0beee526c5acb0cf.png",
+      "storeUrl": "https://store.playstation.com/en-sg/concept/10010018",
+      "ps4": false,
+      "ps5": true,
+      "tier": 2,
+      "lists": [
+        "catalog"
+      ],
+      "titleZh": "勇者斗恶龙III HD-2D Remake",
+      "metacritic": {
+        "score": 84,
+        "title": "Dragon Quest III HD-2D Remake",
+        "url": "https://www.metacritic.com/game/dragon-quest-iii-hd-2d-remake/",
+        "mustPlay": false,
+        "genres": [
+          "JRPG"
+        ],
+        "confidence": 1,
+        "releaseDate": "2024-11-14",
+        "userScore": 7.3,
+        "userReviewCount": 350
+      },
+      "titleZhSource": "store",
+      "playtime": {
+        "main": 32.8,
+        "extra": 43.9,
+        "complete": 66.3
+      }
+    },
+    {
       "productId": "232591",
       "title": "Dragon Star Varnir",
       "developer": null,
@@ -4588,8 +4686,8 @@
       "categories": [
         "ACTION"
       ],
-      "releaseDate": "2015-01-28T17:00:00Z",
-      "image": "https://image.api.playstation.com/cdn/HP0106/CUSA01577_00/yT3jXoR0nGrmYz5Ujq8kbwom3tmLBwymAWGpl8PsrSZDOdxZJMMIDbaSo3Ggto57.png",
+      "releaseDate": "2015-02-24T17:00:00Z",
+      "image": "https://image.api.playstation.com/cdn/UP4108/CUSA01632_00/aYzsdKhQDOGr1T6wwKpbtvB9kAEC9SR0CV5OkJqk7f44jRHhNeGNXGImHagGwz8F.png",
       "storeUrl": "https://store.playstation.com/en-sg/concept/221097",
       "ps4": true,
       "ps5": false,
@@ -6049,6 +6147,44 @@
       }
     },
     {
+      "productId": "10011083",
+      "title": "FREEDOM WARS Remastered",
+      "developer": null,
+      "publisher": null,
+      "categories": [
+        "ACTION"
+      ],
+      "releaseDate": "2025-01-08T16:00:00Z",
+      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202412/0409/ac0710144bc0e2854c0ebc6c9544e0f415d1f7b590ef0826.png",
+      "storeUrl": "https://store.playstation.com/en-sg/concept/10011083",
+      "ps4": true,
+      "ps5": true,
+      "tier": 3,
+      "lists": [
+        "classics"
+      ],
+      "titleZh": null,
+      "metacritic": {
+        "score": 73,
+        "title": "Freedom Wars Remastered",
+        "url": "https://www.metacritic.com/game/freedom-wars-remastered/",
+        "mustPlay": false,
+        "genres": [
+          "Action RPG"
+        ],
+        "confidence": 1,
+        "releaseDate": "2025-01-10",
+        "userScore": 6.4,
+        "userReviewCount": 27
+      },
+      "titleZhSource": null,
+      "playtime": {
+        "main": 27.9,
+        "extra": 40.9,
+        "complete": 74.7
+      }
+    },
+    {
       "productId": "10008137",
       "title": "G-Police",
       "developer": null,
@@ -6449,45 +6585,6 @@
       }
     },
     {
-      "productId": "201930",
-      "title": "Grand Theft Auto V",
-      "developer": null,
-      "publisher": null,
-      "categories": [
-        "ADVENTURE",
-        "ACTION"
-      ],
-      "releaseDate": "2022-06-16T00:00:00Z",
-      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202203/1409/oltI7Zc96usbdvhVVXcV1EAi.png",
-      "storeUrl": "https://store.playstation.com/en-sg/concept/201930",
-      "ps4": true,
-      "ps5": true,
-      "tier": 2,
-      "lists": [
-        "catalog"
-      ],
-      "titleZh": "侠盗猎车手V",
-      "metacritic": {
-        "score": 97,
-        "title": "Grand Theft Auto V",
-        "url": "https://www.metacritic.com/game/grand-theft-auto-v/",
-        "mustPlay": true,
-        "genres": [
-          "Open-World Action"
-        ],
-        "confidence": 1,
-        "releaseDate": "2014-11-18",
-        "userScore": 8.5,
-        "userReviewCount": 17459
-      },
-      "titleZhSource": "wikidata",
-      "playtime": {
-        "main": 32.1,
-        "extra": 51.3,
-        "complete": 89.5
-      }
-    },
-    {
       "productId": "10008233",
       "title": "Grandia",
       "developer": null,
@@ -6816,6 +6913,44 @@
         "main": 21.7,
         "extra": 28.7,
         "complete": 33.9
+      }
+    },
+    {
+      "productId": "10001996",
+      "title": "Hell Let Loose",
+      "developer": null,
+      "publisher": null,
+      "categories": [
+        "SHOOTER"
+      ],
+      "releaseDate": "2021-10-04T16:00:00Z",
+      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202506/2316/86150b8e592e33e766539e1f4250ec79f097b8bd02509381.png",
+      "storeUrl": "https://store.playstation.com/en-sg/concept/10001996",
+      "ps4": false,
+      "ps5": true,
+      "tier": 2,
+      "lists": [
+        "catalog"
+      ],
+      "titleZh": "人间地狱",
+      "metacritic": {
+        "score": 79,
+        "title": "Hell Let Loose",
+        "url": "https://www.metacritic.com/game/hell-let-loose/",
+        "mustPlay": false,
+        "genres": [
+          "Tactical FPS"
+        ],
+        "confidence": 1,
+        "releaseDate": "2021-07-27",
+        "userScore": 6.6,
+        "userReviewCount": 312
+      },
+      "titleZhSource": "wikidata",
+      "playtime": {
+        "main": 35.9,
+        "extra": 641.5,
+        "complete": 2610
       }
     },
     {
@@ -8643,6 +8778,45 @@
       }
     },
     {
+      "productId": "10011704",
+      "title": "Like a Dragon: Pirate Yakuza in Hawaii",
+      "developer": null,
+      "publisher": null,
+      "categories": [
+        "ADVENTURE",
+        "ACTION"
+      ],
+      "releaseDate": "2025-02-20T16:00:00Z",
+      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202408/1401/5cbfb4502807fef739169f7e9bdd0cd615d7a86ce4e6af82.png",
+      "storeUrl": "https://store.playstation.com/en-sg/concept/10011704",
+      "ps4": true,
+      "ps5": true,
+      "tier": 2,
+      "lists": [
+        "catalog"
+      ],
+      "titleZh": "人中之龙8外传 Pirates in Hawaii",
+      "metacritic": {
+        "score": 79,
+        "title": "Like a Dragon: Pirate Yakuza in Hawaii",
+        "url": "https://www.metacritic.com/game/like-a-dragon-pirate-yakuza-in-hawaii/",
+        "mustPlay": false,
+        "genres": [
+          "Action Adventure"
+        ],
+        "confidence": 1,
+        "releaseDate": "2025-02-21",
+        "userScore": 7.8,
+        "userReviewCount": 311
+      },
+      "titleZhSource": "store",
+      "playtime": {
+        "main": 17.5,
+        "extra": 32.6,
+        "complete": 43.9
+      }
+    },
+    {
       "productId": "10004655",
       "title": "LocoRoco Midnight Carnival",
       "developer": null,
@@ -9988,6 +10162,41 @@
         "extra": 15.2,
         "complete": 60.8
       }
+    },
+    {
+      "productId": "10016581",
+      "title": "MotoGP™26",
+      "developer": null,
+      "publisher": null,
+      "categories": [
+        "SPORTS",
+        "RACING"
+      ],
+      "releaseDate": "2026-04-28T16:00:00Z",
+      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202602/2015/bb1ac61cfe78e0f00e4ee4b3112050f93d6978a150c59cda.png",
+      "storeUrl": "https://store.playstation.com/en-sg/concept/10016581",
+      "ps4": false,
+      "ps5": true,
+      "tier": 2,
+      "lists": [
+        "catalog"
+      ],
+      "titleZh": null,
+      "metacritic": {
+        "score": 75,
+        "title": "MotoGP 26",
+        "url": "https://www.metacritic.com/game/motogp-26/",
+        "mustPlay": false,
+        "genres": [
+          "Auto Racing Sim"
+        ],
+        "confidence": 1,
+        "releaseDate": "2026-04-29",
+        "userScore": 6.7,
+        "userReviewCount": 11
+      },
+      "titleZhSource": null,
+      "playtime": null
     },
     {
       "productId": "10010951",
@@ -12045,46 +12254,6 @@
       }
     },
     {
-      "productId": "209441",
-      "title": "Red Dead Redemption 2",
-      "developer": null,
-      "publisher": null,
-      "categories": [
-        "UNIQUE",
-        "ADVENTURE",
-        "ACTION"
-      ],
-      "releaseDate": "2018-10-25T16:00:00Z",
-      "image": "https://image.api.playstation.com/cdn/UP1004/CUSA03041_00/Hpl5MtwQgOVF9vJqlfui6SDB5Jl4oBSq.png",
-      "storeUrl": "https://store.playstation.com/en-sg/concept/209441",
-      "ps4": true,
-      "ps5": false,
-      "tier": 2,
-      "lists": [
-        "catalog"
-      ],
-      "titleZh": "荒野大镖客：救赎2",
-      "metacritic": {
-        "score": 97,
-        "title": "Red Dead Redemption 2",
-        "url": "https://www.metacritic.com/game/red-dead-redemption-2/",
-        "mustPlay": true,
-        "genres": [
-          "Open-World Action"
-        ],
-        "confidence": 1,
-        "releaseDate": "2018-10-26",
-        "userScore": 9,
-        "userReviewCount": 37168
-      },
-      "titleZhSource": "wikidata",
-      "playtime": {
-        "main": 50.8,
-        "extra": 84.6,
-        "complete": 195.9
-      }
-    },
-    {
       "productId": "10005150",
       "title": "Resident Evil 2",
       "developer": null,
@@ -13692,6 +13861,40 @@
       }
     },
     {
+      "productId": "10013858",
+      "title": "Soul Reaver 2",
+      "developer": null,
+      "publisher": null,
+      "categories": [
+        "ACTION"
+      ],
+      "releaseDate": "2026-11-17T00:00:00Z",
+      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202610/0712/34a8ca5c16ad9bdaa0b364526a71862491bdb6952e6a067f.png",
+      "storeUrl": "https://store.playstation.com/en-sg/concept/10013858",
+      "ps4": true,
+      "ps5": true,
+      "tier": 3,
+      "lists": [
+        "classics"
+      ],
+      "titleZh": "魔剑邪神2",
+      "metacritic": {
+        "score": 80,
+        "title": "Soul Reaver 2",
+        "url": "https://www.metacritic.com/game/soul-reaver-2/",
+        "mustPlay": false,
+        "genres": [
+          "Open-World Action"
+        ],
+        "confidence": 1,
+        "releaseDate": "2001-10-31",
+        "userScore": 8.5,
+        "userReviewCount": 97
+      },
+      "titleZhSource": "wikidata",
+      "playtime": null
+    },
+    {
       "productId": "10016210",
       "title": "SOULCALIBUR III",
       "developer": null,
@@ -15164,44 +15367,6 @@
       }
     },
     {
-      "productId": "10007988",
-      "title": "Thank Goodness You're Here!",
-      "developer": null,
-      "publisher": null,
-      "categories": [
-        "ACTION"
-      ],
-      "releaseDate": "2024-08-01T16:00:00Z",
-      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202308/1718/da9d5ae60787d113afe56a44c1a13c03a89e628d60ab7e2e.png",
-      "storeUrl": "https://store.playstation.com/en-sg/concept/10007988",
-      "ps4": true,
-      "ps5": true,
-      "tier": 2,
-      "lists": [
-        "catalog"
-      ],
-      "titleZh": "谢天谢地你在这里！",
-      "metacritic": {
-        "score": 89,
-        "title": "Thank Goodness You're Here!",
-        "url": "https://www.metacritic.com/game/thank-goodness-youre-here/",
-        "mustPlay": false,
-        "genres": [
-          "Adventure"
-        ],
-        "confidence": 1,
-        "releaseDate": "2024-08-01",
-        "userScore": 7.6,
-        "userReviewCount": 266
-      },
-      "titleZhSource": "wikidata",
-      "playtime": {
-        "main": 2.5,
-        "extra": 2.8,
-        "complete": 4.1
-      }
-    },
-    {
       "productId": "10008245",
       "title": "The Casting of Frank Stone™",
       "developer": null,
@@ -16066,45 +16231,6 @@
         "main": 20.4,
         "extra": 27.8,
         "complete": 38.9
-      }
-    },
-    {
-      "productId": "10004172",
-      "title": "The Talos Principle 2",
-      "developer": null,
-      "publisher": null,
-      "categories": [
-        "PUZZLE",
-        "ADVENTURE"
-      ],
-      "releaseDate": "2023-11-02T16:00:00Z",
-      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202305/2421/14712498105d05ea2d9ad3cd4d66f55a83b66e9ce3b84bc2.png",
-      "storeUrl": "https://store.playstation.com/en-sg/concept/10004172",
-      "ps4": false,
-      "ps5": true,
-      "tier": 2,
-      "lists": [
-        "catalog"
-      ],
-      "titleZh": "塔罗斯的法则2",
-      "metacritic": {
-        "score": 88,
-        "title": "The Talos Principle 2",
-        "url": "https://www.metacritic.com/game/the-talos-principle-2/",
-        "mustPlay": false,
-        "genres": [
-          "First-Person Adventure"
-        ],
-        "confidence": 1,
-        "releaseDate": "2023-11-02",
-        "userScore": 8.4,
-        "userReviewCount": 254
-      },
-      "titleZhSource": "steam",
-      "playtime": {
-        "main": 20.4,
-        "extra": 31.7,
-        "complete": 38.1
       }
     },
     {
@@ -16987,6 +17113,44 @@
         "main": 1.5,
         "extra": 2,
         "complete": 2.1
+      }
+    },
+    {
+      "productId": "10007968",
+      "title": "Trepang2",
+      "developer": null,
+      "publisher": null,
+      "categories": [
+        "SHOOTER"
+      ],
+      "releaseDate": "2023-10-01T16:00:00Z",
+      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202307/2710/1c5dddf0d4c21ee17b1595b02d4aaf03840a2df70ef80f63.png",
+      "storeUrl": "https://store.playstation.com/en-sg/concept/10007968",
+      "ps4": false,
+      "ps5": true,
+      "tier": 2,
+      "lists": [
+        "catalog"
+      ],
+      "titleZh": "海参2",
+      "metacritic": {
+        "score": 79,
+        "title": "Trepang2",
+        "url": "https://www.metacritic.com/game/trepang2/",
+        "mustPlay": false,
+        "genres": [
+          "FPS"
+        ],
+        "confidence": 1,
+        "releaseDate": "2023-06-21",
+        "userScore": 7.4,
+        "userReviewCount": 154
+      },
+      "titleZhSource": "wikidata",
+      "playtime": {
+        "main": 5.3,
+        "extra": 8.3,
+        "complete": 19.6
       }
     },
     {
@@ -18562,7 +18726,7 @@
       "categories": [
         "STRATEGY"
       ],
-      "releaseDate": "2023-06-20T00:00:00Z",
+      "releaseDate": "2025-07-24T09:00:00Z",
       "image": "https://image.api.playstation.com/vulcan/ap/rnd/202306/0716/e41d253b508f813b83efe92920a463d24fcfd40f93061bb5.png",
       "storeUrl": "https://store.playstation.com/en-sg/concept/10004898",
       "ps4": true,

@@ -1,29 +1,7 @@
 {
   "market": "SG",
-  "fetchedAt": "2026-11-16T08:57:55.765Z",
+  "fetchedAt": "2026-11-23T10:14:24.411Z",
   "games": [
-    {
-      "productId": "9NPDN9R45JX4",
-      "playAnywhere": true,
-      "title": "1000xRESIST",
-      "developer": "sunset visitor 斜陽過客",
-      "publisher": "Fellow Traveller",
-      "shortDescription": "1000xRESIST is a thrilling sci-fi adventure. The year is unknown, and a disease spread by an alien invasion keeps you underground. You are Watcher. You dutifully fulfil your purpose in serving the ALLMOTHER, until the day you discover a shocking secret that changes everything. ",
-      "categories": [
-        "Action & adventure"
-      ],
-      "releaseDate": "2025-11-04T16:00:00.0000000Z",
-      "image": "https://store-images.s-microsoft.com/image/apps.42712.13724740810259939.b66dd818-9d75-4097-b510-7e4f8f43131a.ac32cda4-2fd9-4049-a090-966d3ace3e22",
-      "storeUrl": "https://www.xbox.com/en-us/games/store/_/9NPDN9R45JX4",
-      "titleZh": null,
-      "shortDescriptionZh": "《1000xRESIST》是一款惊心动魄的科幻冒险游戏。故事的年份未知，异星种群入侵，带来了某种疾病，迫使人们逃入地下。你是观灵，侍奉“全人之母”是你的天责，只是某天你得知一个惊天秘密，一切就此改变。 ",
-      "platforms": [
-        "console",
-        "pc"
-      ],
-      "xboxOne": false,
-      "xboxSeries": true
-    },
     {
       "productId": "9P8LR42PTRGJ",
       "playAnywhere": true,
@@ -1497,7 +1475,7 @@
         "Shooter"
       ],
       "releaseDate": "2025-10-15T16:00:00.0000000Z",
-      "image": "https://store-images.s-microsoft.com/image/apps.65421.13835016463632115.666396b5-f6e8-4a0a-ae87-81ee6b77084a.9ca9b47c-fe5e-416f-b0d8-585389838713",
+      "image": "https://store-images.s-microsoft.com/image/apps.41615.13835016463632115.a5cef575-d953-487b-9311-f25cca59bc7c.3fc8dbfb-f70e-4591-a04a-f75028587427",
       "storeUrl": "https://www.xbox.com/en-us/games/store/_/9MWXF3SRD7QN",
       "titleZh": null,
       "shortDescriptionZh": "在《BALL x PIT》这款生存类roguelite游戏中击碎砖石、融合圆球并搭建基地。使用弹性十足的圆球对抗源源不断的敌人，想方设法搜刮深坑中的宝藏以扩建家园、生产资源并招募独特英雄。",
@@ -1595,29 +1573,6 @@
       "shortDescriptionZh": "大熊和大鳥的第二次大冒險，快來下載完整版遊戲！現在就來享受歡樂滿載的經典遊戲，還有傳說中的 Stop'N'Swop 遊戲內容等著你。阿邦的背包在遊戲中將發揮絕佳妙用！",
       "platforms": [
         "console"
-      ],
-      "xboxOne": true,
-      "xboxSeries": true
-    },
-    {
-      "productId": "9N21ZCV0JW6V",
-      "playAnywhere": true,
-      "title": "Barbie™ Horse Trails",
-      "developer": "PHL Collective",
-      "publisher": "Outright Games Ltd.",
-      "shortDescription": "There’s plenty to unlock and discover in Canterbury Trails Park. Ride along as Barbie™, and Barbie with your horse, Lucky on this wild adventure.",
-      "categories": [
-        "Family & kids",
-        "Action & adventure"
-      ],
-      "releaseDate": "2025-10-09T16:00:00.0000000Z",
-      "image": "https://store-images.s-microsoft.com/image/apps.59736.13960600887743581.ba328299-e217-4554-95d0-597345e02b27.619fb50f-5c70-4233-b504-e5e7fdee4a5d",
-      "storeUrl": "https://www.xbox.com/en-us/games/store/_/9N21ZCV0JW6V",
-      "titleZh": "Barbie™ 马儿之旅",
-      "shortDescriptionZh": "坎特伯雷步道公园里可以解锁和发现的内容多得很。快来扮演两Barbie™，与马儿吉祥一起踏上这场狂野冒险吧。",
-      "platforms": [
-        "console",
-        "pc"
       ],
       "xboxOne": true,
       "xboxSeries": true
@@ -2305,7 +2260,7 @@
         "Platformer"
       ],
       "releaseDate": "2019-09-05T01:00:00.0000000Z",
-      "image": "https://store-images.s-microsoft.com/image/apps.55045.13891464908023063.a2b61e88-13f6-441b-9e30-86dbd5d67e01.2b2358ef-ce4a-4ec4-bc0d-d5173d8c3e45",
+      "image": "https://store-images.s-microsoft.com/image/apps.40855.65958767407690020.98622844-3c98-4c9a-8967-6c15ee09f981.3dd74b10-70e4-419f-a91f-4c72fb9dd2af",
       "storeUrl": "https://www.xbox.com/en-us/games/store/_/C3B1V55CDL0C",
       "titleZh": null,
       "shortDescriptionZh": "《Brawlhalla》是一款經典免費遊玩的格鬥遊戲。立即加入這款免費休閒遊戲，內容包含排名賽及與朋友自訂房間一同遊玩的模式。超過百萬玩家、不斷持續更新、超過 40 位獨特傳奇角色。為「Halls of Valhalla」的榮耀而戰！",
@@ -4690,28 +4645,6 @@
       "xboxSeries": true
     },
     {
-      "productId": "BX03760D0QGN",
-      "playAnywhere": true,
-      "title": "DRAGON BALL XENOVERSE 2",
-      "developer": "Dimps Corporation",
-      "publisher": "BANDAI NAMCO Entertainment",
-      "shortDescription": "Dragon Ball Xenoverse 2 is the ultimate Dragon Ball gaming experience, packed with thrilling action, epic battles, and endless customization options. Create your own character, explore Conton City and team up with iconic characters from the series as a teacher to train and be ready to battle against formidable enemies to rescue the flow of History!",
-      "categories": [
-        "Action & adventure"
-      ],
-      "releaseDate": "2016-10-28T00:00:00.0000000Z",
-      "image": "https://store-images.s-microsoft.com/image/apps.32513.63336639312113079.ceb7d6d9-5c03-4721-ab3f-09019902f961.e4eb532e-0d8b-41c0-ac6a-dbeb6ff4e9dd",
-      "storeUrl": "https://www.xbox.com/en-us/games/store/_/BX03760D0QGN",
-      "titleZh": "七龙珠 异战2",
-      "shortDescriptionZh": "※本产品另有「数字豪华版」「数字特别版」供您选购。请勿重复购买。\r\n\r\n属于你的故事、你的自创角、你的七龙珠世界──\r\n\r\n《DRAGON BALL XENOVERSE 2》是一款动作魄力十足、战斗壮烈，并且具有无限自定义要素的七龙珠游戏。快到游戏内建立自创角探索“肯特都”，并与各个以老师身分登场的角色组队训练，挺身战斗，守护七龙珠的历史吧！\r\n随着游戏的发展，将可以自由编辑角色的外表、能力、招式等内容，创造出充满个人特色的强大战士！\r\n除此之外，《DRAGON BALL XENOVERSE 2》内还具有连机游玩模式，可跟世界各地的玩家展开史诗级的战斗，或是参加袭击头目战，一同对抗邪恶的敌人！\r\n现在就前往持续更新带来新发现及新体验的肯特都吧！\r\n\r\n属于你的战士\r\n可利用多样的自定义项目，创造出你原创的风格及个性的角色。设定种族、外观、能力甚至是招式，创造出你独一无二的战士吧。\r\n\r\n无",
-      "platforms": [
-        "console",
-        "pc"
-      ],
-      "xboxOne": true,
-      "xboxSeries": true
-    },
-    {
       "productId": "9NFQ1XMXDLN6",
       "playAnywhere": true,
       "title": "DreamWorks Gabby’s Dollhouse: Ready to Party",
@@ -6138,30 +6071,6 @@
       "xboxSeries": true
     },
     {
-      "productId": "9NBZ7Z3JRXQ8",
-      "playAnywhere": true,
-      "title": "Firefighting Simulator - The Squad",
-      "developer": "Chronos Unterhaltungssoftware UG",
-      "publisher": "astragon Entertainment",
-      "shortDescription": "Fire alert incoming! With Firefighting Simulator-The Squad, you can become part of a major US city's firefighting team and experience how it feels to fight fires. ",
-      "categories": [
-        "Action & adventure",
-        "Simulation",
-        "Strategy"
-      ],
-      "releaseDate": "2022-12-06T08:00:00.0000000Z",
-      "image": "https://store-images.s-microsoft.com/image/apps.37983.13574093128038227.7f017f9d-a7e7-46d3-ac09-ad5cece1a687.d4771ae5-9b57-4a43-8021-142acfe2e595",
-      "storeUrl": "https://www.xbox.com/en-us/games/store/_/9NBZ7Z3JRXQ8",
-      "titleZh": null,
-      "shortDescriptionZh": "火警响了！在《模拟消防英豪：小分队》中，你可以化身美国一座重要城市里的消防队队员，体验一把灭火的感觉。",
-      "platforms": [
-        "console",
-        "pc"
-      ],
-      "xboxOne": true,
-      "xboxSeries": true
-    },
-    {
       "productId": "9N8RKWJT32L4",
       "playAnywhere": true,
       "title": "Firefighting Simulator: Ignite",
@@ -6235,7 +6144,7 @@
       "title": "Football Manager 27",
       "developer": "Sports Interactive",
       "publisher": "SEGA",
-      "shortDescription": "Choose the club. Shape the squad. Set the tactics as the manager of the world’s greatest football clubs. FM27 is where footballing beliefs become reality in a living breathing football world that blends strategy with RPG in the ultimate sport simulation game.",
+      "shortDescription": "Choose the club. Shape the squad. Set the tactics as the manager of the world’s greatest football clubs. FM27 is where footballing beliefs become reality in a living breathing football world that blends strategy with RPG in the ultimate sports simulation game.",
       "categories": [
         "Simulation",
         "Sports"
@@ -6920,7 +6829,7 @@
         "Family & kids"
       ],
       "releaseDate": "2022-11-17T00:00:00.0000000Z",
-      "image": "https://store-images.s-microsoft.com/image/apps.47149.13691300234764634.6bd09c5e-3ea8-4ca5-9bd9-98e21eb55d43.22b4756b-4e8e-43dd-99b3-f86402687874",
+      "image": "https://store-images.s-microsoft.com/image/apps.38438.13691300234764634.9df58869-5b63-4949-9867-599eb0b0c79d.4582fbba-735b-4bf1-8678-41f7537ff4bf",
       "storeUrl": "https://www.xbox.com/en-us/games/store/_/9NMB4T25W817",
       "titleZh": "山羊模拟器3",
       "shortDescriptionZh": "Pilgor重出江湖！\n \n召集伙伴一起进入《Goat Simulator 3》的世界，在极具真实感的农场沙盒场景中体验一场全新冒险。最多可邀请三位好友进行本地游戏或线上合作，既可组队厮杀，也能在小游戏中拼个你死我活，当然，恐怕从此连朋友都没得做。",
@@ -6943,7 +6852,7 @@
         "Action & adventure"
       ],
       "releaseDate": "2023-12-07T00:00:00.0000000Z",
-      "image": "https://store-images.s-microsoft.com/image/apps.47149.14148334348309617.d7ab70e3-9d1d-4489-b8b9-a2b9be7054bb.b1519ab1-017b-4c25-a2d8-2cb283a46821",
+      "image": "https://store-images.s-microsoft.com/image/apps.38438.14148334348309617.3cafe4a3-45e4-4621-afd6-e10feca03d19.34c1614e-1c5a-4e9b-abf5-06c6adb5cb66",
       "storeUrl": "https://www.xbox.com/en-us/games/store/_/9PDS2N82QNXG",
       "titleZh": "山羊模拟器3（Windows版）",
       "shortDescriptionZh": "Pilgor重出江湖！\n \n召集伙伴一起进入《Goat Simulator 3》的世界，在极具真实感的农场沙盒场景中体验一场全新冒险。最多可邀请三位好友进行本地游戏或线上合作，既可组队厮杀，也能在小游戏中拼个你死我活，当然，恐怕从此连朋友都没得做。",
@@ -6966,7 +6875,7 @@
         "Family & kids"
       ],
       "releaseDate": "2024-10-24T13:00:00.0000000Z",
-      "image": "https://store-images.s-microsoft.com/image/apps.47149.13719917860433649.aae29470-5649-4ad1-abf1-81f29d7c6bc8.8143a4c0-41a8-4b4c-9c97-94c4e223eec4",
+      "image": "https://store-images.s-microsoft.com/image/apps.38438.13719917860433649.8239cf63-0e5a-4cc1-afde-9d04991920d2.732ea8ec-a2fe-4a7f-95f9-bc23006a6258",
       "storeUrl": "https://www.xbox.com/en-us/games/store/_/9NL3468NRPBG",
       "titleZh": "山羊模拟器3（Xbox One版）",
       "shortDescriptionZh": "Pilgor重出江湖！\n \n召集伙伴一起进入《Goat Simulator 3》的世界，在极具真实感的农场沙盒场景中体验一场全新冒险。最多可邀请三位好友进行本地游戏或线上合作，既可组队厮杀，也能在小游戏中拼个你死我活，当然，恐怕从此连朋友都没得做。",
@@ -7038,29 +6947,6 @@
       "storeUrl": "https://www.xbox.com/en-us/games/store/_/9PBG4MTM3JJC",
       "titleZh": "GRAVHOUNDS (游戏预览版)",
       "shortDescriptionZh": "此游戏是在制品。 可能会随时间更改，亦可能会作为最终产品发布。 请仅在您熟悉此未完成游戏的当前状态下购买。 GRAVHOUNDS是一款可供1-4名玩家合作游玩的动作建造游戏。你们将共同降落至敌对星球，应对遵循真实物理法则的混乱场面，建造并守护基地，并要在沦为外星人的食物之前，尽可能地带着所有物品撤离！坚守的时间越久，危险就越大……但奖励也越丰厚。",
-      "platforms": [
-        "console",
-        "pc"
-      ],
-      "xboxOne": false,
-      "xboxSeries": true
-    },
-    {
-      "productId": "9N36BLQF3FX6",
-      "playAnywhere": true,
-      "title": "Great God Grove",
-      "developer": "LimboLane",
-      "publisher": "Fellow Traveller",
-      "shortDescription": "THE WORLD IS ENDING AND THE GODS ARE SQUABBLING! Suck up and launch dialogue in a world of puzzles, puppets, and weird gods… or THE RIFT WILL CONSUME US ALL!",
-      "categories": [
-        "Action & adventure",
-        "Puzzle & trivia"
-      ],
-      "releaseDate": "2024-11-15T16:00:00.0000000Z",
-      "image": "https://store-images.s-microsoft.com/image/apps.49217.13938047926882205.478db89a-539b-4b20-956d-db969f740012.51327afc-1102-47d8-8243-0a7e592ceb44",
-      "storeUrl": "https://www.xbox.com/en-us/games/store/_/9N36BLQF3FX6",
-      "titleZh": null,
-      "shortDescriptionZh": "THE WORLD IS ENDING AND THE GODS ARE SQUABBLING! Suck up and launch dialogue in a world of puzzles, puppets, and weird gods… or THE RIFT WILL CONSUME US ALL!",
       "platforms": [
         "console",
         "pc"
@@ -9899,28 +9785,6 @@
       "xboxSeries": true
     },
     {
-      "productId": "9P8XJRLCLH2P",
-      "playAnywhere": true,
-      "title": "Moonlighter",
-      "developer": "Digital Sun",
-      "publisher": "11 bit studios",
-      "shortDescription": "Moonlighter is an Action RPG with rogue-lite elements that demonstrates two sides of the coin – revealing everyday routines of Will, an adventurous shopkeeper that secretly dreams of becoming a hero.",
-      "categories": [
-        "Action & adventure"
-      ],
-      "releaseDate": "2018-05-29T13:00:00.0000000Z",
-      "image": "https://store-images.s-microsoft.com/image/apps.27309.14078999020725962.f9f4d516-290a-4fec-820e-f71d575013d8.781a4a00-3d6d-477f-987a-a7b734ab1fd1",
-      "storeUrl": "https://www.xbox.com/en-us/games/store/_/9P8XJRLCLH2P",
-      "titleZh": null,
-      "shortDescriptionZh": "每一次冒险都会有所收获\r\n在一次考古挖掘中，发现了一组古门。不久，人们便发现这些古道通往不同的王国和维界。挖掘遗址附近，还发现了一座叫尼罗卡的商业小村庄 — 为英勇无畏的冒险家呈献不可估量的宝藏。\r\n\r\n《夜勤人》(Moonlighter) 是一款采用大量类 rogue 元素的动作角色扮演游戏，展现了威尔的日常生活。威尔是个敢作敢为的掌柜，做着一个英雄梦。\r\n\r\n看店\r\n在尼罗卡村做生意时，你可以甩卖商品、精心定价、管理金库、招募售货员和升级商店。不过你得小心谨慎 — 有些人很阴险，可能会偷窃你的贵重商品！\r\n\r\n有格调地战斗\r\n打败各种敌人和 boss，揭开艰难而深奥的战斗机制。战斗的深奥程度取决于武器、天时、地利、敌人和商品的辅助效果。自如地培养自己专属的战斗风格。\r\n\r\n重振村庄\r\n在重振这座小商业村庄的繁荣时，了解其他村民。协助建立新业务，看着业务在这尼罗卡的田园村庄逐渐发展。\r\n",
-      "platforms": [
-        "console",
-        "pc"
-      ],
-      "xboxOne": true,
-      "xboxSeries": true
-    },
-    {
       "productId": "9NDJX252Q5BW",
       "playAnywhere": true,
       "title": "Moonlighter 2: The Endless Vault",
@@ -10882,6 +10746,30 @@
       "xboxSeries": true
     },
     {
+      "productId": "9N3P3TRJGWV0",
+      "playAnywhere": false,
+      "title": "PAW Patrol™: Dino World",
+      "developer": "3DClouds",
+      "publisher": "Outright Games Ltd.",
+      "shortDescription": "Join the PAW Patrol and Rex on colossal missions across Dino Island. Create roar-some looks, play minigames with friends and more. ",
+      "categories": [
+        "Family & kids",
+        "Action & adventure",
+        "Platformer"
+      ],
+      "releaseDate": "2026-07-30T16:00:00.0000000Z",
+      "image": "https://store-images.s-microsoft.com/image/apps.23698.14003155671712527.e2286374-c296-44cb-8b6c-1bb5b97b583a.6e26181c-b9e8-4402-8d4b-77f3dcadcd79",
+      "storeUrl": "https://www.xbox.com/en-us/games/store/_/9N3P3TRJGWV0",
+      "titleZh": "汪汪队立大功：恐龙世界",
+      "shortDescriptionZh": "跟汪汪队和乐乐登恐龙岛做任务。打造外观，玩小游戏。 ",
+      "platforms": [
+        "console",
+        "pc"
+      ],
+      "xboxOne": false,
+      "xboxSeries": true
+    },
+    {
       "productId": "9PHGK0538TXM",
       "playAnywhere": false,
       "title": "Pax Dei",
@@ -11081,30 +10969,6 @@
         "pc"
       ],
       "xboxOne": true,
-      "xboxSeries": true
-    },
-    {
-      "productId": "9NRHQLZX3900",
-      "playAnywhere": true,
-      "title": "Pigeon Simulator",
-      "developer": "tinyBuild Riga",
-      "publisher": "tinyBuild",
-      "shortDescription": "Born to protect, forced to pigeon.",
-      "categories": [
-        "Action & adventure",
-        "Simulation",
-        "Family & kids"
-      ],
-      "releaseDate": "2025-11-11T17:00:00.0000000Z",
-      "image": "https://store-images.s-microsoft.com/image/apps.63629.14382953481681867.8b1ccf01-d587-4b7f-afbc-ee46cb87b3d4.69ed27fb-c1a2-4c19-a803-a9f289039e26",
-      "storeUrl": "https://www.xbox.com/en-us/games/store/_/9NRHQLZX3900",
-      "titleZh": null,
-      "shortDescriptionZh": "Born to protect, forced to pigeon.",
-      "platforms": [
-        "console",
-        "pc"
-      ],
-      "xboxOne": false,
       "xboxSeries": true
     },
     {
@@ -11361,28 +11225,6 @@
       "storeUrl": "https://www.xbox.com/en-us/games/store/_/9P2HHT3VS7MP",
       "titleZh": "速速上菜！",
       "shortDescriptionZh": "烹饪并端上菜肴，设计并装饰餐厅，在程序生成的各个地点获取新的解锁、技能以及菜肴从而拓展你的美食王国。永久Roguelite进行模式和经典烹饪游戏的结合。雇佣好友 - 或者自己搞定一切！",
-      "platforms": [
-        "console",
-        "pc"
-      ],
-      "xboxOne": true,
-      "xboxSeries": true
-    },
-    {
-      "productId": "9P0NPLQ9P1DB",
-      "playAnywhere": true,
-      "title": "Police Simulator: Patrol Officers",
-      "developer": "Aesir Interactive",
-      "publisher": "astragon Entertainment GmbH",
-      "shortDescription": "POLICE SIMULATOR: PATROL OFFICERS offers a Simulation Mode for veteran players looking for the most authentic experience, as well as a Casual Mode for players who want a more relaxing patrol around the streets of Brighton. ",
-      "categories": [
-        "Simulation"
-      ],
-      "releaseDate": "2022-11-10T08:00:00.0000000Z",
-      "image": "https://store-images.s-microsoft.com/image/apps.26366.14523320294659833.0e9cb134-00a8-4d23-9793-93834d8d61ef.9b9e6bbe-69b3-4cd9-8509-3de264dfc1a2",
-      "storeUrl": "https://www.xbox.com/en-us/games/store/_/9P0NPLQ9P1DB",
-      "titleZh": null,
-      "shortDescriptionZh": "《POLICE SIMULATOR:PATROL OFFICERS》提供模拟和休闲两种模式：模拟模式适合那些追求最真实体验的经验丰富的玩家；休闲模式则适合那些想在Brighton街头更轻松地巡逻的玩家。 ",
       "platforms": [
         "console",
         "pc"
@@ -11944,30 +11786,6 @@
       "storeUrl": "https://www.xbox.com/en-us/games/store/_/9P8JRMWRQP4H",
       "titleZh": null,
       "shortDescriptionZh": "一座名为红霞岛的小镇日前遭到了一群血族的围攻，他们切断了小岛与外界的联系。你将与少数幸存者一起受困于此，在这款开放世界第一人称射击动作游戏中，单打独斗或组队联手吧。",
-      "platforms": [
-        "console",
-        "pc"
-      ],
-      "xboxOne": false,
-      "xboxSeries": true
-    },
-    {
-      "productId": "9P81K2C8RBF4",
-      "playAnywhere": true,
-      "title": "Relic Hunters Legend",
-      "developer": "Rogue Snail",
-      "publisher": "Rogue Snail",
-      "shortDescription": "A Top-Down Shooter/Looter RPG with a touching story inspired by JRPG classics. Shoot enemies, get loot, and customize your characters. Multiple endgame systems and over 100 hours of play await you solo or up to 4-player co-op!",
-      "categories": [
-        "Role playing",
-        "Action & adventure",
-        "Shooter"
-      ],
-      "releaseDate": "2025-08-14T15:00:00.0000000Z",
-      "image": "https://store-images.s-microsoft.com/image/apps.37208.14097016447581693.ee94877f-b509-44d9-abed-33614d4bfc2b.bc2320d7-e0dd-4e46-91d9-33b920008b14",
-      "storeUrl": "https://www.xbox.com/en-us/games/store/_/9P81K2C8RBF4",
-      "titleZh": null,
-      "shortDescriptionZh": "一款受经典 JRPG 启发的 [b]俯视角射击/Looter RPG，拥有感人至深的故事。射击敌人、收集战利品并自定义角色。多种终局内容和 100 多小时的游戏体验，支持 [b]单人或最多 4 人合作游玩！",
       "platforms": [
         "console",
         "pc"
@@ -14773,7 +14591,7 @@
         "Other"
       ],
       "releaseDate": "2024-06-30T07:00:00.0000000Z",
-      "image": "https://store-images.s-microsoft.com/image/apps.25250.14088967971354578.6905da5e-eaf6-4f51-aabc-e221a5476323.f1a617e3-f1f9-4e8f-86e7-96d2c3182edf",
+      "image": "https://store-images.s-microsoft.com/image/apps.62129.14088967971354578.21f9976e-3fb0-4fe0-89fd-e7a4a3274e5d.64035029-25d5-4634-ac10-81ac3078037b",
       "storeUrl": "https://www.xbox.com/en-us/games/store/_/9P8FBXKMCLWC",
       "titleZh": null,
       "shortDescriptionZh": "《The First Descendant》是一款以虚幻引擎5为基础，可跨平台游玩（free-to-play）的新一代第3人称打宝射击游戏。 ",
@@ -15699,29 +15517,6 @@
       ],
       "xboxOne": false,
       "xboxSeries": false
-    },
-    {
-      "productId": "9PHTX5QZ035T",
-      "playAnywhere": true,
-      "title": "Total Chaos",
-      "developer": "Trigger Happy Interactive, Black Sheep Studio",
-      "publisher": "Infogrames, Atari, Apogee Entertainment",
-      "shortDescription": "Fort Oasis is no paradise—it's a decaying nightmare where reality crumbles. The creator of Turbo Overkill unleashes survival-horror stacked with mysteries and monstrosities. Scavenge to craft weapons, while a voice on your walkie-talkie guides you into the island's depths.",
-      "categories": [
-        "Shooter",
-        "Action & adventure"
-      ],
-      "releaseDate": "2025-11-20T19:00:00.0000000Z",
-      "image": "https://store-images.s-microsoft.com/image/apps.28442.14224411830682092.a75ca261-09af-4d3c-9aa3-170861aaf880.9b048914-2a7a-4761-92ad-b34030a60d61",
-      "storeUrl": "https://www.xbox.com/en-us/games/store/_/9PHTX5QZ035T",
-      "titleZh": null,
-      "shortDescriptionZh": "绿洲堡绝非天堂——这是一场腐朽的恐怖魇梦，现实在此逐渐崩坏。《Total Chaos》是一款充满谜团与畸变怪物的生存恐怖游戏。你需在废墟中搜寻废料打造武器，并跟随对讲机里神秘声音的指引，深入这座岛屿的黑暗腹地。",
-      "platforms": [
-        "console",
-        "pc"
-      ],
-      "xboxOne": false,
-      "xboxSeries": true
     },
     {
       "productId": "9PC4RWP34M2D",
@@ -17081,30 +16876,6 @@
       "xboxSeries": true
     },
     {
-      "productId": "9ND3HTTQ0GKB",
-      "playAnywhere": true,
-      "title": "Winter Burrow",
-      "developer": "Pine Creek Games",
-      "publisher": "Noodlecake",
-      "shortDescription": "Winter Burrow is a cozy woodland survival game about a mouse returning home to restore their childhood burrow. Explore, gather resources, craft, knit warm sweaters, bake pies and meet the locals.",
-      "categories": [
-        "Simulation",
-        "Other",
-        "Action & adventure"
-      ],
-      "releaseDate": "2025-11-12T16:00:00.0000000Z",
-      "image": "https://store-images.s-microsoft.com/image/apps.17059.13551922362408999.6a1ab142-ad0f-4a13-b0ba-9fcbb7182271.7ccb83f6-23a8-4dc2-af72-26b158ad9746",
-      "storeUrl": "https://www.xbox.com/en-us/games/store/_/9ND3HTTQ0GKB",
-      "titleZh": null,
-      "shortDescriptionZh": "Winter Burrow 是一款关于一只小鼠回家修复它儿时洞穴的温馨森林生存游戏。探索、收集资源、制作工具、编织温暖的毛衣、烘焙馅饼并与当地居民见面。",
-      "platforms": [
-        "console",
-        "pc"
-      ],
-      "xboxOne": true,
-      "xboxSeries": true
-    },
-    {
       "productId": "9N9X9PC8V9CP",
       "playAnywhere": true,
       "title": "Wo Long: Fallen Dynasty",
@@ -17479,50 +17250,6 @@
       ],
       "xboxOne": true,
       "xboxSeries": true
-    },
-    {
-      "productId": "BRJNRZ9N734V",
-      "playAnywhere": false,
-      "title": "Wreckfest",
-      "developer": "Bugbear Entertainment",
-      "publisher": "THQ Nordic",
-      "shortDescription": "Break the rules and take full-contact racing to the limit with Wreckfest! \r\n\r\n\r\n\r\n\r\n\r\nExpect epic crashes, neck-to-neck fights over the finish line and brand-new ways for metal to bend – These are the once-in-a-lifetime moments that can only be achieved in Wreckfest, with its true-to-life physics simulation crafted by legendary developer Bugbear, who also brought you FlatOut 1 & 2!\r\n\r\n\r\n\r\n\r\n\r\nBurn rubber and shred metal in the ultimate driving playground!",
-      "categories": [
-        "Action & adventure",
-        "Racing & flying"
-      ],
-      "releaseDate": "2019-08-26T16:00:00.0000000Z",
-      "image": "https://store-images.s-microsoft.com/image/apps.62864.69762792333465121.4086c71f-fab9-4c14-b959-3e77164a74cf.20973bfd-77f7-41d0-8e0a-7cb51d9f8add",
-      "storeUrl": "https://www.xbox.com/en-us/games/store/_/BRJNRZ9N734V",
-      "titleZh": null,
-      "shortDescriptionZh": "在《Wreckfest》里打破规则，感受极限赛车！\r\n\r\n期待史诗般的碰撞、终点线前并驾齐驱的争斗和全新的弯曲金属的方式——这些千载难逢的瞬间只能在《Wreckfest》里实现，它忠于生活的物理模拟是由传奇开发商Bugbear制作，就是他们创造了《FlatOut》1和2！\r\n\r\n在终极驾驶场上燃烧橡胶、撕碎金属吧！",
-      "platforms": [
-        "console"
-      ],
-      "xboxOne": true,
-      "xboxSeries": true
-    },
-    {
-      "productId": "9NG06CSMM97P",
-      "playAnywhere": false,
-      "title": "Wreckfest",
-      "developer": "Bugbear Entertainment",
-      "publisher": "THQ Nordic",
-      "shortDescription": "Break the rules and take full-contact racing to the limit with Wreckfest! \r\n\r\nExpect epic crashes, neck-to-neck fights over the finish line and brand-new ways for metal to bend – These are the once-in-a-lifetime moments that can only be achieved in Wreckfest, with its true-to-life physics simulation crafted by legendary developer Bugbear, who also brought you FlatOut 1 & 2!\r\n\r\nBurn rubber and shred metal in the ultimate driving playground!",
-      "categories": [
-        "Action & adventure",
-        "Racing & flying"
-      ],
-      "releaseDate": "2021-02-18T00:00:00.0000000Z",
-      "image": "https://store-images.s-microsoft.com/image/apps.62864.13589258961846020.5e95ec4c-44cb-4b39-8217-927890b74c94.2db605c4-0ddc-4af6-a7fe-27fa24741872",
-      "storeUrl": "https://www.xbox.com/en-us/games/store/_/9NG06CSMM97P",
-      "titleZh": null,
-      "shortDescriptionZh": "在《Wreckfest》里打破规则，感受极限赛车！\r\n\r\n期待史诗般的碰撞、终点线前并驾齐驱的争斗和全新的弯曲金属的方式——这些千载难逢的瞬间只能在《Wreckfest》里实现，它忠于生活的物理模拟是由传奇开发商Bugbear制作，就是他们创造了《FlatOut》1和2！\r\n\r\n在终极驾驶场上燃烧橡胶、撕碎金属吧！",
-      "platforms": [
-        "pc"
-      ],
-      "xboxOne": false,
-      "xboxSeries": false
     },
     {
       "productId": "9NPRHD8GQKQS",

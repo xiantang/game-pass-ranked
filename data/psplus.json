@@ -1,7 +1,7 @@
 {
   "service": "psplus",
   "market": "SG",
-  "fetchedAt": "2026-11-16T08:57:58.041Z",
+  "fetchedAt": "2026-11-23T10:14:26.220Z",
   "games": [
     {
       "productId": "10007645",
@@ -813,8 +813,8 @@
       "categories": [
         "ROLE_PLAYING_GAMES"
       ],
-      "releaseDate": "2023-03-23T16:00:00Z",
-      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202209/0107/w3plTnuSWMWg5jJbIUe6UMLW.png",
+      "releaseDate": "2023-03-22T16:00:00Z",
+      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202209/0107/qiiQyVfE5FrUO1loLJZkn7t7.png",
       "storeUrl": "https://store.playstation.com/en-sg/concept/10005432",
       "ps4": true,
       "ps5": true,
@@ -838,6 +838,25 @@
       "image": "https://image.api.playstation.com/vulcan/ap/rnd/202407/1616/47404eac92226b1142c89e3098898a2c816ed246591bd674.png",
       "storeUrl": "https://store.playstation.com/en-sg/concept/10002689",
       "ps4": false,
+      "ps5": true,
+      "tier": 2,
+      "lists": [
+        "catalog"
+      ],
+      "titleZh": null
+    },
+    {
+      "productId": "10007896",
+      "title": "Atomfall",
+      "developer": null,
+      "publisher": null,
+      "categories": [
+        "ADVENTURE"
+      ],
+      "releaseDate": "2025-03-27T14:00:00Z",
+      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202501/0709/b2ee4642335bdc52702636666f5dd4af74a50ea71987f7c9.png",
+      "storeUrl": "https://store.playstation.com/en-sg/concept/10007896",
+      "ps4": true,
       "ps5": true,
       "tier": 2,
       "lists": [
@@ -1659,16 +1678,16 @@
       "titleZh": null
     },
     {
-      "productId": "10008264",
-      "title": "Cricket 24",
+      "productId": "10013889",
+      "title": "Cricket 26 - The Official Game of the Ashes",
       "developer": null,
       "publisher": null,
       "categories": [
         "SPORTS"
       ],
-      "releaseDate": "2023-10-04T13:00:00Z",
-      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202309/0813/81ab4b5e5fc8aeba84d3ce3fb7aeede9f00bbab93d9c9c60.png",
-      "storeUrl": "https://store.playstation.com/en-sg/concept/10008264",
+      "releaseDate": "2025-11-19T14:00:00Z",
+      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202510/1410/eade5a7a3e4292d77b5c60771f68c45870f8b6c33058c74b.png",
+      "storeUrl": "https://store.playstation.com/en-sg/concept/10013889",
       "ps4": true,
       "ps5": true,
       "tier": 2,
@@ -1930,6 +1949,25 @@
         "catalog"
       ],
       "titleZh": "Death end re;Quest 死亡终局 轮回试炼"
+    },
+    {
+      "productId": "10001538",
+      "title": "DEATH STRANDING 2: ON THE BEACH",
+      "developer": null,
+      "publisher": null,
+      "categories": [
+        "ACTION"
+      ],
+      "releaseDate": "2025-06-25T16:00:00Z",
+      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202502/2711/cbc6c3135660ec68eacc766959a766b36d7ce3fa6010ca88.png",
+      "storeUrl": "https://store.playstation.com/en-sg/concept/10001538",
+      "ps4": false,
+      "ps5": true,
+      "tier": 2,
+      "lists": [
+        "catalog"
+      ],
+      "titleZh": null
     },
     {
       "productId": "234585",
@@ -2344,6 +2382,25 @@
       "titleZh": "DOOM II"
     },
     {
+      "productId": "10010018",
+      "title": "DRAGON QUEST III HD-2D Remake",
+      "developer": null,
+      "publisher": null,
+      "categories": [
+        "ROLE_PLAYING_GAMES"
+      ],
+      "releaseDate": "2024-11-13T16:00:00Z",
+      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202405/1508/2d8a60c46eb99acc83c22ebd4024acec0beee526c5acb0cf.png",
+      "storeUrl": "https://store.playstation.com/en-sg/concept/10010018",
+      "ps4": false,
+      "ps5": true,
+      "tier": 2,
+      "lists": [
+        "catalog"
+      ],
+      "titleZh": "勇者斗恶龙III HD-2D Remake"
+    },
+    {
       "productId": "232591",
       "title": "Dragon Star Varnir",
       "developer": null,
@@ -2490,8 +2547,8 @@
       "categories": [
         "ACTION"
       ],
-      "releaseDate": "2015-01-28T17:00:00Z",
-      "image": "https://image.api.playstation.com/cdn/HP0106/CUSA01577_00/yT3jXoR0nGrmYz5Ujq8kbwom3tmLBwymAWGpl8PsrSZDOdxZJMMIDbaSo3Ggto57.png",
+      "releaseDate": "2015-02-24T17:00:00Z",
+      "image": "https://image.api.playstation.com/cdn/UP4108/CUSA01632_00/aYzsdKhQDOGr1T6wwKpbtvB9kAEC9SR0CV5OkJqk7f44jRHhNeGNXGImHagGwz8F.png",
       "storeUrl": "https://store.playstation.com/en-sg/concept/221097",
       "ps4": true,
       "ps5": false,
@@ -3275,6 +3332,25 @@
       "titleZh": "Siren - 死魂曲"
     },
     {
+      "productId": "10011083",
+      "title": "FREEDOM WARS Remastered",
+      "developer": null,
+      "publisher": null,
+      "categories": [
+        "ACTION"
+      ],
+      "releaseDate": "2025-01-08T16:00:00Z",
+      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202412/0409/ac0710144bc0e2854c0ebc6c9544e0f415d1f7b590ef0826.png",
+      "storeUrl": "https://store.playstation.com/en-sg/concept/10011083",
+      "ps4": true,
+      "ps5": true,
+      "tier": 3,
+      "lists": [
+        "classics"
+      ],
+      "titleZh": null
+    },
+    {
       "productId": "10008137",
       "title": "G-Police",
       "developer": null,
@@ -3490,26 +3566,6 @@
       "titleZh": null
     },
     {
-      "productId": "201930",
-      "title": "Grand Theft Auto V",
-      "developer": null,
-      "publisher": null,
-      "categories": [
-        "ADVENTURE",
-        "ACTION"
-      ],
-      "releaseDate": "2022-06-16T00:00:00Z",
-      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202203/1409/oltI7Zc96usbdvhVVXcV1EAi.png",
-      "storeUrl": "https://store.playstation.com/en-sg/concept/201930",
-      "ps4": true,
-      "ps5": true,
-      "tier": 2,
-      "lists": [
-        "catalog"
-      ],
-      "titleZh": null
-    },
-    {
       "productId": "10008233",
       "title": "Grandia",
       "developer": null,
@@ -3677,6 +3733,25 @@
       "releaseDate": "2025-09-04T08:00:00Z",
       "image": "https://image.api.playstation.com/vulcan/ap/rnd/202505/1208/881d62059f98b7d5191eae48029004d5052df238da708d5b.png",
       "storeUrl": "https://store.playstation.com/en-sg/concept/10005051",
+      "ps4": false,
+      "ps5": true,
+      "tier": 2,
+      "lists": [
+        "catalog"
+      ],
+      "titleZh": null
+    },
+    {
+      "productId": "10001996",
+      "title": "Hell Let Loose",
+      "developer": null,
+      "publisher": null,
+      "categories": [
+        "SHOOTER"
+      ],
+      "releaseDate": "2021-10-04T16:00:00Z",
+      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202506/2316/86150b8e592e33e766539e1f4250ec79f097b8bd02509381.png",
+      "storeUrl": "https://store.playstation.com/en-sg/concept/10001996",
       "ps4": false,
       "ps5": true,
       "tier": 2,
@@ -4668,6 +4743,26 @@
       "titleZh": "人中之龙８"
     },
     {
+      "productId": "10011704",
+      "title": "Like a Dragon: Pirate Yakuza in Hawaii",
+      "developer": null,
+      "publisher": null,
+      "categories": [
+        "ADVENTURE",
+        "ACTION"
+      ],
+      "releaseDate": "2025-02-20T16:00:00Z",
+      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202408/1401/5cbfb4502807fef739169f7e9bdd0cd615d7a86ce4e6af82.png",
+      "storeUrl": "https://store.playstation.com/en-sg/concept/10011704",
+      "ps4": true,
+      "ps5": true,
+      "tier": 2,
+      "lists": [
+        "catalog"
+      ],
+      "titleZh": "人中之龙８外传 Pirates in Hawaii"
+    },
+    {
       "productId": "10004655",
       "title": "LocoRoco Midnight Carnival",
       "developer": null,
@@ -5390,6 +5485,26 @@
         "catalog"
       ],
       "titleZh": "真人快打™ 1"
+    },
+    {
+      "productId": "10016581",
+      "title": "MotoGP™26",
+      "developer": null,
+      "publisher": null,
+      "categories": [
+        "SPORTS",
+        "RACING"
+      ],
+      "releaseDate": "2026-04-28T16:00:00Z",
+      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202602/2015/bb1ac61cfe78e0f00e4ee4b3112050f93d6978a150c59cda.png",
+      "storeUrl": "https://store.playstation.com/en-sg/concept/10016581",
+      "ps4": false,
+      "ps5": true,
+      "tier": 2,
+      "lists": [
+        "catalog"
+      ],
+      "titleZh": null
     },
     {
       "productId": "10010951",
@@ -6542,27 +6657,6 @@
       "titleZh": null
     },
     {
-      "productId": "209441",
-      "title": "Red Dead Redemption 2",
-      "developer": null,
-      "publisher": null,
-      "categories": [
-        "UNIQUE",
-        "ADVENTURE",
-        "ACTION"
-      ],
-      "releaseDate": "2018-10-25T16:00:00Z",
-      "image": "https://image.api.playstation.com/cdn/UP1004/CUSA03041_00/Hpl5MtwQgOVF9vJqlfui6SDB5Jl4oBSq.png",
-      "storeUrl": "https://store.playstation.com/en-sg/concept/209441",
-      "ps4": true,
-      "ps5": false,
-      "tier": 2,
-      "lists": [
-        "catalog"
-      ],
-      "titleZh": null
-    },
-    {
       "productId": "10005150",
       "title": "Resident Evil 2",
       "developer": null,
@@ -7426,6 +7520,25 @@
       "titleZh": "索尼克×夏特 世代重启"
     },
     {
+      "productId": "10013858",
+      "title": "Soul Reaver 2",
+      "developer": null,
+      "publisher": null,
+      "categories": [
+        "ACTION"
+      ],
+      "releaseDate": "2026-11-17T00:00:00Z",
+      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202610/0712/34a8ca5c16ad9bdaa0b364526a71862491bdb6952e6a067f.png",
+      "storeUrl": "https://store.playstation.com/en-sg/concept/10013858",
+      "ps4": true,
+      "ps5": true,
+      "tier": 3,
+      "lists": [
+        "classics"
+      ],
+      "titleZh": null
+    },
+    {
       "productId": "10016210",
       "title": "SOULCALIBUR III",
       "developer": null,
@@ -8244,25 +8357,6 @@
       "titleZh": null
     },
     {
-      "productId": "10007988",
-      "title": "Thank Goodness You're Here!",
-      "developer": null,
-      "publisher": null,
-      "categories": [
-        "ACTION"
-      ],
-      "releaseDate": "2024-08-01T16:00:00Z",
-      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202308/1718/da9d5ae60787d113afe56a44c1a13c03a89e628d60ab7e2e.png",
-      "storeUrl": "https://store.playstation.com/en-sg/concept/10007988",
-      "ps4": true,
-      "ps5": true,
-      "tier": 2,
-      "lists": [
-        "catalog"
-      ],
-      "titleZh": null
-    },
-    {
       "productId": "10008245",
       "title": "The Casting of Frank Stone™",
       "developer": null,
@@ -8714,26 +8808,6 @@
       "storeUrl": "https://store.playstation.com/en-sg/concept/232357",
       "ps4": true,
       "ps5": false,
-      "tier": 2,
-      "lists": [
-        "catalog"
-      ],
-      "titleZh": null
-    },
-    {
-      "productId": "10004172",
-      "title": "The Talos Principle 2",
-      "developer": null,
-      "publisher": null,
-      "categories": [
-        "PUZZLE",
-        "ADVENTURE"
-      ],
-      "releaseDate": "2023-11-02T16:00:00Z",
-      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202305/2421/14712498105d05ea2d9ad3cd4d66f55a83b66e9ce3b84bc2.png",
-      "storeUrl": "https://store.playstation.com/en-sg/concept/10004172",
-      "ps4": false,
-      "ps5": true,
       "tier": 2,
       "lists": [
         "catalog"
@@ -9196,6 +9270,25 @@
         "ubisoft"
       ],
       "titleZh": "《心灵诡宅》- 数码版"
+    },
+    {
+      "productId": "10007968",
+      "title": "Trepang2",
+      "developer": null,
+      "publisher": null,
+      "categories": [
+        "SHOOTER"
+      ],
+      "releaseDate": "2023-10-01T16:00:00Z",
+      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202307/2710/1c5dddf0d4c21ee17b1595b02d4aaf03840a2df70ef80f63.png",
+      "storeUrl": "https://store.playstation.com/en-sg/concept/10007968",
+      "ps4": false,
+      "ps5": true,
+      "tier": 2,
+      "lists": [
+        "catalog"
+      ],
+      "titleZh": null
     },
     {
       "productId": "203938",
@@ -10061,7 +10154,7 @@
       "categories": [
         "STRATEGY"
       ],
-      "releaseDate": "2023-06-20T00:00:00Z",
+      "releaseDate": "2025-07-24T09:00:00Z",
       "image": "https://image.api.playstation.com/vulcan/ap/rnd/202306/0716/e41d253b508f813b83efe92920a463d24fcfd40f93061bb5.png",
       "storeUrl": "https://store.playstation.com/en-sg/concept/10004898",
       "ps4": true,

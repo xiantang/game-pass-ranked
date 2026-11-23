@@ -7375,5 +7375,24 @@
   "moominmidsummermadness": {
     "name": "姆明：疯狂夏日",
     "source": "steam"
-  }
+  },
+  "soulreaver2": {
+    "name": "魔剑邪神2",
+    "source": "wikidata"
+  },
+  "hellletloose": {
+    "name": "人间地狱",
+    "source": "wikidata"
+  },
+  "deathstranding2onthebeach": {
+    "name": "死亡搁浅2：冥滩之上",
+    "source": "wikidata"
+  },
+  "freedomwarsremastered": null,
+  "motogp26": null,
+  "tormentedsouls2": {
+    "name": "受折磨的灵魂2",
+    "source": "steam"
+  },
+  "talesofeterniaremastered": null
 }

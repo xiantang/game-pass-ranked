@@ -26026,5 +26026,79 @@
   "world war z year 1": null,
   "disney•pixar toy story 3": null,
   "disney•pixar toy story retro roundup": null,
-  "the binding of isaac repentance": null
+  "the binding of isaac repentance": null,
+  "atomfall": {
+    "id": 152018,
+    "name": "Atomfall",
+    "main": 10.7,
+    "extra": 17.9,
+    "complete": 27.1,
+    "count": 103,
+    "confidence": 1
+  },
+  "death stranding 2 on the beach": {
+    "id": 118225,
+    "name": "Death Stranding 2: On The Beach",
+    "main": 35.8,
+    "extra": 64.1,
+    "complete": 117.8,
+    "count": 280,
+    "confidence": 1
+  },
+  "freedom wars": {
+    "id": 20634,
+    "name": "Freedom Wars",
+    "main": 27.9,
+    "extra": 40.9,
+    "complete": 74.7,
+    "count": 51,
+    "confidence": 1
+  },
+  "hell let loose": {
+    "id": 64501,
+    "name": "Hell Let Loose",
+    "main": 35.9,
+    "extra": 641.5,
+    "complete": 2610,
+    "count": 4,
+    "confidence": 1
+  },
+  "motogp 26": {
+    "id": 182786,
+    "name": "MotoGP 26",
+    "main": null,
+    "extra": null,
+    "complete": null,
+    "count": 0,
+    "confidence": 1
+  },
+  "tales of eternia": {
+    "id": 187296,
+    "name": "Tales of Eternia Remastered",
+    "main": 20.7,
+    "extra": 27.6,
+    "complete": null,
+    "count": 3,
+    "confidence": 1
+  },
+  "temtem swarm": {
+    "id": 58133,
+    "name": "Temtem",
+    "main": 57.8,
+    "extra": 79.2,
+    "complete": 206.3,
+    "count": 34,
+    "confidence": 1
+  },
+  "tormented souls 2": {
+    "id": 134809,
+    "name": "Tormented Souls II",
+    "main": 13,
+    "extra": 15.5,
+    "complete": 20.5,
+    "count": 27,
+    "confidence": 1
+  },
+  "soul reaver 2": null,
+  "paw patrol dino world": null
 }
