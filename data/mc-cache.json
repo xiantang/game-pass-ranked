@@ -12988,5 +12988,29 @@
     ],
     "mustPlay": false,
     "confidence": 1
+  },
+  "arkheron": {
+    "title": "Arkheron",
+    "slug": "arkheron",
+    "score": null,
+    "url": "https://www.metacritic.com/game/arkheron/",
+    "releaseDate": "TBA",
+    "genres": [
+      "Action Adventure"
+    ],
+    "mustPlay": false,
+    "confidence": 1
+  },
+  "sniper ghost warrior contracts 2": {
+    "title": "Sniper Ghost Warrior Contracts 2",
+    "slug": "sniper-ghost-warrior-contracts-2",
+    "score": 73,
+    "url": "https://www.metacritic.com/game/sniper-ghost-warrior-contracts-2/",
+    "releaseDate": "2021-06-04",
+    "genres": [
+      "Tactical FPS"
+    ],
+    "mustPlay": false,
+    "confidence": 1
   }
 }

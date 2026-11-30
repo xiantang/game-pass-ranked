@@ -1,10 +1,10 @@
 {
   "service": "switch",
   "market": "US",
-  "fetchedAt": "2026-11-23T10:14:34.245Z",
-  "scoredAt": "2026-11-23T10:14:54.407Z",
-  "total": 20922,
-  "scored": 2365,
+  "fetchedAt": "2026-11-30T10:59:25.750Z",
+  "scoredAt": "2026-11-30T10:59:47.447Z",
+  "total": 21018,
+  "scored": 2371,
   "games": [
     {
       "productId": "70010000039876",
@@ -66,7 +66,7 @@
         ],
         "confidence": 0.857,
         "releaseDate": "2026-02-27",
-        "userScore": 7.5,
+        "userScore": 7.6,
         "userReviewCount": null
       },
       "titleZh": null,
@@ -97,7 +97,7 @@
         ],
         "confidence": 0.875,
         "releaseDate": "2026-02-27",
-        "userScore": 8.3,
+        "userScore": 8.4,
         "userReviewCount": null
       },
       "titleZh": null,
@@ -128,7 +128,7 @@
         ],
         "confidence": 0.857,
         "releaseDate": "2026-02-27",
-        "userScore": 7.5,
+        "userScore": 7.6,
         "userReviewCount": null
       },
       "titleZh": null,
@@ -159,7 +159,7 @@
         ],
         "confidence": 0.875,
         "releaseDate": "2026-02-27",
-        "userScore": 8.3,
+        "userScore": 8.4,
         "userReviewCount": null
       },
       "titleZh": null,
@@ -190,7 +190,7 @@
         ],
         "confidence": 0.857,
         "releaseDate": "2026-02-27",
-        "userScore": 7.5,
+        "userScore": 7.6,
         "userReviewCount": null
       },
       "titleZh": null,
@@ -221,7 +221,7 @@
         ],
         "confidence": 0.875,
         "releaseDate": "2026-02-27",
-        "userScore": 8.3,
+        "userScore": 8.4,
         "userReviewCount": null
       },
       "titleZh": null,
@@ -883,6 +883,42 @@
       }
     },
     {
+      "productId": "70010000139001",
+      "title": "A Fold Apart: Recrafted",
+      "developer": "Lightning Rod Games",
+      "publisher": "Lightning Rod Games",
+      "categories": [
+        "Adventure",
+        "Puzzle"
+      ],
+      "releaseDate": "2026-11-28T00:00:00.000Z",
+      "image": "https://assets.nintendo.com/image/upload/c_fill,ar_3:4,w_400,q_auto,f_auto/store/software/switch/70010000139001/2a2c8b74c00f75b3a4b2f2f449b293a53e3d69f22963b4ca6df43ce4550503f0",
+      "storeUrl": "https://www.nintendo.com/us/store/products/a-fold-apart-recrafted-switch/",
+      "switch1": true,
+      "switch2": false,
+      "switch2Edition": false,
+      "metacritic": {
+        "score": 70,
+        "title": "A Fold Apart",
+        "url": "https://www.metacritic.com/game/a-fold-apart/",
+        "mustPlay": false,
+        "genres": [
+          "Adventure"
+        ],
+        "confidence": 0.97,
+        "releaseDate": "2020-04-17",
+        "userScore": null,
+        "userReviewCount": null
+      },
+      "titleZh": null,
+      "titleZhSource": null,
+      "playtime": {
+        "main": 2.7,
+        "extra": 2.7,
+        "complete": 2.9
+      }
+    },
+    {
       "productId": "70010000012971",
       "title": "A Gummy's Life",
       "developer": "EP Games ®",
@@ -1252,7 +1288,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2023-01-19",
-        "userScore": 7.8,
+        "userScore": 7.9,
         "userReviewCount": null
       },
       "titleZh": "无垠之心",
@@ -1688,7 +1724,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2023-04-21",
-        "userScore": 8.1,
+        "userScore": 8,
         "userReviewCount": null
       },
       "titleZh": null,
@@ -2215,7 +2251,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2022-12-14",
-        "userScore": 4.5,
+        "userScore": 4.7,
         "userReviewCount": null
       },
       "titleZh": null,
@@ -2400,7 +2436,7 @@
       "productId": "70010000031494",
       "title": "Alex Kidd in Miracle World DX",
       "developer": null,
-      "publisher": "Silver Lining",
+      "publisher": "Silver Lining Interactive",
       "categories": [
         "Action"
       ],
@@ -2632,7 +2668,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2020-12-15",
-        "userScore": 6.7,
+        "userScore": 6.9,
         "userReviewCount": null
       },
       "titleZh": "我们之中",
@@ -2667,7 +2703,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2026-06-17",
-        "userScore": 6.8,
+        "userScore": 6.7,
         "userReviewCount": null
       },
       "titleZh": "折言",
@@ -2702,7 +2738,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2026-06-17",
-        "userScore": 6.8,
+        "userScore": 6.7,
         "userReviewCount": null
       },
       "titleZh": "折言",
@@ -3290,7 +3326,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2024-01-25",
-        "userScore": 7.7,
+        "userScore": 7.8,
         "userReviewCount": null
       },
       "titleZh": "逆转裁判456 王泥喜精选集",
@@ -3340,7 +3376,7 @@
       "productId": "70010000012429",
       "title": "Aragami: Shadow Edition",
       "developer": "Lince Works",
-      "publisher": "Silver Lining",
+      "publisher": "Silver Lining Interactive",
       "categories": [
         "Action"
       ],
@@ -3848,7 +3884,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2020-09-01",
-        "userScore": 5.2,
+        "userScore": 5,
         "userReviewCount": null
       },
       "titleZh": null,
@@ -4063,7 +4099,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2019-12-06",
-        "userScore": 8.1,
+        "userScore": 8,
         "userReviewCount": null
       },
       "titleZh": null,
@@ -4099,7 +4135,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2019-03-08",
-        "userScore": 8.1,
+        "userScore": 8.2,
         "userReviewCount": null
       },
       "titleZh": "卡图斯 进击的机器人",
@@ -4625,7 +4661,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2021-04-22",
-        "userScore": 7.1,
+        "userScore": 7.2,
         "userReviewCount": null
       },
       "titleZh": null,
@@ -4764,7 +4800,7 @@
         ],
         "confidence": 0.977,
         "releaseDate": "2023-03-24",
-        "userScore": 5.6,
+        "userScore": 5.7,
         "userReviewCount": null
       },
       "titleZh": "莱莎的炼金工房3 ～终结之炼金术士与秘密钥匙～",
@@ -4799,7 +4835,7 @@
         ],
         "confidence": 0.977,
         "releaseDate": "2023-03-24",
-        "userScore": 5.6,
+        "userScore": 5.7,
         "userReviewCount": null
       },
       "titleZh": "莱莎的炼金工房3 ～终结之炼金术士与秘密钥匙～",
@@ -4836,7 +4872,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2025-11-13",
-        "userScore": null,
+        "userScore": 8.3,
         "userReviewCount": null
       },
       "titleZh": null,
@@ -4867,7 +4903,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2025-11-13",
-        "userScore": null,
+        "userScore": 8.3,
         "userReviewCount": null
       },
       "titleZh": null,
@@ -4969,7 +5005,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2022-02-25",
-        "userScore": 7,
+        "userScore": 7.1,
         "userReviewCount": null
       },
       "titleZh": "苏菲的炼金工房2 ～不可思议梦的炼金术士～",
@@ -5005,7 +5041,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2025-03-21",
-        "userScore": 8.8,
+        "userScore": 8.6,
         "userReviewCount": null
       },
       "titleZh": "优米雅的炼金工房 ～追忆之炼金术士与幻创之地～",
@@ -5041,7 +5077,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2025-03-21",
-        "userScore": 8.8,
+        "userScore": 8.6,
         "userReviewCount": null
       },
       "titleZh": "优米雅的炼金工房 ～追忆之炼金术士与幻创之地～",
@@ -5749,7 +5785,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2019-10-15",
-        "userScore": 6.7,
+        "userScore": 6.8,
         "userReviewCount": null
       },
       "titleZh": null,
@@ -6908,6 +6944,37 @@
       }
     },
     {
+      "productId": "70010000128064",
+      "title": "Beyond the Dark: Nightwatch",
+      "developer": "ATLANTIS STUDIO",
+      "publisher": "Atlantis Studio",
+      "categories": [
+        "Action"
+      ],
+      "releaseDate": "2026-10-22T00:00:00.000Z",
+      "image": "https://assets.nintendo.com/image/upload/c_fill,ar_3:4,w_400,q_auto,f_auto/store/software/switch2/70010000128064/b4cfff417f95b26c47d80e20a053b2419fed484e510521efd19566928f4d8afb",
+      "storeUrl": "https://www.nintendo.com/us/store/products/beyond-the-dark-nightwatch-switch-2/",
+      "switch1": false,
+      "switch2": true,
+      "switch2Edition": false,
+      "metacritic": {
+        "score": 48,
+        "title": "Beyond the Dark: Nightwatch",
+        "url": "https://www.metacritic.com/game/beyond-the-dark-nightwatch/",
+        "mustPlay": false,
+        "genres": [
+          "Survival"
+        ],
+        "confidence": 1,
+        "releaseDate": "2026-10-22",
+        "userScore": 7.2,
+        "userReviewCount": null
+      },
+      "titleZh": null,
+      "titleZhSource": null,
+      "playtime": null
+    },
+    {
       "productId": "70010000045329",
       "title": "BIG BANG PRO WRESTLING",
       "developer": null,
@@ -6998,7 +7065,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2026-08-04",
-        "userScore": 7.8,
+        "userScore": 7.6,
         "userReviewCount": null
       },
       "titleZh": null,
@@ -7523,7 +7590,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2023-02-14",
-        "userScore": 6.8,
+        "userScore": 6.7,
         "userReviewCount": null
       },
       "titleZh": "白之旅",
@@ -8301,7 +8368,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2026-03-03",
-        "userScore": 9,
+        "userScore": 7.7,
         "userReviewCount": null
       },
       "titleZh": "蓝途王子",
@@ -8336,7 +8403,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2026-07-30",
-        "userScore": 5,
+        "userScore": 5.3,
         "userReviewCount": null
       },
       "titleZh": "少女们的奇迹",
@@ -8367,7 +8434,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2026-07-30",
-        "userScore": 5,
+        "userScore": 5.3,
         "userReviewCount": null
       },
       "titleZh": "少女们的奇迹",
@@ -8410,37 +8477,6 @@
       }
     },
     {
-      "productId": "70010000112751",
-      "title": "Bluey's Happy Snaps",
-      "developer": "Gameloft",
-      "publisher": "Gameloft",
-      "categories": [
-        "Adventure"
-      ],
-      "releaseDate": "2026-10-15T00:00:00.000Z",
-      "image": "https://assets.nintendo.com/image/upload/c_fill,ar_3:4,w_400,q_auto,f_auto/store/software/switch2/70010000112751/02afff4da73057ef545816736890404304431dd93abc2997965fcd4fe36ae9b4",
-      "storeUrl": "https://www.nintendo.com/us/store/products/blueys-happy-snaps-switch-2/",
-      "switch1": false,
-      "switch2": true,
-      "switch2Edition": false,
-      "metacritic": {
-        "score": 78,
-        "title": "Bluey's Happy Snaps",
-        "url": "https://www.metacritic.com/game/blueys-happy-snaps/",
-        "mustPlay": false,
-        "genres": [
-          "Adventure"
-        ],
-        "confidence": 1,
-        "releaseDate": "2026-10-15",
-        "userScore": 8,
-        "userReviewCount": null
-      },
-      "titleZh": null,
-      "titleZhSource": null,
-      "playtime": null
-    },
-    {
       "productId": "70010000106964",
       "title": "Bluey's Happy Snaps",
       "developer": "Gameloft",
@@ -8465,7 +8501,38 @@
         ],
         "confidence": 1,
         "releaseDate": "2026-10-15",
-        "userScore": 8,
+        "userScore": 8.1,
+        "userReviewCount": null
+      },
+      "titleZh": null,
+      "titleZhSource": null,
+      "playtime": null
+    },
+    {
+      "productId": "70010000112751",
+      "title": "Bluey's Happy Snaps",
+      "developer": "Gameloft",
+      "publisher": "Gameloft",
+      "categories": [
+        "Adventure"
+      ],
+      "releaseDate": "2026-10-15T00:00:00.000Z",
+      "image": "https://assets.nintendo.com/image/upload/c_fill,ar_3:4,w_400,q_auto,f_auto/store/software/switch2/70010000112751/02afff4da73057ef545816736890404304431dd93abc2997965fcd4fe36ae9b4",
+      "storeUrl": "https://www.nintendo.com/us/store/products/blueys-happy-snaps-switch-2/",
+      "switch1": false,
+      "switch2": true,
+      "switch2Edition": false,
+      "metacritic": {
+        "score": 78,
+        "title": "Bluey's Happy Snaps",
+        "url": "https://www.metacritic.com/game/blueys-happy-snaps/",
+        "mustPlay": false,
+        "genres": [
+          "Adventure"
+        ],
+        "confidence": 1,
+        "releaseDate": "2026-10-15",
+        "userScore": 8.1,
         "userReviewCount": null
       },
       "titleZh": null,
@@ -9017,7 +9084,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2025-06-05",
-        "userScore": 7.1,
+        "userScore": 7.2,
         "userReviewCount": null
       },
       "titleZh": "勇气默示录 FLYING FAIRY HD Remaster",
@@ -9304,6 +9371,42 @@
       "playtime": null
     },
     {
+      "productId": "70010000022283",
+      "title": "BRIGANDINE The Legend of Runersia",
+      "developer": null,
+      "publisher": "Happinet Corporation",
+      "categories": [
+        "Role playing",
+        "Strategy"
+      ],
+      "releaseDate": "2020-06-25T00:00:00.000Z",
+      "image": "https://assets.nintendo.com/image/fetch/c_fill,ar_3:4,w_400,q_auto,f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/4de976b545864073a89255d809d3d5ca_1024",
+      "storeUrl": "https://www.nintendo.com/us/store/products/brigandine-the-legend-of-runersia-switch/",
+      "switch1": true,
+      "switch2": false,
+      "switch2Edition": false,
+      "metacritic": {
+        "score": 76,
+        "title": "Brigandine: The Legend of Runersia",
+        "url": "https://www.metacritic.com/game/brigandine-the-legend-of-runersia/",
+        "mustPlay": false,
+        "genres": [
+          "Turn-Based Tactics"
+        ],
+        "confidence": 1,
+        "releaseDate": "2020-06-25",
+        "userScore": 8.2,
+        "userReviewCount": null
+      },
+      "titleZh": null,
+      "titleZhSource": null,
+      "playtime": {
+        "main": 26.8,
+        "extra": 49.7,
+        "complete": 127.3
+      }
+    },
+    {
       "productId": "70010000053958",
       "title": "Bright Memory: Infinite Gold Edition",
       "developer": "FYQD-Studio",
@@ -9328,7 +9431,7 @@
         ],
         "confidence": 0.905,
         "releaseDate": "2022-07-21",
-        "userScore": 7.8,
+        "userScore": 7.6,
         "userReviewCount": null
       },
       "titleZh": "光明记忆",
@@ -9890,7 +9993,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2019-06-13",
-        "userScore": 7.9,
+        "userScore": 8,
         "userReviewCount": null
       },
       "titleZh": "凯登丝勇闯海拉鲁",
@@ -10073,7 +10176,7 @@
       "productId": "70010000010711",
       "title": "Candle: The Power of the Flame",
       "developer": "Teku Studios",
-      "publisher": "Silver Lining",
+      "publisher": "Silver Lining Interactive",
       "categories": [
         "Action",
         "Adventure"
@@ -10522,7 +10625,7 @@
       "productId": "70010000008130",
       "title": "Cast of the Seven Godsends",
       "developer": "Raven Travel Studios",
-      "publisher": "Silver Lining",
+      "publisher": "Silver Lining Interactive",
       "categories": [
         "Action"
       ],
@@ -10680,7 +10783,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2021-09-23",
-        "userScore": 8.6,
+        "userScore": 8.7,
         "userReviewCount": null
       },
       "titleZh": null,
@@ -11942,7 +12045,7 @@
         ],
         "confidence": 0.97,
         "releaseDate": "2018-09-13",
-        "userScore": 7.2,
+        "userScore": 7,
         "userReviewCount": null
       },
       "titleZh": "城市：天际线",
@@ -11977,7 +12080,7 @@
         ],
         "confidence": 0.97,
         "releaseDate": "2018-09-13",
-        "userScore": 7.2,
+        "userScore": 7,
         "userReviewCount": null
       },
       "titleZh": "城市：天际线",
@@ -12283,7 +12386,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2026-10-08",
-        "userScore": 8.2,
+        "userScore": 7.1,
         "userReviewCount": null
       },
       "titleZh": "养鬼吃人：复苏",
@@ -12438,7 +12541,7 @@
       "productId": "70010000028158",
       "title": "Cloudpunk",
       "developer": null,
-      "publisher": "Silver Lining",
+      "publisher": "Silver Lining Interactive",
       "categories": [
         "Adventure"
       ],
@@ -13222,7 +13325,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2021-10-29",
-        "userScore": 5.5,
+        "userScore": 5.7,
         "userReviewCount": null
       },
       "titleZh": null,
@@ -13269,18 +13372,18 @@
       }
     },
     {
-      "productId": "70010000036980",
+      "productId": "70010000135218",
       "title": "Cotton Reboot!",
       "developer": null,
-      "publisher": "ININ Games",
+      "publisher": "Clear River Games",
       "categories": [
         "Shooting"
       ],
-      "releaseDate": "2021-07-20T00:00:00.000Z",
-      "image": "https://assets.nintendo.com/image/fetch/c_fill,ar_3:4,w_400,q_auto,f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/1774142531fd42e7b7e1a8543572e8ca_1024",
-      "storeUrl": "https://www.nintendo.com/us/store/products/cotton-reboot-switch/",
-      "switch1": true,
-      "switch2": false,
+      "releaseDate": "2026-10-22T00:00:00.000Z",
+      "image": "https://assets.nintendo.com/image/fetch/c_fill,ar_3:4,w_400,q_auto,f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/d114509f40a947a6909aca535156e347_1024",
+      "storeUrl": "https://www.nintendo.com/us/store/products/cotton-reboot-switch-2/",
+      "switch1": false,
+      "switch2": true,
       "switch2Edition": false,
       "metacritic": {
         "score": 81,
@@ -13304,18 +13407,18 @@
       }
     },
     {
-      "productId": "70010000135218",
+      "productId": "70010000036980",
       "title": "Cotton Reboot!",
       "developer": null,
-      "publisher": "Clear River Games",
+      "publisher": "ININ Games",
       "categories": [
         "Shooting"
       ],
-      "releaseDate": "2026-10-22T00:00:00.000Z",
-      "image": "https://assets.nintendo.com/image/fetch/c_fill,ar_3:4,w_400,q_auto,f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/d114509f40a947a6909aca535156e347_1024",
-      "storeUrl": "https://www.nintendo.com/us/store/products/cotton-reboot-switch-2/",
-      "switch1": false,
-      "switch2": true,
+      "releaseDate": "2021-07-20T00:00:00.000Z",
+      "image": "https://assets.nintendo.com/image/fetch/c_fill,ar_3:4,w_400,q_auto,f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/1774142531fd42e7b7e1a8543572e8ca_1024",
+      "storeUrl": "https://www.nintendo.com/us/store/products/cotton-reboot-switch/",
+      "switch1": true,
+      "switch2": false,
       "switch2Edition": false,
       "metacritic": {
         "score": 81,
@@ -13639,7 +13742,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2019-06-21",
-        "userScore": 6.4,
+        "userScore": 6.5,
         "userReviewCount": null
       },
       "titleZh": "古惑狼赛车：氮气爆冲",
@@ -13706,7 +13809,7 @@
         ],
         "confidence": 0.97,
         "releaseDate": "2020-07-10",
-        "userScore": 6.2,
+        "userScore": 6.3,
         "userReviewCount": null
       },
       "titleZh": "惊悚故事",
@@ -13741,7 +13844,7 @@
         ],
         "confidence": 0.97,
         "releaseDate": "2020-07-10",
-        "userScore": 6.2,
+        "userScore": 6.3,
         "userReviewCount": null
       },
       "titleZh": "惊悚故事",
@@ -13776,7 +13879,7 @@
         ],
         "confidence": 0.97,
         "releaseDate": "2020-07-10",
-        "userScore": 6.2,
+        "userScore": 6.3,
         "userReviewCount": null
       },
       "titleZh": "惊悚故事",
@@ -15264,7 +15367,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2021-12-03",
-        "userScore": 5.5,
+        "userScore": 5.6,
         "userReviewCount": null
       },
       "titleZh": "幸福枪弹辩驳S 超高中级的南国掷骰合宿",
@@ -16199,7 +16302,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2020-03-13",
-        "userScore": 7.4,
+        "userScore": 7.3,
         "userReviewCount": null
       },
       "titleZh": null,
@@ -16650,7 +16753,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2023-05-31",
-        "userScore": 8.2,
+        "userScore": 8.4,
         "userReviewCount": null
       },
       "titleZh": "心之蜃",
@@ -16930,7 +17033,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2021-11-04",
-        "userScore": 7,
+        "userScore": 7.2,
         "userReviewCount": null
       },
       "titleZh": "恶魔地盘",
@@ -16966,7 +17069,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2021-11-04",
-        "userScore": 7,
+        "userScore": 7.2,
         "userReviewCount": null
       },
       "titleZh": "恶魔地盘",
@@ -17001,7 +17104,7 @@
         ],
         "confidence": 0.97,
         "releaseDate": "2021-11-04",
-        "userScore": 7,
+        "userScore": 7.2,
         "userReviewCount": null
       },
       "titleZh": "恶魔地盘",
@@ -17596,7 +17699,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2026-06-23",
-        "userScore": 7.5,
+        "userScore": 7.6,
         "userReviewCount": null
       },
       "titleZh": null,
@@ -17775,7 +17878,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2026-09-15",
-        "userScore": 6.7,
+        "userScore": 6.6,
         "userReviewCount": null
       },
       "titleZh": null,
@@ -18335,7 +18438,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2025-10-10",
-        "userScore": 5.4,
+        "userScore": 5.7,
         "userReviewCount": null
       },
       "titleZh": null,
@@ -18811,7 +18914,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2026-01-28",
-        "userScore": 3.6,
+        "userScore": 4,
         "userReviewCount": null
       },
       "titleZh": "超英派遣中心",
@@ -18846,7 +18949,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2026-01-28",
-        "userScore": 3.6,
+        "userScore": 4,
         "userReviewCount": null
       },
       "titleZh": "超英派遣中心",
@@ -19154,7 +19257,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2025-07-17",
-        "userScore": 8.9,
+        "userScore": 8.8,
         "userReviewCount": null
       },
       "titleZh": "咚奇刚 蕉力全开",
@@ -19189,7 +19292,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2025-01-16",
-        "userScore": 7.3,
+        "userScore": 7.4,
         "userReviewCount": null
       },
       "titleZh": "咚奇刚 归来 HD",
@@ -19776,7 +19879,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2025-08-14",
-        "userScore": 5,
+        "userScore": 4.9,
         "userReviewCount": null
       },
       "titleZh": "拖拽&amp;突破",
@@ -19982,7 +20085,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2019-09-27",
-        "userScore": 6.7,
+        "userScore": 6.8,
         "userReviewCount": null
       },
       "titleZh": "勇者斗恶龙",
@@ -20017,7 +20120,7 @@
         ],
         "confidence": 0.97,
         "releaseDate": "2019-09-27",
-        "userScore": 6.7,
+        "userScore": 6.8,
         "userReviewCount": null
       },
       "titleZh": "勇者斗恶龙",
@@ -20052,7 +20155,7 @@
         ],
         "confidence": 0.97,
         "releaseDate": "2019-09-27",
-        "userScore": 6.7,
+        "userScore": 6.8,
         "userReviewCount": null
       },
       "titleZh": "勇者斗恶龙",
@@ -20159,7 +20262,7 @@
         ],
         "confidence": 0.968,
         "releaseDate": "2026-09-09",
-        "userScore": 6.6,
+        "userScore": 6.7,
         "userReviewCount": null
       },
       "titleZh": null,
@@ -20194,7 +20297,7 @@
         ],
         "confidence": 0.968,
         "releaseDate": "2026-09-09",
-        "userScore": 6.6,
+        "userScore": 6.7,
         "userReviewCount": null
       },
       "titleZh": null,
@@ -20475,7 +20578,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2026-02-05",
-        "userScore": 8.1,
+        "userScore": 8.2,
         "userReviewCount": null
       },
       "titleZh": "勇者斗恶龙VII Reimagined",
@@ -20510,7 +20613,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2026-02-05",
-        "userScore": 8.1,
+        "userScore": 8.2,
         "userReviewCount": null
       },
       "titleZh": "勇者斗恶龙VII Reimagined",
@@ -20615,7 +20718,7 @@
         ],
         "confidence": 0.88,
         "releaseDate": "2019-09-27",
-        "userScore": 6.7,
+        "userScore": 6.8,
         "userReviewCount": null
       },
       "titleZh": "勇者斗恶龙",
@@ -20686,7 +20789,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2026-10-09",
-        "userScore": 9.1,
+        "userScore": 9.2,
         "userReviewCount": null
       },
       "titleZh": null,
@@ -20984,8 +21087,7 @@
       "developer": "Christoph Minnameier",
       "publisher": "ChristophMinnameier",
       "categories": [
-        "Action",
-        "Puzzle"
+        "Action"
       ],
       "releaseDate": "2022-05-12T00:00:00.000Z",
       "image": "https://assets.nintendo.com/image/fetch/c_fill,ar_3:4,w_400,q_auto,f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/116ee3201e564d25b821c0c8d9b07186_1024",
@@ -21020,7 +21122,7 @@
       "developer": "Christoph Minnameier",
       "publisher": "ChristophMinnameier",
       "categories": [
-        "Adventure"
+        "Action"
       ],
       "releaseDate": "2024-11-28T00:00:00.000Z",
       "image": "https://assets.nintendo.com/image/fetch/c_fill,ar_3:4,w_400,q_auto,f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/cb84cb2010344560ad0b49b8722c3a55_1024",
@@ -21931,7 +22033,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2024-08-29",
-        "userScore": 8.3,
+        "userScore": 8.2,
         "userReviewCount": null
       },
       "titleZh": "Famicom侦探俱乐部 笑脸男EMIO",
@@ -22383,7 +22485,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2021-03-04",
-        "userScore": 7.7,
+        "userScore": 7.8,
         "userReviewCount": null
       },
       "titleZh": null,
@@ -22658,7 +22760,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2023-09-14",
-        "userScore": 8,
+        "userScore": 7.9,
         "userReviewCount": null
       },
       "titleZh": null,
@@ -22974,7 +23076,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2026-02-24",
-        "userScore": 5.8,
+        "userScore": 6.3,
         "userReviewCount": null
       },
       "titleZh": null,
@@ -24158,7 +24260,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2026-10-22",
-        "userScore": 9.6,
+        "userScore": 9.5,
         "userReviewCount": null
       },
       "titleZh": null,
@@ -24189,7 +24291,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2026-10-22",
-        "userScore": 9.6,
+        "userScore": 9.5,
         "userReviewCount": null
       },
       "titleZh": null,
@@ -24221,7 +24323,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2025-09-30",
-        "userScore": 4.6,
+        "userScore": 4.9,
         "userReviewCount": null
       },
       "titleZh": null,
@@ -24253,7 +24355,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2025-09-30",
-        "userScore": 4.6,
+        "userScore": 4.9,
         "userReviewCount": null
       },
       "titleZh": null,
@@ -24320,7 +24422,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2026-06-03",
-        "userScore": 8.4,
+        "userScore": 8.2,
         "userReviewCount": null
       },
       "titleZh": "最终幻想VII 重生",
@@ -24639,7 +24741,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2022-06-24",
-        "userScore": 7.1,
+        "userScore": 7,
         "userReviewCount": null
       },
       "titleZh": "火焰之纹章无双 风花雪月",
@@ -24783,7 +24885,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2024-12-05",
-        "userScore": 9.1,
+        "userScore": 8.4,
         "userReviewCount": null
       },
       "titleZh": "有氧拳击3 你的私人教练",
@@ -24815,7 +24917,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2024-12-05",
-        "userScore": 9.1,
+        "userScore": 8.4,
         "userReviewCount": null
       },
       "titleZh": "有氧拳击3 你的私人教练",
@@ -24846,7 +24948,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2024-09-05",
-        "userScore": 8.5,
+        "userScore": 8.6,
         "userReviewCount": null
       },
       "titleZh": null,
@@ -25079,7 +25181,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2018-08-07",
-        "userScore": 7.3,
+        "userScore": 7.2,
         "userReviewCount": null
       },
       "titleZh": null,
@@ -25493,7 +25595,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2018-08-30",
-        "userScore": 7.7,
+        "userScore": 7.8,
         "userReviewCount": null
       },
       "titleZh": "自由星球",
@@ -25886,7 +25988,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2020-05-08",
-        "userScore": 7.5,
+        "userScore": 7.4,
         "userReviewCount": null
       },
       "titleZh": null,
@@ -25921,7 +26023,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2023-02-23",
-        "userScore": 7.5,
+        "userScore": 7.8,
         "userReviewCount": null
       },
       "titleZh": "少女魔净",
@@ -26164,7 +26266,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2021-06-11",
-        "userScore": 7.7,
+        "userScore": 7.6,
         "userReviewCount": null
       },
       "titleZh": "附带导航！一做就上手 第一次的游戏进程设计",
@@ -26365,7 +26467,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2021-08-11",
-        "userScore": 6.9,
+        "userScore": 7,
         "userReviewCount": null
       },
       "titleZh": "花园故事",
@@ -26502,7 +26604,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2017-11-21",
-        "userScore": 6.5,
+        "userScore": 6.4,
         "userReviewCount": null
       },
       "titleZh": "极速俱乐部无限2",
@@ -27233,7 +27335,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2018-07-27",
-        "userScore": 7.7,
+        "userScore": 7.6,
         "userReviewCount": null
       },
       "titleZh": "去度假",
@@ -27406,7 +27508,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2026-11-03",
-        "userScore": 9.3,
+        "userScore": 8.9,
         "userReviewCount": null
       },
       "titleZh": null,
@@ -27437,7 +27539,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2026-11-03",
-        "userScore": 9.3,
+        "userScore": 8.9,
         "userReviewCount": null
       },
       "titleZh": null,
@@ -27600,7 +27702,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2019-03-14",
-        "userScore": 7.5,
+        "userScore": 7.4,
         "userReviewCount": null
       },
       "titleZh": "高尔夫之巅",
@@ -27851,7 +27953,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2023-11-29",
-        "userScore": 7.4,
+        "userScore": 7.5,
         "userReviewCount": null
       },
       "titleZh": null,
@@ -28266,7 +28368,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2026-01-29",
-        "userScore": 7.6,
+        "userScore": 7.5,
         "userReviewCount": null
       },
       "titleZh": null,
@@ -28373,7 +28475,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2018-12-13",
-        "userScore": 8,
+        "userScore": 8.1,
         "userReviewCount": null
       },
       "titleZh": null,
@@ -28584,7 +28686,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2019-09-26",
-        "userScore": 7.8,
+        "userScore": 7.9,
         "userReviewCount": null
       },
       "titleZh": "银白钢铁伊克斯",
@@ -29364,7 +29466,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2019-08-29",
-        "userScore": 7.8,
+        "userScore": 7.7,
         "userReviewCount": null
       },
       "titleZh": null,
@@ -29400,7 +29502,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2026-07-16",
-        "userScore": 8.7,
+        "userScore": 8.6,
         "userReviewCount": null
       },
       "titleZh": null,
@@ -29432,7 +29534,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2026-07-16",
-        "userScore": 8.7,
+        "userScore": 8.6,
         "userReviewCount": null
       },
       "titleZh": null,
@@ -29474,37 +29576,6 @@
         "extra": 20.2,
         "complete": 38.2
       }
-    },
-    {
-      "productId": "70010000081607",
-      "title": "Helix: Descent N Ascent",
-      "developer": "Badass Mongoose",
-      "publisher": "Badass Mongoose",
-      "categories": [
-        "Action"
-      ],
-      "releaseDate": "2026-07-23T00:00:00.000Z",
-      "image": "https://assets.nintendo.com/image/upload/c_fill,ar_3:4,w_400,q_auto,f_auto/store/software/switch/70010000081607/2421e552fc72672d085e841549264a7d0d437c8a125b75146fce9f5928fcb4cb",
-      "storeUrl": "https://www.nintendo.com/us/store/products/helix-descent-n-ascent-switch/",
-      "switch1": true,
-      "switch2": false,
-      "switch2Edition": false,
-      "metacritic": {
-        "score": 75,
-        "title": "Helix: Descent N Ascent",
-        "url": "https://www.metacritic.com/game/helix-descent-n-ascent/",
-        "mustPlay": false,
-        "genres": [
-          "Adventure"
-        ],
-        "confidence": 1,
-        "releaseDate": "2026-07-23",
-        "userScore": null,
-        "userReviewCount": null
-      },
-      "titleZh": null,
-      "titleZhSource": null,
-      "playtime": null
     },
     {
       "productId": "70010000016062",
@@ -29598,7 +29669,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2025-01-30",
-        "userScore": 7.2,
+        "userScore": 7.3,
         "userReviewCount": null
       },
       "titleZh": "Hello Kitty：岛屿冒险",
@@ -29634,7 +29705,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2025-01-30",
-        "userScore": 7.2,
+        "userScore": 7.3,
         "userReviewCount": null
       },
       "titleZh": "Hello Kitty：岛屿冒险",
@@ -30046,7 +30117,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2018-06-11",
-        "userScore": 6.4,
+        "userScore": 6.6,
         "userReviewCount": null
       },
       "titleZh": null,
@@ -30401,7 +30472,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2018-06-12",
-        "userScore": 9,
+        "userScore": 9.1,
         "userReviewCount": null
       },
       "titleZh": "空洞骑士",
@@ -30436,7 +30507,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2018-06-12",
-        "userScore": 9,
+        "userScore": 9.1,
         "userReviewCount": null
       },
       "titleZh": "空洞骑士",
@@ -31342,7 +31413,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2020-11-20",
-        "userScore": 7.8,
+        "userScore": 7.7,
         "userReviewCount": null
       },
       "titleZh": "塞尔达无双 灾厄启示录",
@@ -31375,7 +31446,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2020-11-20",
-        "userScore": 7.8,
+        "userScore": 7.7,
         "userReviewCount": null
       },
       "titleZh": "塞尔达无双 灾厄启示录",
@@ -31617,7 +31688,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2023-03-09",
-        "userScore": 7.9,
+        "userScore": 8,
         "userReviewCount": null
       },
       "titleZh": null,
@@ -32401,7 +32472,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2020-08-21",
-        "userScore": 7.6,
+        "userScore": 7.7,
         "userReviewCount": null
       },
       "titleZh": null,
@@ -33052,7 +33123,7 @@
       }
     },
     {
-      "productId": "70010000097868",
+      "productId": "70010000134739",
       "title": "Joe & Mac Retro Collection",
       "developer": "Red Art Games",
       "publisher": "RED ART GAMES",
@@ -33060,10 +33131,10 @@
         "Action"
       ],
       "releaseDate": "2026-10-29T00:00:00.000Z",
-      "image": "https://assets.nintendo.com/image/fetch/c_fill,ar_3:4,w_400,q_auto,f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/5ddc9038b960451db1a37b5852f996b3_1024",
-      "storeUrl": "https://www.nintendo.com/us/store/products/joe-and-mac-retro-collection-switch/",
-      "switch1": true,
-      "switch2": false,
+      "image": "https://assets.nintendo.com/image/upload/c_fill,ar_3:4,w_400,q_auto,f_auto/store/software/switch2/70010000134739/bbf7abd1d440ea2f8164022d144cde0045a9ea9eb00544ab6c7e4fe45102c998",
+      "storeUrl": "https://www.nintendo.com/us/store/products/joe-and-mac-retro-collection-switch-2/",
+      "switch1": false,
+      "switch2": true,
       "switch2Edition": false,
       "metacritic": {
         "score": 71,
@@ -33083,7 +33154,7 @@
       "playtime": null
     },
     {
-      "productId": "70010000134739",
+      "productId": "70010000097868",
       "title": "Joe & Mac Retro Collection",
       "developer": "Red Art Games",
       "publisher": "RED ART GAMES",
@@ -33091,10 +33162,10 @@
         "Action"
       ],
       "releaseDate": "2026-10-29T00:00:00.000Z",
-      "image": "https://assets.nintendo.com/image/upload/c_fill,ar_3:4,w_400,q_auto,f_auto/store/software/switch2/70010000134739/bbf7abd1d440ea2f8164022d144cde0045a9ea9eb00544ab6c7e4fe45102c998",
-      "storeUrl": "https://www.nintendo.com/us/store/products/joe-and-mac-retro-collection-switch-2/",
-      "switch1": false,
-      "switch2": true,
+      "image": "https://assets.nintendo.com/image/fetch/c_fill,ar_3:4,w_400,q_auto,f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/5ddc9038b960451db1a37b5852f996b3_1024",
+      "storeUrl": "https://www.nintendo.com/us/store/products/joe-and-mac-retro-collection-switch/",
+      "switch1": true,
+      "switch2": false,
       "switch2Edition": false,
       "metacritic": {
         "score": 71,
@@ -33241,7 +33312,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2026-07-30",
-        "userScore": 6.7,
+        "userScore": 6.8,
         "userReviewCount": null
       },
       "titleZh": "巨人杀手：暗黑之潮",
@@ -33585,7 +33656,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2018-12-07",
-        "userScore": 7.9,
+        "userScore": 8,
         "userReviewCount": null
       },
       "titleZh": null,
@@ -34002,7 +34073,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2024-03-15",
-        "userScore": 7.7,
+        "userScore": 7.8,
         "userReviewCount": null
       },
       "titleZh": null,
@@ -34174,7 +34245,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2025-11-20",
-        "userScore": 8.5,
+        "userScore": 8.4,
         "userReviewCount": null
       },
       "titleZh": "卡比的驭天飞行者",
@@ -34352,7 +34423,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2022-08-17",
-        "userScore": 7.1,
+        "userScore": 7.2,
         "userReviewCount": null
       },
       "titleZh": "卡比的美食节",
@@ -34387,7 +34458,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2023-02-24",
-        "userScore": 8.6,
+        "userScore": 8.5,
         "userReviewCount": null
       },
       "titleZh": "星之卡比 Wii 豪华版",
@@ -34425,7 +34496,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2021-09-02",
-        "userScore": 6.4,
+        "userScore": 6.3,
         "userReviewCount": null
       },
       "titleZh": "奇塔利亚童话",
@@ -35188,7 +35259,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2019-11-08",
-        "userScore": 6.7,
+        "userScore": 6.8,
         "userReviewCount": null
       },
       "titleZh": null,
@@ -35393,7 +35464,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2026-09-18",
-        "userScore": 9,
+        "userScore": 8.9,
         "userReviewCount": null
       },
       "titleZh": "乐高蝙蝠侠：黑暗骑士之遗",
@@ -35536,7 +35607,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2018-10-16",
-        "userScore": 7.4,
+        "userScore": 7.3,
         "userReviewCount": null
       },
       "titleZh": "乐高DC 超级反派",
@@ -36104,7 +36175,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2026-08-06",
-        "userScore": 8.7,
+        "userScore": 8.6,
         "userReviewCount": null
       },
       "titleZh": null,
@@ -36135,7 +36206,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2023-02-02",
-        "userScore": 8.5,
+        "userScore": 8.7,
         "userReviewCount": null
       },
       "titleZh": "奇异人生2",
@@ -37225,7 +37296,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2024-05-16",
-        "userScore": 7.7,
+        "userScore": 7.8,
         "userReviewCount": null
       },
       "titleZh": "罗蕾莱与激光眼",
@@ -37261,7 +37332,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2024-05-16",
-        "userScore": 7.7,
+        "userScore": 7.8,
         "userReviewCount": null
       },
       "titleZh": "罗蕾莱与激光眼",
@@ -37685,7 +37756,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2024-06-27",
-        "userScore": 7.6,
+        "userScore": 7.5,
         "userReviewCount": null
       },
       "titleZh": "路易吉洋馆2 HD",
@@ -38036,7 +38107,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2022-09-02",
-        "userScore": 7.7,
+        "userScore": 7.4,
         "userReviewCount": null
       },
       "titleZh": "来自深渊 朝向黑暗的双星",
@@ -38071,7 +38142,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2026-09-17",
-        "userScore": 8.3,
+        "userScore": 8.7,
         "userReviewCount": null
       },
       "titleZh": null,
@@ -38106,7 +38177,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2026-09-17",
-        "userScore": 8.3,
+        "userScore": 8.7,
         "userReviewCount": null
       },
       "titleZh": null,
@@ -38735,7 +38806,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2022-06-10",
-        "userScore": 4.7,
+        "userScore": 4.6,
         "userReviewCount": null
       },
       "titleZh": "马力欧激战前锋 战斗联赛",
@@ -38843,7 +38914,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2024-02-16",
-        "userScore": 7.1,
+        "userScore": 7,
         "userReviewCount": null
       },
       "titleZh": "马力欧对咚奇刚",
@@ -39085,7 +39156,7 @@
         ],
         "confidence": 0.872,
         "releaseDate": "2026-11-05",
-        "userScore": 8.3,
+        "userScore": 8.2,
         "userReviewCount": null
       },
       "titleZh": null,
@@ -39117,7 +39188,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2026-11-05",
-        "userScore": 8.3,
+        "userScore": 8.2,
         "userReviewCount": null
       },
       "titleZh": null,
@@ -40049,7 +40120,7 @@
       "switch2": true,
       "switch2Edition": false,
       "metacritic": {
-        "score": 85,
+        "score": 83,
         "title": "Metaphor: ReFantazio",
         "url": "https://www.metacritic.com/game/metaphor-refantazio/",
         "mustPlay": false,
@@ -40058,7 +40129,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2026-11-12",
-        "userScore": null,
+        "userScore": 9.7,
         "userReviewCount": null
       },
       "titleZh": "暗喻幻想：ReFantazio",
@@ -40279,7 +40350,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2026-09-30",
-        "userScore": 7,
+        "userScore": 7.1,
         "userReviewCount": null
       },
       "titleZh": null,
@@ -40311,7 +40382,7 @@
         ],
         "confidence": 0.865,
         "releaseDate": "2026-09-30",
-        "userScore": 7,
+        "userScore": 7.1,
         "userReviewCount": null
       },
       "titleZh": null,
@@ -40415,7 +40486,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2021-05-21",
-        "userScore": 8.2,
+        "userScore": 8.1,
         "userReviewCount": null
       },
       "titleZh": "迷托邦",
@@ -40763,7 +40834,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2018-08-30",
-        "userScore": 7.8,
+        "userScore": 7.7,
         "userReviewCount": null
       },
       "titleZh": "迷你地铁",
@@ -41047,7 +41118,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2026-01-20",
-        "userScore": 7.4,
+        "userScore": 7.5,
         "userReviewCount": null
       },
       "titleZh": "秘奥：秘宇奥忆",
@@ -41082,7 +41153,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2026-01-20",
-        "userScore": 7.4,
+        "userScore": 7.5,
         "userReviewCount": null
       },
       "titleZh": "秘奥：秘宇奥忆",
@@ -41149,7 +41220,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2026-05-07",
-        "userScore": 4.9,
+        "userScore": 4.8,
         "userReviewCount": null
       },
       "titleZh": null,
@@ -41368,7 +41439,7 @@
       "productId": "70010000032676",
       "title": "Monster Harvest",
       "developer": "Maple Powered Games",
-      "publisher": "Silver Lining",
+      "publisher": "Silver Lining Interactive",
       "categories": [
         "Role playing",
         "Simulation"
@@ -41561,7 +41632,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2026-03-13",
-        "userScore": 8.1,
+        "userScore": 8,
         "userReviewCount": null
       },
       "titleZh": "怪物猎人物语3 ～命运双龙～",
@@ -41690,7 +41761,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2020-12-08",
-        "userScore": 7.8,
+        "userScore": 7.9,
         "userReviewCount": null
       },
       "titleZh": "怪物圣所",
@@ -41716,7 +41787,7 @@
       "switch2": true,
       "switch2Edition": false,
       "metacritic": {
-        "score": 67,
+        "score": 69,
         "title": "Moomin: Midsummer Madness",
         "url": "https://www.metacritic.com/game/moomin-midsummer-madness/",
         "mustPlay": false,
@@ -41725,7 +41796,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2026-11-12",
-        "userScore": 8,
+        "userScore": 7.8,
         "userReviewCount": null
       },
       "titleZh": "姆明：疯狂夏日",
@@ -41747,7 +41818,7 @@
       "switch2": false,
       "switch2Edition": false,
       "metacritic": {
-        "score": 67,
+        "score": 69,
         "title": "Moomin: Midsummer Madness",
         "url": "https://www.metacritic.com/game/moomin-midsummer-madness/",
         "mustPlay": false,
@@ -41756,7 +41827,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2026-11-12",
-        "userScore": 8,
+        "userScore": 7.8,
         "userReviewCount": null
       },
       "titleZh": "姆明：疯狂夏日",
@@ -41807,7 +41878,7 @@
         "Adventure"
       ],
       "releaseDate": "2026-04-27T00:00:00.000Z",
-      "image": "https://assets.nintendo.com/image/fetch/c_fill,ar_3:4,w_400,q_auto,f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/26e446e0b49d41cab8af0534ecc4dd8b_1024",
+      "image": "https://assets.nintendo.com/image/fetch/c_fill,ar_3:4,w_400,q_auto,f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/b1d1fe5f172d411b842b49a1c0e39951_1024",
       "storeUrl": "https://www.nintendo.com/us/store/products/moomintroll-winters-warmth-switch/",
       "switch1": true,
       "switch2": false,
@@ -42973,7 +43044,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2023-02-07",
-        "userScore": null,
+        "userScore": 5.8,
         "userReviewCount": null
       },
       "titleZh": null,
@@ -43815,7 +43886,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2022-04-19",
-        "userScore": 8.3,
+        "userScore": 8.2,
         "userReviewCount": null
       },
       "titleZh": "闪乱忍忍忍者大战海王星 -少女们的响艳-",
@@ -44023,7 +44094,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2019-12-03",
-        "userScore": 4.4,
+        "userScore": 4.6,
         "userReviewCount": null
       },
       "titleZh": null,
@@ -44263,7 +44334,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2019-09-20",
-        "userScore": 7.8,
+        "userScore": 7.7,
         "userReviewCount": null
       },
       "titleZh": "二之国 白色圣灰的女王",
@@ -44656,7 +44727,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2017-12-05",
-        "userScore": 6.9,
+        "userScore": 6.8,
         "userReviewCount": null
       },
       "titleZh": null,
@@ -44761,7 +44832,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2025-07-31",
-        "userScore": 6.7,
+        "userScore": 6.8,
         "userReviewCount": null
       },
       "titleZh": "忍者外传：怒之羁绊",
@@ -44860,7 +44931,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2025-06-05",
-        "userScore": 3.9,
+        "userScore": 3.8,
         "userReviewCount": null
       },
       "titleZh": "Nintendo Switch 2秘密展",
@@ -44934,7 +45005,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2026-10-22",
-        "userScore": 8.3,
+        "userScore": 8.2,
         "userReviewCount": null
       },
       "titleZh": "Nintendo Switch 运动 度假胜地",
@@ -45564,7 +45635,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2023-04-28",
-        "userScore": 4.9,
+        "userScore": 5.1,
         "userReviewCount": null
       },
       "titleZh": null,
@@ -46679,7 +46750,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2026-10-23",
-        "userScore": 6.6,
+        "userScore": 6.1,
         "userReviewCount": null
       },
       "titleZh": "海贼王 海洋盛宴",
@@ -46714,7 +46785,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2026-10-23",
-        "userScore": 6.6,
+        "userScore": 6.1,
         "userReviewCount": null
       },
       "titleZh": "海贼王 海洋盛宴",
@@ -46927,7 +46998,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2019-01-15",
-        "userScore": 7.4,
+        "userScore": 7.5,
         "userReviewCount": null
       },
       "titleZh": "鬼武者",
@@ -47174,7 +47245,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2026-04-16",
-        "userScore": 5.8,
+        "userScore": 6.4,
         "userReviewCount": null
       },
       "titleZh": "OPUS：心相吾山",
@@ -47209,7 +47280,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2026-04-16",
-        "userScore": 5.8,
+        "userScore": 6.4,
         "userReviewCount": null
       },
       "titleZh": "OPUS：心相吾山",
@@ -48048,7 +48119,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2018-02-22",
-        "userScore": 7,
+        "userScore": 7.1,
         "userReviewCount": null
       },
       "titleZh": null,
@@ -48291,7 +48362,7 @@
         ],
         "confidence": 0.97,
         "releaseDate": "2020-03-26",
-        "userScore": 7.2,
+        "userScore": 7.3,
         "userReviewCount": null
       },
       "titleZh": "铁甲飞龙",
@@ -48711,7 +48782,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2025-07-11",
-        "userScore": 7.8,
+        "userScore": 7.9,
         "userReviewCount": null
       },
       "titleZh": null,
@@ -48850,7 +48921,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2024-08-27",
-        "userScore": 6.8,
+        "userScore": 6.7,
         "userReviewCount": null
       },
       "titleZh": "柏青哥布尔",
@@ -49057,7 +49128,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2025-10-23",
-        "userScore": 8.2,
+        "userScore": 8.4,
         "userReviewCount": null
       },
       "titleZh": "女神异闻录3 Reload",
@@ -49128,7 +49199,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2023-01-19",
-        "userScore": 8.7,
+        "userScore": 8.8,
         "userReviewCount": null
       },
       "titleZh": "女神异闻录4 黄金版",
@@ -49479,41 +49550,6 @@
           "Logic Puzzle"
         ],
         "confidence": 0.895,
-        "releaseDate": "2017-09-28",
-        "userScore": 7.4,
-        "userReviewCount": null
-      },
-      "titleZh": null,
-      "titleZhSource": null,
-      "playtime": {
-        "main": 21.4,
-        "extra": 27.8,
-        "complete": 41.3
-      }
-    },
-    {
-      "productId": "70010000000878",
-      "title": "PICROSS S",
-      "developer": null,
-      "publisher": "JUPITER",
-      "categories": [
-        "Puzzle"
-      ],
-      "releaseDate": "2017-09-28T00:00:00.000Z",
-      "image": "https://assets.nintendo.com/image/fetch/c_fill,ar_3:4,w_400,q_auto,f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/47921516d2654989a94f0ff847c33b82_1024",
-      "storeUrl": "https://www.nintendo.com/us/store/products/picross-s-switch/",
-      "switch1": true,
-      "switch2": false,
-      "switch2Edition": false,
-      "metacritic": {
-        "score": 67,
-        "title": "Picross S",
-        "url": "https://www.metacritic.com/game/picross-s/",
-        "mustPlay": false,
-        "genres": [
-          "Logic Puzzle"
-        ],
-        "confidence": 1,
         "releaseDate": "2017-09-28",
         "userScore": 7.4,
         "userReviewCount": null
@@ -49898,7 +49934,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2023-06-21",
-        "userScore": 8.1,
+        "userScore": 8,
         "userReviewCount": null
       },
       "titleZh": "皮克敏1+2",
@@ -50465,7 +50501,7 @@
         ],
         "confidence": 0.938,
         "releaseDate": "2019-10-15",
-        "userScore": 7.4,
+        "userScore": 7.7,
         "userReviewCount": null
       },
       "titleZh": null,
@@ -50950,7 +50986,7 @@
         ],
         "confidence": 0.857,
         "releaseDate": "2025-07-22",
-        "userScore": 3.9,
+        "userScore": 4,
         "userReviewCount": null
       },
       "titleZh": null,
@@ -51228,7 +51264,7 @@
         ],
         "confidence": 0.846,
         "releaseDate": "2019-11-15",
-        "userScore": 4.8,
+        "userScore": 4.9,
         "userReviewCount": null
       },
       "titleZh": "宝可梦 盾",
@@ -51263,7 +51299,7 @@
         ],
         "confidence": 0.9,
         "releaseDate": "2021-11-19",
-        "userScore": 4.9,
+        "userScore": 5,
         "userReviewCount": null
       },
       "titleZh": "宝可梦 明亮珍珠",
@@ -51677,7 +51713,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2022-09-22",
-        "userScore": 6.4,
+        "userScore": 6.5,
         "userReviewCount": null
       },
       "titleZh": "杏林物语",
@@ -51713,7 +51749,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2022-09-22",
-        "userScore": 6.4,
+        "userScore": 6.5,
         "userReviewCount": null
       },
       "titleZh": "杏林物语",
@@ -52619,6 +52655,42 @@
       }
     },
     {
+      "productId": "70010000129932",
+      "title": "Queen's Domain",
+      "developer": null,
+      "publisher": "Future Friends Games",
+      "categories": [
+        "Action",
+        "Role playing"
+      ],
+      "releaseDate": "2026-10-30T00:00:00.000Z",
+      "image": "https://assets.nintendo.com/image/fetch/c_fill,ar_3:4,w_400,q_auto,f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/df2bde1d84f74c2da44b5ad27d0a94d1_1024",
+      "storeUrl": "https://www.nintendo.com/us/store/products/queens-domain-switch-2/",
+      "switch1": false,
+      "switch2": true,
+      "switch2Edition": false,
+      "metacritic": {
+        "score": 87,
+        "title": "Queen's Domain",
+        "url": "https://www.metacritic.com/game/queens-domain/",
+        "mustPlay": false,
+        "genres": [
+          "Action RPG"
+        ],
+        "confidence": 1,
+        "releaseDate": "2026-10-30",
+        "userScore": 7.5,
+        "userReviewCount": null
+      },
+      "titleZh": null,
+      "titleZhSource": null,
+      "playtime": {
+        "main": 22.9,
+        "extra": 37.6,
+        "complete": 53.7
+      }
+    },
+    {
       "productId": "70010000032523",
       "title": "QV",
       "developer": null,
@@ -53130,7 +53202,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2026-10-15",
-        "userScore": 6.8,
+        "userScore": 7.3,
         "userReviewCount": null
       },
       "titleZh": "啦嗒当",
@@ -53271,7 +53343,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2026-02-13",
-        "userScore": 7.5,
+        "userScore": 7.6,
         "userReviewCount": null
       },
       "titleZh": "雷曼：30 周年纪念版",
@@ -53377,7 +53449,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2026-02-13",
-        "userScore": 7.8,
+        "userScore": 7.9,
         "userReviewCount": null
       },
       "titleZh": "生灵重塑",
@@ -53663,7 +53735,7 @@
         ],
         "confidence": 0.828,
         "releaseDate": "2026-10-16",
-        "userScore": 8.7,
+        "userScore": 8.8,
         "userReviewCount": null
       },
       "titleZh": null,
@@ -53696,7 +53768,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2026-10-16",
-        "userScore": 8.7,
+        "userScore": 8.8,
         "userReviewCount": null
       },
       "titleZh": null,
@@ -53733,7 +53805,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2026-10-16",
-        "userScore": 8.8,
+        "userScore": null,
         "userReviewCount": null
       },
       "titleZh": "生化危机3 重制版",
@@ -53770,7 +53842,7 @@
         ],
         "confidence": 0.828,
         "releaseDate": "2026-10-16",
-        "userScore": 8.8,
+        "userScore": null,
         "userReviewCount": null
       },
       "titleZh": "生化危机3 重制版",
@@ -53844,7 +53916,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2026-10-16",
-        "userScore": 9.3,
+        "userScore": 9.1,
         "userReviewCount": null
       },
       "titleZh": null,
@@ -54307,7 +54379,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2019-10-08",
-        "userScore": 7.8,
+        "userScore": 7.7,
         "userReviewCount": null
       },
       "titleZh": null,
@@ -54860,7 +54932,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2022-12-15",
-        "userScore": 6.2,
+        "userScore": 6.3,
         "userReviewCount": null
       },
       "titleZh": "热血硬派国夫君外传 热血少女2",
@@ -56102,7 +56174,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2020-06-18",
-        "userScore": 8.3,
+        "userScore": 8,
         "userReviewCount": null
       },
       "titleZh": null,
@@ -56316,7 +56388,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2025-06-05",
-        "userScore": 8.2,
+        "userScore": 8.1,
         "userReviewCount": null
       },
       "titleZh": "符文工房 龙之天地",
@@ -56353,7 +56425,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2025-06-05",
-        "userScore": 8.2,
+        "userScore": 8.1,
         "userReviewCount": null
       },
       "titleZh": "符文工房 龙之天地",
@@ -56597,7 +56669,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2020-03-27",
-        "userScore": 6.9,
+        "userScore": 7,
         "userReviewCount": null
       },
       "titleZh": null,
@@ -56741,7 +56813,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2020-12-02",
-        "userScore": 6,
+        "userScore": 6.1,
         "userReviewCount": null
       },
       "titleZh": null,
@@ -57194,7 +57266,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2026-03-03",
-        "userScore": null,
+        "userScore": 6,
         "userReviewCount": null
       },
       "titleZh": null,
@@ -57230,7 +57302,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2026-03-03",
-        "userScore": null,
+        "userScore": 6,
         "userReviewCount": null
       },
       "titleZh": null,
@@ -57507,7 +57579,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2026-05-14",
-        "userScore": 5.8,
+        "userScore": 6,
         "userReviewCount": null
       },
       "titleZh": null,
@@ -58006,6 +58078,42 @@
       }
     },
     {
+      "productId": "70010000100724",
+      "title": "Shadow Of The Tomb Raider: Definitive Edition",
+      "developer": "Aspyr Media Inc",
+      "publisher": "Aspyr",
+      "categories": [
+        "Action",
+        "Shooting"
+      ],
+      "releaseDate": "2026-10-22T00:00:00.000Z",
+      "image": "https://assets.nintendo.com/image/upload/c_fill,ar_3:4,w_400,q_auto,f_auto/store/software/switch2/70010000100724/3f55949e7709ee11a03a3a3bd506dbe3861427202599f631691e6349b1723118",
+      "storeUrl": "https://www.nintendo.com/us/store/products/shadow-of-the-tomb-raider-definitive-edition-switch-2/",
+      "switch1": false,
+      "switch2": true,
+      "switch2Edition": false,
+      "metacritic": {
+        "score": 76,
+        "title": "Shadow of the Tomb Raider: Definitive Edition",
+        "url": "https://www.metacritic.com/game/shadow-of-the-tomb-raider-definitive-edition/",
+        "mustPlay": false,
+        "genres": [
+          "Action Adventure"
+        ],
+        "confidence": 1,
+        "releaseDate": "2026-10-22",
+        "userScore": 7.8,
+        "userReviewCount": null
+      },
+      "titleZh": null,
+      "titleZhSource": null,
+      "playtime": {
+        "main": 12.7,
+        "extra": 23,
+        "complete": 38.9
+      }
+    },
+    {
       "productId": "70010000115483",
       "title": "Shadow Tactics: Blades of the Shogun",
       "developer": "Mimimi Games",
@@ -58207,7 +58315,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2021-04-22",
-        "userScore": 7.4,
+        "userScore": 7.3,
         "userReviewCount": null
       },
       "titleZh": "桑塔",
@@ -58243,7 +58351,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2025-08-19",
-        "userScore": 6.7,
+        "userScore": 6.8,
         "userReviewCount": null
       },
       "titleZh": null,
@@ -58421,7 +58529,7 @@
         ],
         "confidence": 0.97,
         "releaseDate": "2021-04-22",
-        "userScore": 7.4,
+        "userScore": 7.3,
         "userReviewCount": null
       },
       "titleZh": "桑塔",
@@ -58976,7 +59084,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2024-02-27",
-        "userScore": 7.7,
+        "userScore": 7.8,
         "userReviewCount": null
       },
       "titleZh": "千变的迷宫 风来的希炼6 蛇蜷岛探险谭",
@@ -59571,7 +59679,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2022-06-01",
-        "userScore": 6.6,
+        "userScore": 7,
         "userReviewCount": null
       },
       "titleZh": "黯海",
@@ -59598,7 +59706,7 @@
       "switch2": true,
       "switch2Edition": false,
       "metacritic": {
-        "score": 85,
+        "score": 86,
         "title": "Silver Pines",
         "url": "https://www.metacritic.com/game/silver-pines/",
         "mustPlay": false,
@@ -59634,7 +59742,7 @@
       "switch2": false,
       "switch2Edition": false,
       "metacritic": {
-        "score": 85,
+        "score": 86,
         "title": "Silver Pines",
         "url": "https://www.metacritic.com/game/silver-pines/",
         "mustPlay": false,
@@ -59825,6 +59933,42 @@
       }
     },
     {
+      "productId": "70010000007264",
+      "title": "SINNER: Sacrifice for Redemption",
+      "developer": null,
+      "publisher": "Neon Doctrine",
+      "categories": [
+        "Action",
+        "Role playing"
+      ],
+      "releaseDate": "2018-10-18T00:00:00.000Z",
+      "image": "https://assets.nintendo.com/image/fetch/c_fill,ar_3:4,w_400,q_auto,f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/c3760f5d591843958adfd623703bec5e_1024",
+      "storeUrl": "https://www.nintendo.com/us/store/products/sinner-sacrifice-for-redemption-switch/",
+      "switch1": true,
+      "switch2": false,
+      "switch2Edition": false,
+      "metacritic": {
+        "score": 58,
+        "title": "Sinner: Sacrifice for Redemption",
+        "url": "https://www.metacritic.com/game/sinner-sacrifice-for-redemption/",
+        "mustPlay": false,
+        "genres": [
+          "Action Adventure"
+        ],
+        "confidence": 1,
+        "releaseDate": "2018-10-18",
+        "userScore": 4.9,
+        "userReviewCount": null
+      },
+      "titleZh": "救赎之路",
+      "titleZhSource": "steam",
+      "playtime": {
+        "main": 4.5,
+        "extra": 5.3,
+        "complete": 9.3
+      }
+    },
+    {
       "productId": "70010000022696",
       "title": "Sisters Royale: Five Sisters Under Fire",
       "developer": "AlfaSystem Co.,Ltd.",
@@ -59884,7 +60028,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2021-05-06",
-        "userScore": 4.8,
+        "userScore": 5.2,
         "userReviewCount": null
       },
       "titleZh": null,
@@ -60370,7 +60514,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2022-04-07",
-        "userScore": 7.6,
+        "userScore": 7.4,
         "userReviewCount": null
       },
       "titleZh": null,
@@ -60621,7 +60765,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2019-10-01",
-        "userScore": 6.2,
+        "userScore": 6.3,
         "userReviewCount": null
       },
       "titleZh": null,
@@ -60761,7 +60905,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2018-11-13",
-        "userScore": 7.3,
+        "userScore": 7.4,
         "userReviewCount": null
       },
       "titleZh": null,
@@ -60827,7 +60971,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2018-09-07",
-        "userScore": 6.4,
+        "userScore": 6.5,
         "userReviewCount": null
       },
       "titleZh": "SNK女中豪杰 ～狂暴双打～",
@@ -60897,7 +61041,7 @@
         ],
         "confidence": 0.947,
         "releaseDate": "2021-02-17",
-        "userScore": 6.3,
+        "userScore": 6.6,
         "userReviewCount": null
       },
       "titleZh": "SNK对卡普空 千年之战",
@@ -61010,6 +61154,41 @@
       }
     },
     {
+      "productId": "70010000069115",
+      "title": "Snufkin: Melody of Moominvalley",
+      "developer": null,
+      "publisher": "Raw Fury",
+      "categories": [
+        "Adventure"
+      ],
+      "releaseDate": "2024-03-07T00:00:00.000Z",
+      "image": "https://assets.nintendo.com/image/fetch/c_fill,ar_3:4,w_400,q_auto,f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/2d6fca76d70148779e7844300a68b0ed_1024",
+      "storeUrl": "https://www.nintendo.com/us/store/products/snufkin-melody-of-moominvalley-switch/",
+      "switch1": true,
+      "switch2": false,
+      "switch2Edition": false,
+      "metacritic": {
+        "score": 81,
+        "title": "Snufkin: Melody of Moominvalley",
+        "url": "https://www.metacritic.com/game/snufkin-melody-of-moominvalley/",
+        "mustPlay": false,
+        "genres": [
+          "Adventure"
+        ],
+        "confidence": 1,
+        "releaseDate": "2024-03-07",
+        "userScore": 8,
+        "userReviewCount": null
+      },
+      "titleZh": "史力奇奇遇记：姆明山谷之歌",
+      "titleZhSource": "wikidata",
+      "playtime": {
+        "main": 4,
+        "extra": 4.3,
+        "complete": 5
+      }
+    },
+    {
       "productId": "70010000050799",
       "title": "Soccer Story",
       "developer": null,
@@ -61119,7 +61298,7 @@
       "productId": "70010000016369",
       "title": "Solo: Islands of the Heart",
       "developer": "Team Gotham",
-      "publisher": "Silver Lining",
+      "publisher": "Silver Lining Interactive",
       "categories": [
         "Adventure"
       ],
@@ -61432,19 +61611,19 @@
       }
     },
     {
-      "productId": "70010000104137",
+      "productId": "70010000053195",
       "title": "Sonic Racing: CrossWorlds",
       "developer": "SONIC TEAM",
       "publisher": "SEGA",
       "categories": [
         "Racing"
       ],
-      "releaseDate": "2025-12-03T00:00:00.000Z",
-      "image": "https://assets.nintendo.com/image/fetch/c_fill,ar_3:4,w_400,q_auto,f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/1bf48f35549e4902818989db38174071_1024",
-      "storeUrl": "https://www.nintendo.com/us/store/products/sonic-racing-crossworlds-nintendo-switch-2-edition-switch-2/",
-      "switch1": false,
-      "switch2": true,
-      "switch2Edition": true,
+      "releaseDate": "2025-09-25T00:00:00.000Z",
+      "image": "https://assets.nintendo.com/image/fetch/c_fill,ar_3:4,w_400,q_auto,f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/e154b1578fa441fba7f04a6ae009a1d6_1024",
+      "storeUrl": "https://www.nintendo.com/us/store/products/sonic-racing-crossworlds-switch/",
+      "switch1": true,
+      "switch2": false,
+      "switch2Edition": false,
       "metacritic": {
         "score": 85,
         "title": "Sonic Racing: CrossWorlds",
@@ -61467,19 +61646,19 @@
       }
     },
     {
-      "productId": "70010000053195",
+      "productId": "70010000104137",
       "title": "Sonic Racing: CrossWorlds",
       "developer": "SONIC TEAM",
       "publisher": "SEGA",
       "categories": [
         "Racing"
       ],
-      "releaseDate": "2025-09-25T00:00:00.000Z",
-      "image": "https://assets.nintendo.com/image/fetch/c_fill,ar_3:4,w_400,q_auto,f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/e154b1578fa441fba7f04a6ae009a1d6_1024",
-      "storeUrl": "https://www.nintendo.com/us/store/products/sonic-racing-crossworlds-switch/",
-      "switch1": true,
-      "switch2": false,
-      "switch2Edition": false,
+      "releaseDate": "2025-12-03T00:00:00.000Z",
+      "image": "https://assets.nintendo.com/image/fetch/c_fill,ar_3:4,w_400,q_auto,f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/1bf48f35549e4902818989db38174071_1024",
+      "storeUrl": "https://www.nintendo.com/us/store/products/sonic-racing-crossworlds-nintendo-switch-2-edition-switch-2/",
+      "switch1": false,
+      "switch2": true,
+      "switch2Edition": true,
       "metacritic": {
         "score": 85,
         "title": "Sonic Racing: CrossWorlds",
@@ -61597,7 +61776,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2024-10-25",
-        "userScore": 9,
+        "userScore": 8.9,
         "userReviewCount": null
       },
       "titleZh": "索尼克×夏特 世代重启",
@@ -61632,7 +61811,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2024-10-25",
-        "userScore": 9,
+        "userScore": 8.9,
         "userReviewCount": null
       },
       "titleZh": "索尼克×夏特 世代重启",
@@ -61842,7 +62021,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2020-12-11",
-        "userScore": 8.3,
+        "userScore": 8.7,
         "userReviewCount": null
       },
       "titleZh": null,
@@ -61920,7 +62099,7 @@
       "productId": "70010000013610",
       "title": "Sparklite",
       "developer": "RedBlue Games",
-      "publisher": "Silver Lining",
+      "publisher": "Silver Lining Interactive",
       "categories": [
         "Action"
       ],
@@ -62149,7 +62328,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2024-02-15",
-        "userScore": 7,
+        "userScore": 6.9,
         "userReviewCount": null
       },
       "titleZh": null,
@@ -62164,7 +62343,7 @@
       "productId": "70010000028190",
       "title": "Spirit of the North",
       "developer": "Infuse Studio",
-      "publisher": "Silver Lining",
+      "publisher": "Silver Lining Interactive",
       "categories": [
         "Action",
         "Adventure"
@@ -62399,7 +62578,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2026-07-23",
-        "userScore": 9.2,
+        "userScore": 9.1,
         "userReviewCount": null
       },
       "titleZh": "斯普拉遁 涂击队",
@@ -62530,7 +62709,7 @@
         "Adventure"
       ],
       "releaseDate": "2023-01-31T00:00:00.000Z",
-      "image": "https://assets.nintendo.com/image/fetch/c_fill,ar_3:4,w_400,q_auto,f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/e37ea8fb39944e1883f5956e12aebb64_1024",
+      "image": "https://assets.nintendo.com/image/upload/c_fill,ar_3:4,w_400,q_auto,f_auto/store/software/switch/70010000049285/244bccb6a28d3e382cd9eca8fafb40b953a1b77a5fc4f12d55138aa3c23bf88e",
       "storeUrl": "https://www.nintendo.com/us/store/products/spongebob-squarepants-the-cosmic-shake-switch/",
       "switch1": true,
       "switch2": false,
@@ -63884,7 +64063,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2019-12-10",
-        "userScore": 7.8,
+        "userScore": 7.9,
         "userReviewCount": null
       },
       "titleZh": "命运石之门0",
@@ -64114,7 +64293,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2026-11-05",
-        "userScore": 8.7,
+        "userScore": 8.6,
         "userReviewCount": null
       },
       "titleZh": null,
@@ -64354,7 +64533,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2023-06-27",
-        "userScore": 7,
+        "userScore": 7.1,
         "userReviewCount": null
       },
       "titleZh": "牧场物语 Welcome！美丽人生",
@@ -64498,7 +64677,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2021-03-23",
-        "userScore": 6.9,
+        "userScore": 7,
         "userReviewCount": null
       },
       "titleZh": "牧场物语 橄榄镇与希望的大地",
@@ -64606,7 +64785,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2024-11-19",
-        "userScore": 8.1,
+        "userScore": 8,
         "userReviewCount": null
       },
       "titleZh": "迷失",
@@ -64642,7 +64821,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2024-11-19",
-        "userScore": 8.1,
+        "userScore": 8,
         "userReviewCount": null
       },
       "titleZh": "迷失",
@@ -64712,7 +64891,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2025-06-05",
-        "userScore": 8.5,
+        "userScore": 8.6,
         "userReviewCount": null
       },
       "titleZh": "街头霸王6",
@@ -65311,7 +65490,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2026-02-05",
-        "userScore": 7.9,
+        "userScore": 8.1,
         "userReviewCount": null
       },
       "titleZh": null,
@@ -65347,7 +65526,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2026-02-05",
-        "userScore": 7.9,
+        "userScore": 8.1,
         "userReviewCount": null
       },
       "titleZh": null,
@@ -65620,7 +65799,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2019-04-05",
-        "userScore": 7.1,
+        "userScore": 7,
         "userReviewCount": null
       },
       "titleZh": null,
@@ -65723,7 +65902,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2023-10-20",
-        "userScore": 8.9,
+        "userScore": 8.8,
         "userReviewCount": null
       },
       "titleZh": "超级马力欧兄弟 惊奇",
@@ -65758,7 +65937,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2023-10-20",
-        "userScore": 8.9,
+        "userScore": 8.8,
         "userReviewCount": null
       },
       "titleZh": "超级马力欧兄弟 惊奇",
@@ -65939,7 +66118,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2024-10-17",
-        "userScore": 8.2,
+        "userScore": 8.1,
         "userReviewCount": null
       },
       "titleZh": "超级马力欧派对 空前盛会",
@@ -65976,7 +66155,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2024-10-17",
-        "userScore": 8.2,
+        "userScore": 8.1,
         "userReviewCount": null
       },
       "titleZh": "超级马力欧派对 空前盛会",
@@ -66224,7 +66403,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2021-10-05",
-        "userScore": 7.5,
+        "userScore": 7.6,
         "userReviewCount": null
       },
       "titleZh": "现尝好滋味！超级猴子球 1&2 重制版",
@@ -67159,7 +67338,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2026-05-22",
-        "userScore": 8.2,
+        "userScore": 8,
         "userReviewCount": null
       },
       "titleZh": null,
@@ -67334,7 +67513,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2023-02-17",
-        "userScore": 6.2,
+        "userScore": 6.3,
         "userReviewCount": null
       },
       "titleZh": null,
@@ -67732,7 +67911,7 @@
       }
     },
     {
-      "productId": "70010000112327",
+      "productId": "70010000078903",
       "title": "Teenage Mutant Ninja Turtles: Splintered Fate",
       "developer": null,
       "publisher": "Super Evil Mega",
@@ -67740,12 +67919,12 @@
         "Action",
         "Adventure"
       ],
-      "releaseDate": "2025-12-16T00:00:00.000Z",
-      "image": "https://assets.nintendo.com/image/fetch/c_fill,ar_3:4,w_400,q_auto,f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/5695185e7d4c4b218cf1fa2d4a4c9535_1024",
-      "storeUrl": "https://www.nintendo.com/us/store/products/teenage-mutant-ninja-turtles-splintered-fate-nintendo-switch-2-edition-switch-2/",
-      "switch1": false,
-      "switch2": true,
-      "switch2Edition": true,
+      "releaseDate": "2024-07-17T00:00:00.000Z",
+      "image": "https://assets.nintendo.com/image/fetch/c_fill,ar_3:4,w_400,q_auto,f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/b3c85ba825764a6fadf5b3d08a230db1_1024",
+      "storeUrl": "https://www.nintendo.com/us/store/products/teenage-mutant-ninja-turtles-splintered-fate-switch/",
+      "switch1": true,
+      "switch2": false,
+      "switch2Edition": false,
       "metacritic": {
         "score": 73,
         "title": "Teenage Mutant Ninja Turtles: Splintered Fate",
@@ -67768,7 +67947,7 @@
       }
     },
     {
-      "productId": "70010000078903",
+      "productId": "70010000112327",
       "title": "Teenage Mutant Ninja Turtles: Splintered Fate",
       "developer": null,
       "publisher": "Super Evil Mega",
@@ -67776,12 +67955,12 @@
         "Action",
         "Adventure"
       ],
-      "releaseDate": "2024-07-17T00:00:00.000Z",
-      "image": "https://assets.nintendo.com/image/fetch/c_fill,ar_3:4,w_400,q_auto,f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/b3c85ba825764a6fadf5b3d08a230db1_1024",
-      "storeUrl": "https://www.nintendo.com/us/store/products/teenage-mutant-ninja-turtles-splintered-fate-switch/",
-      "switch1": true,
-      "switch2": false,
-      "switch2Edition": false,
+      "releaseDate": "2025-12-16T00:00:00.000Z",
+      "image": "https://assets.nintendo.com/image/fetch/c_fill,ar_3:4,w_400,q_auto,f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/5695185e7d4c4b218cf1fa2d4a4c9535_1024",
+      "storeUrl": "https://www.nintendo.com/us/store/products/teenage-mutant-ninja-turtles-splintered-fate-nintendo-switch-2-edition-switch-2/",
+      "switch1": false,
+      "switch2": true,
+      "switch2Edition": true,
       "metacritic": {
         "score": 73,
         "title": "Teenage Mutant Ninja Turtles: Splintered Fate",
@@ -68008,6 +68187,37 @@
         "extra": 79.2,
         "complete": 206.3
       }
+    },
+    {
+      "productId": "70010000033015",
+      "title": "TENS!",
+      "developer": "Kwalee",
+      "publisher": "Kwalee",
+      "categories": [
+        "Puzzle"
+      ],
+      "releaseDate": "2020-11-05T00:00:00.000Z",
+      "image": "https://assets.nintendo.com/image/fetch/c_fill,ar_3:4,w_400,q_auto,f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/86b31c5f21cf4a7d9765a338c5570cee_1024",
+      "storeUrl": "https://www.nintendo.com/us/store/products/tens-switch/",
+      "switch1": true,
+      "switch2": false,
+      "switch2Edition": false,
+      "metacritic": {
+        "score": 76,
+        "title": "TENS!",
+        "url": "https://www.metacritic.com/game/tens/",
+        "mustPlay": false,
+        "genres": [
+          "Puzzle"
+        ],
+        "confidence": 1,
+        "releaseDate": "2020-11-05",
+        "userScore": 6,
+        "userReviewCount": null
+      },
+      "titleZh": null,
+      "titleZhSource": null,
+      "playtime": null
     },
     {
       "productId": "70010000087752",
@@ -68597,7 +68807,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2017-03-17",
-        "userScore": 8.5,
+        "userScore": 8.4,
         "userReviewCount": null
       },
       "titleZh": null,
@@ -68629,7 +68839,7 @@
         ],
         "confidence": 0.897,
         "releaseDate": "2026-11-19",
-        "userScore": 8.4,
+        "userScore": 8.2,
         "userReviewCount": null
       },
       "titleZh": null,
@@ -69024,7 +69234,7 @@
       "productId": "70010000001218",
       "title": "The Count Lucanor",
       "developer": "Ratalaika Games & Baroque Decay",
-      "publisher": "Silver Lining",
+      "publisher": "Silver Lining Interactive",
       "categories": [
         "Action",
         "Adventure"
@@ -69081,7 +69291,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2026-10-08",
-        "userScore": null,
+        "userScore": 7,
         "userReviewCount": null
       },
       "titleZh": "飙酷车神：轰鸣盛典",
@@ -69114,7 +69324,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2026-10-08",
-        "userScore": null,
+        "userScore": 7,
         "userReviewCount": null
       },
       "titleZh": "飙酷车神：轰鸣盛典",
@@ -69540,7 +69750,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2026-08-11",
-        "userScore": 6.8,
+        "userScore": 6,
         "userReviewCount": null
       },
       "titleZh": "上古卷轴IV：湮灭重制版",
@@ -69576,7 +69786,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2025-12-09",
-        "userScore": 6.5,
+        "userScore": 6,
         "userReviewCount": null
       },
       "titleZh": null,
@@ -69612,7 +69822,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2025-12-09",
-        "userScore": 6.5,
+        "userScore": 6,
         "userReviewCount": null
       },
       "titleZh": null,
@@ -70674,18 +70884,20 @@
       }
     },
     {
-      "productId": "70010000042851",
+      "productId": "70010000119917",
       "title": "The Legend of Heroes: Trails from Zero",
-      "developer": "Falcom",
+      "developer": null,
       "publisher": "NIS America",
       "categories": [
-        "Role playing"
+        "Adventure",
+        "Role playing",
+        "Strategy"
       ],
-      "releaseDate": "2022-09-27T00:00:00.000Z",
-      "image": "https://assets.nintendo.com/image/fetch/c_fill,ar_3:4,w_400,q_auto,f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/79d84a3d78784677880a8c3711c54962_1024",
-      "storeUrl": "https://www.nintendo.com/us/store/products/the-legend-of-heroes-trails-from-zero-switch/",
-      "switch1": true,
-      "switch2": false,
+      "releaseDate": "2026-09-10T00:00:00.000Z",
+      "image": "https://assets.nintendo.com/image/fetch/c_fill,ar_3:4,w_400,q_auto,f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/dd8b2f55eb6548738d4a3db87092108f_1024",
+      "storeUrl": "https://www.nintendo.com/us/store/products/the-legend-of-heroes-trails-from-zero-switch-2/",
+      "switch1": false,
+      "switch2": true,
       "switch2Edition": false,
       "metacritic": {
         "score": 85,
@@ -70709,20 +70921,18 @@
       }
     },
     {
-      "productId": "70010000119917",
+      "productId": "70010000042851",
       "title": "The Legend of Heroes: Trails from Zero",
-      "developer": null,
+      "developer": "Falcom",
       "publisher": "NIS America",
       "categories": [
-        "Adventure",
-        "Role playing",
-        "Strategy"
+        "Role playing"
       ],
-      "releaseDate": "2026-09-10T00:00:00.000Z",
-      "image": "https://assets.nintendo.com/image/fetch/c_fill,ar_3:4,w_400,q_auto,f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/39d6b831776c4a64b24ee89369d4b1af_1024",
-      "storeUrl": "https://www.nintendo.com/us/store/products/the-legend-of-heroes-trails-from-zero-switch-2/",
-      "switch1": false,
-      "switch2": true,
+      "releaseDate": "2022-09-27T00:00:00.000Z",
+      "image": "https://assets.nintendo.com/image/fetch/c_fill,ar_3:4,w_400,q_auto,f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/79d84a3d78784677880a8c3711c54962_1024",
+      "storeUrl": "https://www.nintendo.com/us/store/products/the-legend-of-heroes-trails-from-zero-switch/",
+      "switch1": true,
+      "switch2": false,
       "switch2Edition": false,
       "metacritic": {
         "score": 85,
@@ -70894,7 +71104,7 @@
         "Role playing"
       ],
       "releaseDate": "2026-09-10T00:00:00.000Z",
-      "image": "https://assets.nintendo.com/image/fetch/c_fill,ar_3:4,w_400,q_auto,f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/2f7c19a6079a47c8b8c3271ce6b9bd95_1024",
+      "image": "https://assets.nintendo.com/image/fetch/c_fill,ar_3:4,w_400,q_auto,f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/40b97401980643ba91c494a3cabb1a7a_1024",
       "storeUrl": "https://www.nintendo.com/us/store/products/the-legend-of-heroes-trails-to-azure-switch-2/",
       "switch1": false,
       "switch2": true,
@@ -71195,7 +71405,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2026-11-05",
-        "userScore": 8.4,
+        "userScore": 8.3,
         "userReviewCount": null
       },
       "titleZh": "塞尔达传说 时之笛",
@@ -71267,7 +71477,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2023-05-12",
-        "userScore": 8.7,
+        "userScore": 8.6,
         "userReviewCount": null
       },
       "titleZh": "塞尔达传说 王国之泪",
@@ -71303,7 +71513,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2023-05-12",
-        "userScore": 8.7,
+        "userScore": 8.6,
         "userReviewCount": null
       },
       "titleZh": "塞尔达传说 王国之泪",
@@ -71339,7 +71549,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2019-02-26",
-        "userScore": 4.9,
+        "userScore": 4.8,
         "userReviewCount": null
       },
       "titleZh": "乐高玩电影2",
@@ -71461,7 +71671,7 @@
       "productId": "70010000002881",
       "title": "The Long Reach",
       "developer": "Painted Black Games",
-      "publisher": "Silver Lining",
+      "publisher": "Silver Lining Interactive",
       "categories": [
         "Action",
         "Adventure"
@@ -72071,7 +72281,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2020-10-22",
-        "userScore": 5.6,
+        "userScore": 6.1,
         "userReviewCount": null
       },
       "titleZh": null,
@@ -72212,7 +72422,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2018-10-18",
-        "userScore": 7.3,
+        "userScore": 7.4,
         "userReviewCount": null
       },
       "titleZh": "谜室",
@@ -73510,7 +73720,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2019-06-04",
-        "userScore": 7.1,
+        "userScore": 7,
         "userReviewCount": null
       },
       "titleZh": null,
@@ -74320,43 +74530,6 @@
       }
     },
     {
-      "productId": "70010000078609",
-      "title": "Tokyo Xanadu eX+",
-      "developer": "Falcom",
-      "publisher": "Aksys Games",
-      "categories": [
-        "Action",
-        "Role playing",
-        "Simulation"
-      ],
-      "releaseDate": "2024-07-25T00:00:00.000Z",
-      "image": "https://assets.nintendo.com/image/fetch/c_fill,ar_3:4,w_400,q_auto,f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/8fd195f9e5e741c4b145b3adc8d11151_1024",
-      "storeUrl": "https://www.nintendo.com/us/store/products/tokyo-xanadu-ex-plus-switch/",
-      "switch1": true,
-      "switch2": false,
-      "switch2Edition": false,
-      "metacritic": {
-        "score": 75,
-        "title": "Tokyo Xanadu eX+",
-        "url": "https://www.metacritic.com/game/tokyo-xanadu-ex-plus/",
-        "mustPlay": false,
-        "genres": [
-          "Action RPG"
-        ],
-        "confidence": 1,
-        "releaseDate": "2024-07-25",
-        "userScore": null,
-        "userReviewCount": null
-      },
-      "titleZh": null,
-      "titleZhSource": null,
-      "playtime": {
-        "main": 43,
-        "extra": 58.1,
-        "complete": 93.6
-      }
-    },
-    {
       "productId": "70010000068310",
       "title": "Tomb Raider I-III Remastered Starring Lara Croft",
       "developer": "Aspyr",
@@ -74597,7 +74770,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2026-04-16",
-        "userScore": 8,
+        "userScore": 7.9,
         "userReviewCount": null
       },
       "titleZh": "Tomodachi Life 朋友收集 梦想生活",
@@ -74884,7 +75057,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2018-07-17",
-        "userScore": 7.1,
+        "userScore": 7.2,
         "userReviewCount": null
       },
       "titleZh": "不可思议的幻想乡TOD -RELOADED-",
@@ -74991,7 +75164,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2022-05-24",
-        "userScore": 4,
+        "userScore": 4.2,
         "userReviewCount": null
       },
       "titleZh": "刀剑乱舞无双",
@@ -75058,7 +75231,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2021-08-26",
-        "userScore": 6.5,
+        "userScore": 6.4,
         "userReviewCount": null
       },
       "titleZh": "城镇叠叠乐",
@@ -75093,7 +75266,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2018-11-09",
-        "userScore": 7.2,
+        "userScore": 7.6,
         "userReviewCount": null
       },
       "titleZh": null,
@@ -75166,7 +75339,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2025-09-19",
-        "userScore": 8.9,
+        "userScore": 9,
         "userReviewCount": null
       },
       "titleZh": null,
@@ -75203,7 +75376,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2025-09-19",
-        "userScore": 8.9,
+        "userScore": 9,
         "userReviewCount": null
       },
       "titleZh": null,
@@ -75230,7 +75403,7 @@
       "switch2": true,
       "switch2Edition": true,
       "metacritic": {
-        "score": 89,
+        "score": 90,
         "title": "Trails in the Sky 2nd Chapter",
         "url": "https://www.metacritic.com/game/trails-in-the-sky-2nd-chapter/",
         "mustPlay": false,
@@ -75266,7 +75439,7 @@
       "switch2": false,
       "switch2Edition": false,
       "metacritic": {
-        "score": 89,
+        "score": 90,
         "title": "Trails in the Sky 2nd Chapter",
         "url": "https://www.metacritic.com/game/trails-in-the-sky-2nd-chapter/",
         "mustPlay": false,
@@ -75843,7 +76016,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2022-09-27",
-        "userScore": 8.4,
+        "userScore": 8.5,
         "userReviewCount": null
       },
       "titleZh": null,
@@ -76443,7 +76616,7 @@
       "productId": "70010000001314",
       "title": "UNBOX: Newbie's Adventure",
       "developer": "Prospect Games LTD",
-      "publisher": "Silver Lining",
+      "publisher": "Silver Lining Interactive",
       "categories": [
         "Action",
         "Adventure"
@@ -76534,7 +76707,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2026-02-17",
-        "userScore": 7.7,
+        "userScore": 7.8,
         "userReviewCount": null
       },
       "titleZh": "碧屿之下 妮娅与不思议齿轮",
@@ -77038,7 +77211,7 @@
       "productId": "70010000022576",
       "title": "Valfaris",
       "developer": null,
-      "publisher": "Silver Lining",
+      "publisher": "Silver Lining Interactive",
       "categories": [
         "Action"
       ],
@@ -77073,7 +77246,7 @@
       "productId": "70010000045746",
       "title": "Valfaris: Mecha Therion",
       "developer": null,
-      "publisher": "Silver Lining",
+      "publisher": "Silver Lining Interactive",
       "categories": [
         "Action"
       ],
@@ -77690,7 +77863,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2026-10-27",
-        "userScore": 9.1,
+        "userScore": 9.3,
         "userReviewCount": null
       },
       "titleZh": "静谧田园",
@@ -77722,7 +77895,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2026-10-27",
-        "userScore": 9.1,
+        "userScore": 9.3,
         "userReviewCount": null
       },
       "titleZh": "静谧田园",
@@ -77797,6 +77970,41 @@
         "main": 5.3,
         "extra": null,
         "complete": 9.1
+      }
+    },
+    {
+      "productId": "70010000015364",
+      "title": "Viviette",
+      "developer": "DYA GAMES",
+      "publisher": "DYA GAMES",
+      "categories": [
+        "Adventure"
+      ],
+      "releaseDate": "2018-12-20T00:00:00.000Z",
+      "image": "https://assets.nintendo.com/image/fetch/c_fill,ar_3:4,w_400,q_auto,f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/b9d2bba55093477ca8534dd88c07e0c5_1024",
+      "storeUrl": "https://www.nintendo.com/us/store/products/viviette-switch/",
+      "switch1": true,
+      "switch2": false,
+      "switch2Edition": false,
+      "metacritic": {
+        "score": 58,
+        "title": "Viviette",
+        "url": "https://www.metacritic.com/game/viviette/",
+        "mustPlay": false,
+        "genres": [
+          "Adventure"
+        ],
+        "confidence": 1,
+        "releaseDate": "2018-12-20",
+        "userScore": 7.1,
+        "userReviewCount": null
+      },
+      "titleZh": null,
+      "titleZhSource": null,
+      "playtime": {
+        "main": 3.9,
+        "extra": 4.4,
+        "complete": 6
       }
     },
     {
@@ -78446,7 +78654,7 @@
       "switch2": true,
       "switch2Edition": false,
       "metacritic": {
-        "score": 73,
+        "score": 72,
         "title": "Warhammer Survivors",
         "url": "https://www.metacritic.com/game/warhammer-survivors/",
         "mustPlay": false,
@@ -78477,7 +78685,7 @@
       "switch2": false,
       "switch2Edition": false,
       "metacritic": {
-        "score": 73,
+        "score": 72,
         "title": "Warhammer Survivors",
         "url": "https://www.metacritic.com/game/warhammer-survivors/",
         "mustPlay": false,
@@ -78768,42 +78976,6 @@
       "titleZh": "人见人爱的块魂 安可+ 国王大人的小小回忆",
       "titleZhSource": "steam",
       "playtime": null
-    },
-    {
-      "productId": "70010000019737",
-      "title": "We. The Revolution",
-      "developer": "Polyslash",
-      "publisher": "Klabater",
-      "categories": [
-        "Adventure",
-        "Simulation"
-      ],
-      "releaseDate": "2019-06-25T00:00:00.000Z",
-      "image": "https://assets.nintendo.com/image/fetch/c_fill,ar_3:4,w_400,q_auto,f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/3b26d3378a184269867a1b2dae3803cb_1024",
-      "storeUrl": "https://www.nintendo.com/us/store/products/we-the-revolution-switch/",
-      "switch1": true,
-      "switch2": false,
-      "switch2Edition": false,
-      "metacritic": {
-        "score": 75,
-        "title": "We. The Revolution",
-        "url": "https://www.metacritic.com/game/we-the-revolution/",
-        "mustPlay": false,
-        "genres": [
-          "Adventure"
-        ],
-        "confidence": 1,
-        "releaseDate": "2019-06-25",
-        "userScore": 6.7,
-        "userReviewCount": null
-      },
-      "titleZh": "我们•革命",
-      "titleZhSource": "steam",
-      "playtime": {
-        "main": 12.4,
-        "extra": 13.7,
-        "complete": 19.3
-      }
     },
     {
       "productId": "70010000036163",
@@ -79828,7 +80000,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2026-09-16",
-        "userScore": 9.4,
+        "userScore": 9.5,
         "userReviewCount": null
       },
       "titleZh": "木木屋",
@@ -79863,7 +80035,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2026-09-16",
-        "userScore": 9.4,
+        "userScore": 9.5,
         "userReviewCount": null
       },
       "titleZh": "木木屋",
@@ -79966,7 +80138,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2024-08-02",
-        "userScore": 6.4,
+        "userScore": 6.7,
         "userReviewCount": null
       },
       "titleZh": null,
@@ -81000,7 +81172,10 @@
       "title": "Xenoblade Chronicles 3",
       "developer": null,
       "publisher": "Nintendo",
-      "categories": [],
+      "categories": [
+        "Action",
+        "Role playing"
+      ],
       "releaseDate": "2026-12-03T00:00:00.000Z",
       "image": "https://assets.nintendo.com/image/upload/c_fill,ar_3:4,w_400,q_auto,f_auto/store/software/switch2/70010000122696/c76451c966de42b096130dd926a2e4aa6120320b5061b890a9a017db7cef678f",
       "storeUrl": "https://www.nintendo.com/us/store/products/xenoblade-chronicles-3-nintendo-switch-2-edition-switch-2/",
@@ -81089,7 +81264,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2025-03-20",
-        "userScore": 8.5,
+        "userScore": 8.4,
         "userReviewCount": null
       },
       "titleZh": "异度神剑X 终极版",
@@ -81125,7 +81300,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2025-03-20",
-        "userScore": 8.5,
+        "userScore": 8.4,
         "userReviewCount": null
       },
       "titleZh": "异度神剑X 终极版",
@@ -81376,7 +81551,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2026-02-12",
-        "userScore": 7.2,
+        "userScore": 7.4,
         "userReviewCount": null
       },
       "titleZh": "人中之龙 极3 / 人中之龙3外传 Dark Ties",
@@ -81774,6 +81949,39 @@
       }
     },
     {
+      "productId": "70010000140801",
+      "title": "Yooka-Laylee and the Impossible Lair: Definitive Edition",
+      "developer": "Playtonic Games Ltd.",
+      "publisher": "Playtonic Friends",
+      "categories": [],
+      "releaseDate": "2026-12-15T00:00:00.000Z",
+      "image": "https://assets.nintendo.com/image/upload/c_fill,ar_3:4,w_400,q_auto,f_auto/store/software/switch2/70010000140801/6a3171db9a7a6290a8226c7c98933295c707d7000120e414e9baa6c80b1f9b40",
+      "storeUrl": "https://www.nintendo.com/us/store/products/yooka-laylee-and-the-impossible-lair-definitive-edition-switch-2/",
+      "switch1": false,
+      "switch2": true,
+      "switch2Edition": false,
+      "metacritic": {
+        "score": 81,
+        "title": "Yooka-Laylee and the Impossible Lair",
+        "url": "https://www.metacritic.com/game/yooka-laylee-and-the-impossible-lair/",
+        "mustPlay": false,
+        "genres": [
+          "2D Platformer"
+        ],
+        "confidence": 1,
+        "releaseDate": "2019-10-08",
+        "userScore": 7.8,
+        "userReviewCount": null
+      },
+      "titleZh": "尤卡莱莉与无妄巢穴",
+      "titleZhSource": "wikidata",
+      "playtime": {
+        "main": 12.9,
+        "extra": 16,
+        "complete": 21.7
+      }
+    },
+    {
       "productId": "70010000098659",
       "title": "Yooka-Replaylee",
       "developer": null,
@@ -81834,7 +82042,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2026-05-21",
-        "userScore": 8,
+        "userScore": 7.9,
         "userReviewCount": null
       },
       "titleZh": "耀西与不可思议的图鉴",
@@ -82009,7 +82217,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2026-04-28",
-        "userScore": 7.6,
+        "userScore": 7.9,
         "userReviewCount": null
       },
       "titleZh": null,
@@ -82080,7 +82288,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2020-10-01",
-        "userScore": 7.9,
+        "userScore": 8,
         "userReviewCount": null
       },
       "titleZh": "伊苏：起源",
@@ -82116,7 +82324,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2018-06-26",
-        "userScore": 8.5,
+        "userScore": 8.6,
         "userReviewCount": null
       },
       "titleZh": "伊苏VIII -丹娜的陨涕日-",
@@ -82149,7 +82357,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2018-06-26",
-        "userScore": 8.5,
+        "userScore": 8.6,
         "userReviewCount": null
       },
       "titleZh": "伊苏VIII -丹娜的陨涕日-",
@@ -82185,7 +82393,7 @@
         ],
         "confidence": 1,
         "releaseDate": "2024-10-25",
-        "userScore": 6.3,
+        "userScore": 7,
         "userReviewCount": null
       },
       "titleZh": "伊苏X -北境历险-",

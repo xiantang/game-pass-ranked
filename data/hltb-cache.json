@@ -26100,5 +26100,42 @@
     "confidence": 1
   },
   "soul reaver 2": null,
-  "paw patrol dino world": null
+  "paw patrol dino world": null,
+  "sniper ghost warrior contracts 2": {
+    "id": 93163,
+    "name": "Sniper Ghost Warrior Contracts 2",
+    "main": 9.6,
+    "extra": 15.2,
+    "complete": 28.7,
+    "count": 46,
+    "confidence": 1
+  },
+  "a fold apart recrafted": {
+    "id": 77338,
+    "name": "A Fold Apart",
+    "main": 2.7,
+    "extra": 2.7,
+    "complete": 2.9,
+    "count": 16,
+    "confidence": 1
+  },
+  "beyond the dark nightwatch": {
+    "id": 186793,
+    "name": "Beyond the Dark: Nightwatch",
+    "main": null,
+    "extra": null,
+    "complete": null,
+    "count": 0,
+    "confidence": 1
+  },
+  "queen s domain": {
+    "id": 167457,
+    "name": "Queen's Domain",
+    "main": 22.9,
+    "extra": 37.6,
+    "complete": 53.7,
+    "count": 15,
+    "confidence": 1
+  },
+  "arkheron": null
 }

@@ -1,8 +1,8 @@
 {
   "service": "psplus",
   "market": "SG",
-  "fetchedAt": "2026-11-23T10:14:26.220Z",
-  "scoredAt": "2026-11-23T10:14:31.680Z",
+  "fetchedAt": "2026-11-30T10:59:21.835Z",
+  "scoredAt": "2026-11-30T10:59:21.902Z",
   "total": 525,
   "scored": 446,
   "games": [
@@ -3409,7 +3409,7 @@
         "ACTION"
       ],
       "releaseDate": "2020-11-11T16:00:00Z",
-      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202610/2118/4448362515c1c03644cae01d08e4784b30224f81e6c25514.png",
+      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202611/2418/858895e6d994bd1ea0b70e4782258ea548eb9b8710b25e73.png",
       "storeUrl": "https://store.playstation.com/en-sg/concept/227319",
       "ps4": true,
       "ps5": true,
@@ -18748,7 +18748,7 @@
       "categories": [
         "STRATEGY"
       ],
-      "releaseDate": "2025-07-24T09:00:00Z",
+      "releaseDate": "2022-05-22T18:00:00Z",
       "image": "https://image.api.playstation.com/vulcan/ap/rnd/202204/2813/OR4HwTYY1fUjHtPVgtYHtRcg.png",
       "storeUrl": "https://store.playstation.com/en-sg/concept/10004899",
       "ps4": true,

@@ -1,10 +1,10 @@
 {
   "service": "xgp",
   "market": "SG",
-  "fetchedAt": "2026-11-23T10:14:24.411Z",
-  "scoredAt": "2026-11-23T10:14:25.104Z",
-  "total": 800,
-  "scored": 670,
+  "fetchedAt": "2026-11-30T10:59:10.460Z",
+  "scoredAt": "2026-11-30T10:59:21.178Z",
+  "total": 802,
+  "scored": 671,
   "games": [
     {
       "productId": "9P8LR42PTRGJ",
@@ -1104,6 +1104,29 @@
         "userScore": 7.3,
         "userReviewCount": 44
       },
+      "titleZhSource": null,
+      "playtime": null
+    },
+    {
+      "productId": "9NFZHXPSB473",
+      "playAnywhere": false,
+      "title": "Arkheron (Game Preview)",
+      "developer": "Bonfire Studios",
+      "publisher": "Bonfire Studios",
+      "shortDescription": "Arkheron is a fast-paced, team-based PvP game where items grant powerful abilities to master. Combine them to outplay rival teams with skill and creativity as you fight your way up the Tower. Every run challenges you to adapt, survive, and master new combinations.",
+      "categories": [],
+      "releaseDate": "2026-11-27T15:00:00.0000000Z",
+      "image": "https://store-images.s-microsoft.com/image/apps.26633.13589912066336146.960b6af0-616b-4327-891e-43879004fc77.2fde4c71-985a-4bc8-abf0-feb15e7535f6",
+      "storeUrl": "https://www.xbox.com/en-us/games/store/_/9NFZHXPSB473",
+      "titleZh": null,
+      "shortDescriptionZh": "《Arkheron》是一款快节奏的团队PvP游戏，物品会赋予你强大的技能。组合这些技能，凭借技术与创意智胜敌对队伍，一路登上高塔。每一局都在考验你的应变与生存能力，促使你精通全新的组合。",
+      "platforms": [
+        "console",
+        "pc"
+      ],
+      "xboxOne": false,
+      "xboxSeries": true,
+      "metacritic": null,
       "titleZhSource": null,
       "playtime": null
     },
@@ -2639,7 +2662,7 @@
     },
     {
       "productId": "9NCNBWZSHZR5",
-      "playAnywhere": false,
+      "playAnywhere": true,
       "title": "Baldur's Gate and Baldur's Gate II: Enhanced Editions",
       "developer": "Beamdog",
       "publisher": "Beamdog",
@@ -6446,7 +6469,7 @@
         "Other"
       ],
       "releaseDate": "2017-06-23T00:00:00.0000000Z",
-      "image": "https://store-images.s-microsoft.com/image/apps.16719.64366672042187759.733004ed-c696-44cf-98cc-30eddf2375a8.3dd6c96e-e0c3-4a0b-aeb0-810f815a6d37",
+      "image": "https://store-images.s-microsoft.com/image/apps.57090.64366672042187759.cbefda5a-be6e-404b-9026-557d1b27e814.975f8da6-86b1-44f6-b167-632b7e56b869",
       "storeUrl": "https://www.xbox.com/en-us/games/store/_/C0N22P73QZ60",
       "titleZh": "黎明杀机",
       "shortDescriptionZh": "永久困于邪恶的幻境之中，即使死亡也无法逃脱，这是一场需要勇气和智慧的较量，四名意志坚定的逃生者在残忍对局中面对嗜血杀手。选择一方，进入多人非对称竞技游戏世界，获得最佳恐怖游戏体验。",
@@ -6487,7 +6510,7 @@
         "Other"
       ],
       "releaseDate": "2019-10-31T14:00:00.0000000Z",
-      "image": "https://store-images.s-microsoft.com/image/apps.16719.13756572830160292.a0be61ed-4aae-47f9-8a44-c8be54b53f15.917800ae-51f5-48b3-aa38-cb498fde9b40",
+      "image": "https://store-images.s-microsoft.com/image/apps.26013.13756572830160292.10d79077-02d2-4107-bef1-759fb5bc3109.c11422fc-6bde-40ab-a506-71e18dc67fcf",
       "storeUrl": "https://www.xbox.com/en-us/games/store/_/9NMS4SFNBGBH",
       "titleZh": null,
       "shortDescriptionZh": "永久困于邪恶的幻境之中，即使死亡也无法逃脱，这是一场需要勇气和智慧的较量，四名意志坚定的逃生者在残忍对局中面对嗜血杀手。选择一方，进入多人非对称竞技游戏世界，获得最佳恐怖游戏体验。",
@@ -7026,7 +7049,7 @@
     },
     {
       "productId": "9N66JJQFX3RX",
-      "playAnywhere": false,
+      "playAnywhere": true,
       "title": "Descenders Next (Game Preview)",
       "developer": "RageSquid",
       "publisher": "No More Robots",
@@ -9037,7 +9060,7 @@
     },
     {
       "productId": "9P743P6195Q5",
-      "playAnywhere": false,
+      "playAnywhere": true,
       "title": "Escape Academy 2: Back 2 School",
       "developer": "Coin Crew Games",
       "publisher": "iam8bit Presents",
@@ -16986,8 +17009,8 @@
       "releaseDate": "2021-09-09T00:00:00.0000000Z",
       "image": "https://store-images.s-microsoft.com/image/apps.35409.13808779927576771.54f3b0bb-d5c4-4718-83d8-f32cd140e1c8.da81a781-0861-4998-8268-e4b97aeac80e",
       "storeUrl": "https://www.xbox.com/en-us/games/store/_/9MTP0GJ0Q3MG",
-      "titleZh": "MONOPOLY 地产大享：疯乐",
-      "shortDescriptionZh": "透过前所未见的方式重新探索你喜爱的《MONOPOLY®》。这就是《MONOPOLY 地产大享：疯乐 》！",
+      "titleZh": "MONOPOLY狂乐派对",
+      "shortDescriptionZh": "透过前所未见的方式重新探索你喜爱的《MONOPOLY®》。这就是《MONOPOLY®狂乐派对 》！",
       "platforms": [
         "pc"
       ],
@@ -18827,7 +18850,7 @@
     },
     {
       "productId": "9N3P3TRJGWV0",
-      "playAnywhere": false,
+      "playAnywhere": true,
       "title": "PAW Patrol™: Dino World",
       "developer": "3DClouds",
       "publisher": "Outright Games Ltd.",
@@ -22418,6 +22441,47 @@
       "metacritic": null,
       "titleZhSource": "store",
       "playtime": null
+    },
+    {
+      "productId": "9NV8BWGH15GN",
+      "playAnywhere": false,
+      "title": "Sniper Ghost Warrior Contracts 2",
+      "developer": "CI Games",
+      "publisher": "CI Games",
+      "shortDescription": "Sniper Ghost Warrior players have never taken down targets from such extreme distances before. Sniper Ghost Warrior Contracts 2 introduces fans to a dramatic single-player campaign where the stakes are at their highest, deep inside enemy territory.",
+      "categories": [
+        "Shooter"
+      ],
+      "releaseDate": "2021-06-04T13:00:00.0000000Z",
+      "image": "https://store-images.s-microsoft.com/image/apps.26838.14403486953530579.8b4d5859-c0ba-42f4-a4b1-7157a546eaa8.89013b87-c493-4a18-9bd4-700b28776012",
+      "storeUrl": "https://www.xbox.com/en-us/games/store/_/9NV8BWGH15GN",
+      "titleZh": "狙击手 幽灵战士契约2",
+      "shortDescriptionZh": "如此远的射击距离前所未有。《狙击手：幽灵战士契约2》将向粉丝们呈现动态单人战役，玩家要深入敌方领地，执行风险最高的任务。",
+      "platforms": [
+        "console",
+        "pc"
+      ],
+      "xboxOne": true,
+      "xboxSeries": true,
+      "metacritic": {
+        "score": 73,
+        "title": "Sniper Ghost Warrior Contracts 2",
+        "url": "https://www.metacritic.com/game/sniper-ghost-warrior-contracts-2/",
+        "mustPlay": false,
+        "genres": [
+          "Tactical FPS"
+        ],
+        "confidence": 1,
+        "releaseDate": "2021-06-04",
+        "userScore": 6.9,
+        "userReviewCount": 152
+      },
+      "titleZhSource": "wikidata",
+      "playtime": {
+        "main": 9.6,
+        "extra": 15.2,
+        "complete": 28.7
+      }
     },
     {
       "productId": "9PNRSC0J6DT8",
@@ -26159,7 +26223,7 @@
     },
     {
       "productId": "9N7P8GVMF6SS",
-      "playAnywhere": false,
+      "playAnywhere": true,
       "title": "The Talos Principle 2",
       "developer": "Croteam",
       "publisher": "Devolver Digital",
@@ -28865,7 +28929,7 @@
       "categories": [
         "Action & adventure"
       ],
-      "releaseDate": "9998-12-30T00:00:00.0000000Z",
+      "releaseDate": "2026-11-10T10:00:00.0000000Z",
       "image": "https://store-images.s-microsoft.com/image/apps.63012.13865289401901694.ec4fd4fe-95aa-4110-a6b3-96d9a78df1a3.0a17bc32-56e3-46a1-8aae-d4edfc5689e8",
       "storeUrl": "https://www.xbox.com/en-us/games/store/_/9MZZWGTF7V65",
       "titleZh": "战锤幸存者",
@@ -29568,7 +29632,7 @@
     },
     {
       "productId": "9NS86BQ33SPX",
-      "playAnywhere": false,
+      "playAnywhere": true,
       "title": "Wobbly Life",
       "developer": "RubberBandGames",
       "publisher": "RubberBandGames",
