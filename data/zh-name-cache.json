@@ -7402,5 +7402,39 @@
   "arkherongamepreview": null,
   "beyondthedarknightwatch": null,
   "queensdomain": null,
-  "shadowofthetombraiderdefinitiveedition": null
+  "shadowofthetombraiderdefinitiveedition": null,
+  "theoutlasttrials": {
+    "name": "逃生：试炼",
+    "source": "wikidata"
+  },
+  "monsterhunterwilds": {
+    "name": "怪物猎人 荒野",
+    "source": "wikidata"
+  },
+  "dumpstergang": {
+    "name": "浣熊模拟器",
+    "source": "steam"
+  },
+  "arcraiders": null,
+  "helaofmiceandmagic": {
+    "name": "Hela：鼠鼠奇旅",
+    "source": "steam"
+  },
+  "citiesskylinesexpandededition": null,
+  "worldoftanksblitz": {
+    "name": "坦克世界闪电战",
+    "source": "steam"
+  },
+  "dragonquestmonstersthewitheredworld": {
+    "name": "勇者斗恶龙怪物仙境4 枯木国的碧安卡与芙萝拉",
+    "source": "steam"
+  },
+  "raymanlegendsretold": {
+    "name": "雷曼：传奇再叙",
+    "source": "steam"
+  },
+  "tomthepostgirl": {
+    "name": "快递员汤姆",
+    "source": "steam"
+  }
 }

@@ -26137,5 +26137,88 @@
     "count": 15,
     "confidence": 1
   },
-  "arkheron": null
+  "arkheron": null,
+  "arc raiders": {
+    "id": 101424,
+    "name": "ARC Raiders",
+    "main": 45.7,
+    "extra": 107.4,
+    "complete": 182.3,
+    "count": 25,
+    "confidence": 1
+  },
+  "dumpster gang": {
+    "id": 190247,
+    "name": "Dumpster Gang",
+    "main": null,
+    "extra": null,
+    "complete": null,
+    "count": 0,
+    "confidence": 1
+  },
+  "hela of mice and magic": {
+    "id": 155676,
+    "name": "Hela: of Mice & Magic",
+    "main": null,
+    "extra": 10.1,
+    "complete": null,
+    "count": 0,
+    "confidence": 1
+  },
+  "the outlast trials": {
+    "id": 86515,
+    "name": "The Outlast Trials",
+    "main": 13.5,
+    "extra": 34.9,
+    "complete": 80.6,
+    "count": 47,
+    "confidence": 1
+  },
+  "world of tanks blitz": {
+    "id": 28447,
+    "name": "World of Tanks: Blitz",
+    "main": 1275,
+    "extra": 2094.5,
+    "complete": 3500,
+    "count": 2,
+    "confidence": 1
+  },
+  "dragon quest monsters the withered world": {
+    "id": 186536,
+    "name": "Dragon Quest Monsters: The Withered World",
+    "main": null,
+    "extra": 24.8,
+    "complete": null,
+    "count": 0,
+    "confidence": 1
+  },
+  "monster hunter wilds": {
+    "id": 141854,
+    "name": "Monster Hunter Wilds",
+    "main": 18.2,
+    "extra": 46.1,
+    "complete": 115.1,
+    "count": 492,
+    "confidence": 1
+  },
+  "rayman legends retold": {
+    "id": 186833,
+    "name": "Rayman Legends Retold",
+    "main": null,
+    "extra": null,
+    "complete": 10.7,
+    "count": 0,
+    "confidence": 1
+  },
+  "tom the postgirl": {
+    "id": 151868,
+    "name": "Tom the Postgirl",
+    "main": 1.7,
+    "extra": 1.8,
+    "complete": null,
+    "count": 3,
+    "confidence": 1
+  },
+  "a game about digging a hole together": null,
+  "freestyle football 2": null
 }

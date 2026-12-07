@@ -1,8 +1,8 @@
 {
   "service": "psplus",
   "market": "SG",
-  "fetchedAt": "2026-11-30T10:59:21.835Z",
-  "scoredAt": "2026-11-30T10:59:21.902Z",
+  "fetchedAt": "2026-12-07T10:57:17.207Z",
+  "scoredAt": "2026-12-07T10:57:17.949Z",
   "total": 525,
   "scored": 446,
   "games": [
@@ -1432,8 +1432,8 @@
       "categories": [
         "ROLE_PLAYING_GAMES"
       ],
-      "releaseDate": "2023-03-22T16:00:00Z",
-      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202209/0107/qiiQyVfE5FrUO1loLJZkn7t7.png",
+      "releaseDate": "2023-03-23T16:00:00Z",
+      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202209/0107/w3plTnuSWMWg5jJbIUe6UMLW.png",
       "storeUrl": "https://store.playstation.com/en-sg/concept/10005432",
       "ps4": true,
       "ps5": true,
@@ -3452,9 +3452,8 @@
       "storeUrl": "https://store.playstation.com/en-sg/concept/201061",
       "ps4": true,
       "ps5": true,
-      "tier": 1,
+      "tier": 2,
       "lists": [
-        "monthly",
         "catalog"
       ],
       "titleZh": "死亡岛2",
@@ -4382,6 +4381,46 @@
         "main": 7,
         "extra": 9.8,
         "complete": 14.1
+      }
+    },
+    {
+      "productId": "217012",
+      "title": "DRAGON BALL XENOVERSE 2",
+      "developer": null,
+      "publisher": null,
+      "categories": [
+        "FIGHTING",
+        "CASUAL",
+        "ACTION"
+      ],
+      "releaseDate": "2024-05-22T16:00:00Z",
+      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202312/2115/0911969d59ca99819b42c35f28287e472fbd30f6952342cc.png",
+      "storeUrl": "https://store.playstation.com/en-sg/concept/217012",
+      "ps4": true,
+      "ps5": true,
+      "tier": 1,
+      "lists": [
+        "monthly"
+      ],
+      "titleZh": "七龙珠 异战2",
+      "metacritic": {
+        "score": 72,
+        "title": "Dragon Ball: Xenoverse 2",
+        "url": "https://www.metacritic.com/game/dragon-ball-xenoverse-2/",
+        "mustPlay": false,
+        "genres": [
+          "3D Fighting"
+        ],
+        "confidence": 1,
+        "releaseDate": "2016-10-25",
+        "userScore": 7.5,
+        "userReviewCount": 545
+      },
+      "titleZhSource": "store",
+      "playtime": {
+        "main": 19.5,
+        "extra": 41.6,
+        "complete": 105
       }
     },
     {
@@ -5435,7 +5474,7 @@
         "ROLE_PLAYING_GAMES"
       ],
       "releaseDate": "2026-09-15T16:00:00Z",
-      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202608/1214/4240708e955c460e92bcaa1f453f1e50567f29fce6636431.png",
+      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202611/1116/eb7806f0341cd0766af0edcf3c957dbbfa4b15f43d86c9cc.png",
       "storeUrl": "https://store.playstation.com/en-sg/concept/232248",
       "ps4": true,
       "ps5": true,
@@ -7006,8 +7045,9 @@
       "storeUrl": "https://store.playstation.com/en-sg/concept/231096",
       "ps4": true,
       "ps5": true,
-      "tier": 2,
+      "tier": 1,
       "lists": [
+        "monthly",
         "catalog"
       ],
       "titleZh": "你好，邻居",
@@ -10012,44 +10052,6 @@
         "main": 3.3,
         "extra": 32.5,
         "complete": 96.8
-      }
-    },
-    {
-      "productId": "10012399",
-      "title": "Monster Train 2",
-      "developer": null,
-      "publisher": null,
-      "categories": [
-        "STRATEGY"
-      ],
-      "releaseDate": "2025-05-21T14:00:00Z",
-      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202502/1815/3ea7456f6925d14bd479d7b9bd251be1575e0e5fc37ad88d.png",
-      "storeUrl": "https://store.playstation.com/en-sg/concept/10012399",
-      "ps4": false,
-      "ps5": true,
-      "tier": 1,
-      "lists": [
-        "monthly"
-      ],
-      "titleZh": "怪物火车2",
-      "metacritic": {
-        "score": 87,
-        "title": "Monster Train 2",
-        "url": "https://www.metacritic.com/game/monster-train-2/",
-        "mustPlay": false,
-        "genres": [
-          "Card Battle"
-        ],
-        "confidence": 1,
-        "releaseDate": "2025-05-21",
-        "userScore": 7.8,
-        "userReviewCount": 76
-      },
-      "titleZhSource": "store",
-      "playtime": {
-        "main": 5.7,
-        "extra": 37.5,
-        "complete": 133.9
       }
     },
     {
@@ -13245,9 +13247,8 @@
       "storeUrl": "https://store.playstation.com/en-sg/concept/10001738",
       "ps4": true,
       "ps5": false,
-      "tier": 1,
+      "tier": 2,
       "lists": [
-        "monthly",
         "catalog"
       ],
       "titleZh": null,
@@ -16884,44 +16885,6 @@
       }
     },
     {
-      "productId": "10009064",
-      "title": "Tomb Raider IV-VI Remastered",
-      "developer": null,
-      "publisher": null,
-      "categories": [
-        "ACTION"
-      ],
-      "releaseDate": "2025-12-10T16:00:00Z",
-      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202409/1221/c785b0366d8f84a18dd17a0d046fdee92ccd6195d79c81a1.png",
-      "storeUrl": "https://store.playstation.com/en-sg/concept/10009064",
-      "ps4": true,
-      "ps5": true,
-      "tier": 1,
-      "lists": [
-        "monthly"
-      ],
-      "titleZh": "古墓丽影IV–VI复刻版",
-      "metacritic": {
-        "score": 70,
-        "title": "Tomb Raider IV-VI Remastered",
-        "url": "https://www.metacritic.com/game/tomb-raider-iv-vi-remastered/",
-        "mustPlay": false,
-        "genres": [
-          "Compilation"
-        ],
-        "confidence": 1,
-        "releaseDate": "2025-02-14",
-        "userScore": 7.8,
-        "userReviewCount": 89
-      },
-      "titleZhSource": "wikidata",
-      "playtime": {
-        "main": 35.3,
-        "extra": 49.7,
-        "complete": 72.1
-      }
-    },
-    {
       "productId": "10013616",
       "title": "Tomb Raider: Anniversary",
       "developer": null,
@@ -16995,6 +16958,44 @@
         "main": 7.2,
         "extra": 9.1,
         "complete": 14.9
+      }
+    },
+    {
+      "productId": "10009018",
+      "title": "Tony Hawk's™ Pro Skater™ 3 + 4 - Cross-Gen Edition",
+      "developer": null,
+      "publisher": null,
+      "categories": [
+        "SPORTS"
+      ],
+      "releaseDate": "2025-07-07T16:00:00Z",
+      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202502/2100/90881f77d349bee47f6629b340a2b722925975e587c26bd4.png",
+      "storeUrl": "https://store.playstation.com/en-sg/concept/10009018",
+      "ps4": true,
+      "ps5": true,
+      "tier": 1,
+      "lists": [
+        "monthly"
+      ],
+      "titleZh": "Tony Hawk 滑板高手 3+4",
+      "metacritic": {
+        "score": 82,
+        "title": "Tony Hawk's Pro Skater 3 + 4",
+        "url": "https://www.metacritic.com/game/tony-hawks-pro-skater-3-plus-4/",
+        "mustPlay": false,
+        "genres": [
+          "Compilation"
+        ],
+        "confidence": 1,
+        "releaseDate": "2025-07-11",
+        "userScore": 6.8,
+        "userReviewCount": 155
+      },
+      "titleZhSource": "wikidata",
+      "playtime": {
+        "main": 7.9,
+        "extra": 16,
+        "complete": 67.8
       }
     },
     {
@@ -18808,7 +18809,7 @@
       "categories": [
         "STRATEGY"
       ],
-      "releaseDate": "2025-07-24T09:00:00Z",
+      "releaseDate": "2022-05-22T18:00:00Z",
       "image": "https://image.api.playstation.com/vulcan/ap/rnd/202204/2814/1EyzC0GmUPfAM0hil6CVcnLf.png",
       "storeUrl": "https://store.playstation.com/en-sg/concept/10004900",
       "ps4": true,

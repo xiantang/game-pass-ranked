@@ -4986,5 +4986,32 @@
     "reviewCount": 152,
     "sentiment": "Mixed or average"
   },
-  "arkheron": null
+  "arkheron": null,
+  "the-outlast-trials": {
+    "score": 7.6,
+    "reviewCount": 326,
+    "sentiment": "Generally favorable"
+  },
+  "freestyle-football-2": {
+    "score": 2.3,
+    "reviewCount": 4,
+    "sentiment": "Generally unfavorable"
+  },
+  "arc-raiders": {
+    "score": 7.3,
+    "reviewCount": 1996,
+    "sentiment": "Mixed or average"
+  },
+  "world-of-tanks-blitz": {
+    "score": 5.9,
+    "reviewCount": 161,
+    "sentiment": "Mixed or average"
+  },
+  "dumpster-gang": null,
+  "a-game-about-digging-a-hole-together": null,
+  "hela-of-mice-and-magic": {
+    "score": 8.7,
+    "reviewCount": 49,
+    "sentiment": "Generally favorable"
+  }
 }

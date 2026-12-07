@@ -1,10 +1,10 @@
 {
   "service": "xgp",
   "market": "SG",
-  "fetchedAt": "2026-11-30T10:59:10.460Z",
-  "scoredAt": "2026-11-30T10:59:21.178Z",
-  "total": 802,
-  "scored": 671,
+  "fetchedAt": "2026-12-07T10:57:05.353Z",
+  "scoredAt": "2026-12-07T10:57:16.420Z",
+  "total": 800,
+  "scored": 668,
   "games": [
     {
       "productId": "9P8LR42PTRGJ",
@@ -110,6 +110,31 @@
         "extra": 2.8,
         "complete": 4.3
       }
+    },
+    {
+      "productId": "9NB9DVK9HXVF",
+      "playAnywhere": true,
+      "title": "A Game About Digging A Hole™ Together",
+      "developer": "Mi'pu'mi Games",
+      "publisher": "rokaplay",
+      "shortDescription": "A minimalist game about digging a hole at the beach, now with friends.",
+      "categories": [
+        "Simulation"
+      ],
+      "releaseDate": "2026-12-04T14:00:00.0000000Z",
+      "image": "https://store-images.s-microsoft.com/image/apps.60211.13517117757993190.63caa139-fd3a-4c85-bfa9-3a782d16fd6a.3b09a287-df84-43ca-864e-d2a8b71a1d8c",
+      "storeUrl": "https://www.xbox.com/en-us/games/store/_/9NB9DVK9HXVF",
+      "titleZh": "掘地求财：铲友齐上阵",
+      "shortDescriptionZh": "这款在海滩挖洞的极简游戏，现在可以和朋友一起挖了。",
+      "platforms": [
+        "console",
+        "pc"
+      ],
+      "xboxOne": false,
+      "xboxSeries": true,
+      "metacritic": null,
+      "titleZhSource": "store",
+      "playtime": null
     },
     {
       "productId": "BWVBNCMF22ZK",
@@ -623,86 +648,6 @@
       }
     },
     {
-      "productId": "9MX7DMHK13SC",
-      "playAnywhere": false,
-      "title": "Aliens: Dark Descent",
-      "developer": "Tindalos Interactive",
-      "publisher": "Focus Entertainment",
-      "shortDescription": "Drop into the gripping journey of Aliens: Dark Descent, a squad-based, single-player action game in the iconic Alien franchise. Lead your soldiers in real-time to stop a new and terrifying kind of Xenomorph outbreak on Moon Lethe.",
-      "categories": [
-        "Strategy"
-      ],
-      "releaseDate": "2023-06-20T00:00:00.0000000Z",
-      "image": "https://store-images.s-microsoft.com/image/apps.59357.13898888461912760.834aa9dd-7399-4287-8be9-57be8cd1e516.f23d3596-4cc8-4c03-be15-1a37405ca63a",
-      "storeUrl": "https://www.xbox.com/en-us/games/store/_/9MX7DMHK13SC",
-      "titleZh": "异形：坠入黑暗",
-      "shortDescriptionZh": "《异形：坠入黑暗》是一款以小队为单位的单人动作游戏，标志性科幻大作《异形》系列的又一游戏力作，来开启这场扣人心弦的征程吧。实时带领你的士兵阻止忘川月上一种新的可怕异形的大爆发。 ",
-      "platforms": [
-        "console"
-      ],
-      "xboxOne": true,
-      "xboxSeries": true,
-      "metacritic": {
-        "score": 75,
-        "title": "Aliens: Dark Descent",
-        "url": "https://www.metacritic.com/game/aliens-dark-descent/",
-        "mustPlay": false,
-        "genres": [
-          "Real-Time Tactics"
-        ],
-        "confidence": 1,
-        "releaseDate": "2023-06-20",
-        "userScore": 7.6,
-        "userReviewCount": 236
-      },
-      "titleZhSource": "wikidata",
-      "playtime": {
-        "main": 25.4,
-        "extra": 33.1,
-        "complete": 47.6
-      }
-    },
-    {
-      "productId": "9N1M64W9XZQ7",
-      "playAnywhere": false,
-      "title": "Aliens: Dark Descent (Windows)",
-      "developer": "Tindalos Interactive",
-      "publisher": "Focus Entertainment",
-      "shortDescription": "Drop into the gripping journey of Aliens: Dark Descent, a squad-based, single-player action game in the iconic Alien franchise. Lead your soldiers in real-time to stop a new and terrifying kind of Xenomorph outbreak on Moon Lethe.",
-      "categories": [
-        "Strategy"
-      ],
-      "releaseDate": "2024-11-27T00:00:00.0000000Z",
-      "image": "https://store-images.s-microsoft.com/image/apps.59357.13898888461912760.834aa9dd-7399-4287-8be9-57be8cd1e516.f23d3596-4cc8-4c03-be15-1a37405ca63a",
-      "storeUrl": "https://www.xbox.com/en-us/games/store/_/9N1M64W9XZQ7",
-      "titleZh": "异形：坠入黑暗",
-      "shortDescriptionZh": "《异形：坠入黑暗》是一款以小队为单位的单人动作游戏，标志性科幻大作《异形》系列的又一游戏力作，来开启这场扣人心弦的征程吧。实时带领你的士兵阻止忘川月上一种新的可怕异形的大爆发。 ",
-      "platforms": [
-        "pc"
-      ],
-      "xboxOne": false,
-      "xboxSeries": false,
-      "metacritic": {
-        "score": 75,
-        "title": "Aliens: Dark Descent",
-        "url": "https://www.metacritic.com/game/aliens-dark-descent/",
-        "mustPlay": false,
-        "genres": [
-          "Real-Time Tactics"
-        ],
-        "confidence": 1,
-        "releaseDate": "2023-06-20",
-        "userScore": 7.6,
-        "userReviewCount": 236
-      },
-      "titleZhSource": "store",
-      "playtime": {
-        "main": 25.4,
-        "extra": 33.1,
-        "complete": 47.6
-      }
-    },
-    {
       "productId": "9NG07QJNK38J",
       "playAnywhere": true,
       "title": "Among Us",
@@ -1006,6 +951,48 @@
         "main": 13.6,
         "extra": 78.9,
         "complete": 109
+      }
+    },
+    {
+      "productId": "9NDF1F263RZ4",
+      "playAnywhere": true,
+      "title": "ARC Raiders",
+      "developer": "Embark Studios",
+      "publisher": "Embark Studios",
+      "shortDescription": "ARC Raiders is a multiplayer extraction adventure, offering high-tension gameplay in an immersive world layered with mystery.",
+      "categories": [
+        "Action & adventure",
+        "Shooter"
+      ],
+      "releaseDate": "2025-10-30T10:00:00.0000000Z",
+      "image": "https://store-images.s-microsoft.com/image/apps.24046.13550041517005289.162a8df2-02cb-474f-8bc8-1eb52f8c5b26.5d411d7a-0d08-43d0-bb5d-84d1957f2cec",
+      "storeUrl": "https://www.xbox.com/en-us/games/store/_/9NDF1F263RZ4",
+      "titleZh": null,
+      "shortDescriptionZh": "《ARC Raiders》是一款即将发布的多人合作撤离冒险游戏，背景设定在饱受神秘机械敌人ARC摧残、充满致命威胁的未来地球。",
+      "platforms": [
+        "console",
+        "pc"
+      ],
+      "xboxOne": false,
+      "xboxSeries": true,
+      "metacritic": {
+        "score": 86,
+        "title": "ARC Raiders",
+        "url": "https://www.metacritic.com/game/arc-raiders/",
+        "mustPlay": false,
+        "genres": [
+          "Tactical Third Person Shooter"
+        ],
+        "confidence": 1,
+        "releaseDate": "2025-10-30",
+        "userScore": 7.3,
+        "userReviewCount": 1996
+      },
+      "titleZhSource": null,
+      "playtime": {
+        "main": 45.7,
+        "extra": 107.4,
+        "complete": 182.3
       }
     },
     {
@@ -2740,49 +2727,6 @@
       }
     },
     {
-      "productId": "9NKFS43DLFFL",
-      "playAnywhere": true,
-      "title": "Banishers: Ghosts of New Eden",
-      "developer": "DON'T NOD",
-      "publisher": "Focus Entertainment",
-      "shortDescription": "Hunt ghosts as two memorable characters in a story driven Action-RPG where your decisions have dramatic consequences. Solve haunting cases and battle supernatural forces combining Antea’s spiritual powers and Red’s arsenal.",
-      "categories": [
-        "Action & adventure",
-        "Role playing",
-        "Other"
-      ],
-      "releaseDate": "2024-02-13T00:00:00.0000000Z",
-      "image": "https://store-images.s-microsoft.com/image/apps.37841.13657630976058747.9ef5e6b7-85d8-4766-8d40-394c59f5ad8f.fdc9e117-c9db-4f9e-8394-06693e430745",
-      "storeUrl": "https://www.xbox.com/en-us/games/store/_/9NKFS43DLFFL",
-      "titleZh": "流放者：新伊甸的幽灵",
-      "shortDescriptionZh": "在这款以故事为驱动的动作角色扮演游戏中，你将扮演两个让人印象深刻的角色去追猎幽灵，你的每个选择都会产生深远的影响；将安提雅的灵魂能力和雷德的武器技能结合起来，解决闹鬼事件并对抗超自然力量。",
-      "platforms": [
-        "console",
-        "pc"
-      ],
-      "xboxOne": false,
-      "xboxSeries": true,
-      "metacritic": {
-        "score": 78,
-        "title": "Banishers: Ghosts of New Eden",
-        "url": "https://www.metacritic.com/game/banishers-ghosts-of-new-eden/",
-        "mustPlay": false,
-        "genres": [
-          "Linear Action Adventure"
-        ],
-        "confidence": 1,
-        "releaseDate": "2024-02-13",
-        "userScore": 7.6,
-        "userReviewCount": 796
-      },
-      "titleZhSource": "wikidata",
-      "playtime": {
-        "main": 23,
-        "extra": 45.4,
-        "complete": 62
-      }
-    },
-    {
       "productId": "BVR64CDJ01FJ",
       "playAnywhere": false,
       "title": "Banjo Kazooie: N n B",
@@ -3991,7 +3935,7 @@
         "Family & kids"
       ],
       "releaseDate": "2026-10-14T16:00:00.0000000Z",
-      "image": "https://store-images.s-microsoft.com/image/apps.35599.13762188493241252.c9eed3d4-2711-40bb-b507-e4c31d9fe3e1.010ff7ff-e206-4830-ad42-9734bafe87c8",
+      "image": "https://store-images.s-microsoft.com/image/apps.60290.13762188493241252.c5fad7b1-3950-4a35-b449-aad92d0995f1.f90ded1a-4c5b-4954-9426-20117717fc70",
       "storeUrl": "https://www.xbox.com/en-us/games/store/_/9NQVHHW88XW9",
       "titleZh": null,
       "shortDescriptionZh": "以全新方式探索布鲁伊的世界",
@@ -8341,33 +8285,6 @@
       }
     },
     {
-      "productId": "9NFQ1XMXDLN6",
-      "playAnywhere": true,
-      "title": "DreamWorks Gabby’s Dollhouse: Ready to Party",
-      "developer": "Infinigon Games",
-      "publisher": "Outright Games Ltd.",
-      "shortDescription": "Throw a party with Gabby and the Gabby Cats. Explore magical worlds – enjoy fun activities, minigames and rewards playing solo or with a friend. ",
-      "categories": [
-        "Family & kids",
-        "Action & adventure",
-        "Platformer"
-      ],
-      "releaseDate": "2025-09-18T16:00:00.0000000Z",
-      "image": "https://store-images.s-microsoft.com/image/apps.45016.13590480699430465.de074dfc-1014-4172-8fa7-28ca36b25c57.3428b717-e279-4ae0-9def-5996aadb743e",
-      "storeUrl": "https://www.xbox.com/en-us/games/store/_/9NFQ1XMXDLN6",
-      "titleZh": "DreamWorks 盖比的娃娃屋：准备开派对",
-      "shortDescriptionZh": "与盖比和盖比猫一起举办派对，探索魔法世界——单人/双人畅享趣味活动、小游戏和各种奖励。 ",
-      "platforms": [
-        "console",
-        "pc"
-      ],
-      "xboxOne": true,
-      "xboxSeries": true,
-      "metacritic": null,
-      "titleZhSource": "store",
-      "playtime": null
-    },
-    {
       "productId": "9MSVVM5NS9L6",
       "playAnywhere": true,
       "title": "DREDGE",
@@ -8453,22 +8370,48 @@
       }
     },
     {
+      "productId": "9NT0WK0QG9P2",
+      "playAnywhere": false,
+      "title": "Dumpster Gang",
+      "developer": "Coyote House Games",
+      "publisher": "Curve Games",
+      "shortDescription": "Play as a gang of mischievous raccoons in this chaotic co-op sandbox for 1-4 players. Complete ridiculous missions, steal everything you can carry, and outsmart a relentless Exterminator determined to throw your gang behind bars. ",
+      "categories": [
+        "Simulation",
+        "Action & adventure",
+        "Family & kids"
+      ],
+      "releaseDate": "2026-12-03T18:00:00.0000000Z",
+      "image": "https://store-images.s-microsoft.com/image/apps.5621.14357479651072427.5ecc0a29-e6a6-459e-aa9a-0e850ffdaeee.0f7b54fb-8626-4ed3-8e7c-2dd9b1e8975e",
+      "storeUrl": "https://www.xbox.com/en-us/games/store/_/9NT0WK0QG9P2",
+      "titleZh": "浣熊模拟器",
+      "shortDescriptionZh": "在这款支持 1 至 4 名玩家的合作型混乱沙盒游戏中，扮演一群调皮捣蛋的浣熊，完成荒诞的任务，偷走你能带走的一切，并智胜想把你们的团伙关进监狱的无情灭杀员。",
+      "platforms": [
+        "pc"
+      ],
+      "xboxOne": false,
+      "xboxSeries": false,
+      "metacritic": null,
+      "titleZhSource": "steam",
+      "playtime": null
+    },
+    {
       "productId": "9PJ6FV3130QZ",
       "playAnywhere": true,
       "title": "Dune: Awakening",
       "developer": "Funcom",
       "publisher": "Funcom",
-      "shortDescription": "Dune: Awakening is a single- and multiplayer Open World Survival game with immersive adventure and RPG gameplay. Explore, build, craft, and unravel a cinematic Dune story as you rise from survival to greatness on the most legendary planet in the universe. Just remember: the sandworm always comes. ",
+      "shortDescription": "Explore the most immersive Arrakis ever created in Dune: Awakening, an epic open-world survival adventure. Master the slow blade, outrun the sandworm, craft an ornithopter, build a home, and unravel a cinematic storyline with friends or in single-player.",
       "categories": [
         "Action & adventure",
         "Role playing",
         "Shooter"
       ],
       "releaseDate": "2026-09-22T12:00:00.0000000Z",
-      "image": "https://store-images.s-microsoft.com/image/apps.58998.14221973547534254.c9400a22-a0eb-4428-bc72-11e2270ad849.fcbce16e-22b4-4a1a-ae75-75fa207548b5",
+      "image": "https://store-images.s-microsoft.com/image/apps.61886.14221973547534254.b1c68e4d-b4a8-426c-905c-9bdbb5f6b934.4d5cbac8-25cf-471b-9802-ecc35a98e5eb",
       "storeUrl": "https://www.xbox.com/en-us/games/store/_/9PJ6FV3130QZ",
       "titleZh": "沙丘：觉醒",
-      "shortDescriptionZh": "《Dune: Awakening 沙丘：觉醒》支持单人及多人模式，是一款开放世界生存游戏，融合了沉浸式冒险和角色扮演玩法。探索、建造、制作，在宇宙最传奇的星球上，从求生崛起为传奇，一步步揭开一段电影级别的沙丘故事。记住：沙虫从不缺席。\n",
+      "shortDescriptionZh": "在《Dune: Awakening 沙丘：觉醒》中，踏入迄今最具沉浸感的厄拉科斯，开启一场史诗般的开放世界生存冒险。掌握缓速刀刃攻击之道，逃过沙虫追击，制作扑翼机，建造家园，并与好友并肩，或在单人模式中逐步揭开一段电影级剧情。",
       "platforms": [
         "console",
         "pc"
@@ -9629,7 +9572,7 @@
         "Role playing"
       ],
       "releaseDate": "2018-11-15T00:00:00.0000000Z",
-      "image": "https://store-images.s-microsoft.com/image/apps.32675.70143269474194625.b0e8b744-cb24-48cd-9498-108cc064643f.8f726167-1f33-4d48-910a-2b00822b4ecc",
+      "image": "https://store-images.s-microsoft.com/image/apps.61680.70143269474194625.12854ae2-50de-4f3b-b004-b2d7fe840724.0cf73e38-e9f5-443f-b114-6cf9e514e4fe",
       "storeUrl": "https://www.xbox.com/en-us/games/store/_/BS6WJ2L56B10",
       "titleZh": "辐射76",
       "shortDescriptionZh": "在核弹爆炸的25年后，你和其他避难所居民进入了核爆之后的美国。加入数百万玩家的行列，在这款规模庞大的开放世界多人冒险游戏中探索、追寻、建设并战胜强敌。  ",
@@ -9669,7 +9612,7 @@
         "Role playing"
       ],
       "releaseDate": "2020-07-09T14:00:00.0000000Z",
-      "image": "https://store-images.s-microsoft.com/image/apps.32675.13657086471689364.8f674de7-1bef-4801-8dbc-109dbe27b897.6ce291f2-7d07-44e5-96ff-13d996b0c30c",
+      "image": "https://store-images.s-microsoft.com/image/apps.61680.13657086471689364.e0360782-acf3-4e4e-a4a8-f64c1c2abcea.741b388f-965d-412c-8200-3733d5cf5f73",
       "storeUrl": "https://www.xbox.com/en-us/games/store/_/9NKGNMNK3K3Z",
       "titleZh": "辐射76",
       "shortDescriptionZh": "在核弹爆炸的25年后，你和其他避难所居民进入了核爆之后的美国。加入数百万玩家的行列，在这款规模庞大的开放世界多人冒险游戏中探索、追寻、建设并战胜强敌。  ",
@@ -10790,7 +10733,7 @@
         "Role playing",
         "Action & adventure"
       ],
-      "releaseDate": "2026-01-22T00:00:00.0000000Z",
+      "releaseDate": "2026-01-21T16:00:00.0000000Z",
       "image": "https://store-images.s-microsoft.com/image/apps.50920.14378305291947412.8d8cbc22-0457-455b-807c-34822c76e54f.91e88811-dea2-4b9e-b0f8-ccebbb29f2aa",
       "storeUrl": "https://www.xbox.com/en-us/games/store/_/9NRQVQ7ZRM7Z",
       "titleZh": null,
@@ -11191,7 +11134,7 @@
       "title": "Fortnite",
       "developer": "Epic Games Inc.",
       "publisher": "Epic Games Inc.",
-      "shortDescription": "Everything you love, all in Fortnite. \n\nDrop into the action you love or discover something new with your squad. Be the last player standing in Battle Royale. Get nostalgic in Fortnite OG. Go tactical in Reload. Headline Fortnite Festival. Explore the worlds of LEGO Fortnite. There is always something new for you and your friends.\n\nPlay thousands of games made by developers like deathruns, tycoons, racing, zombie survival and more! Or, build your own games with Unreal Editor for Fortnite (UEFN) or Fortnite Creative tools for everyone to play.  Each game has an individual age rating so you can find what’s right for you.",
+      "shortDescription": "Everything you love, all in Fortnite. \n\nDrop into the action you love or discover something new with your squad. Be the last player standing in Battle Royale. Go tactical in Reload. Headline Fortnite Festival. Explore the worlds of LEGO Fortnite. There is always something new for you and your friends.\n\nPlay thousands of games made by developers like deathruns, tycoons, racing, zombie survival and more! Or, build your own games with Unreal Editor for Fortnite (UEFN) or Fortnite Creative tools for everyone to play.  Each game has an individual age rating so you can find what’s right for you.",
       "categories": [
         "Action & adventure",
         "Other",
@@ -11202,10 +11145,10 @@
         "Tools"
       ],
       "releaseDate": "2019-04-25T00:00:00.0000000Z",
-      "image": "https://store-images.s-microsoft.com/image/apps.52548.70702278257994163.f7265b8a-f10e-49c4-8115-73c4d800af63.a0e057ff-c216-4206-a6b9-65bfc7d54fb0",
+      "image": "https://store-images.s-microsoft.com/image/apps.35107.70702278257994163.557d3957-ee83-46b3-8b3d-29aed65fd4dc.6dde1b42-173d-4ac7-a7bd-79fbddd312ae",
       "storeUrl": "https://www.xbox.com/en-us/games/store/_/BT5P2X999VH2",
       "titleZh": "堡垒之夜",
-      "shortDescriptionZh": "Everything you love, all in Fortnite. \n\nDrop into the action you love or discover something new with your squad. Be the last player standing in Battle Royale. Get nostalgic in Fortnite OG. Go tactical in Reload. Headline Fortnite Festival. Explore the worlds of LEGO Fortnite. There is always something new for you and your friends.\n\nPlay thousands of games made by developers like deathruns, tycoons, racing, zombie survival and more! Or, build your own games with Unreal Editor for Fortnite (UEFN) or Fortnite Creative tools for everyone to play.  Each game has an individual age rating so you can find what’s right for you.",
+      "shortDescriptionZh": "Everything you love, all in Fortnite. \n\nDrop into the action you love or discover something new with your squad. Be the last player standing in Battle Royale. Go tactical in Reload. Headline Fortnite Festival. Explore the worlds of LEGO Fortnite. There is always something new for you and your friends.\n\nPlay thousands of games made by developers like deathruns, tycoons, racing, zombie survival and more! Or, build your own games with Unreal Editor for Fortnite (UEFN) or Fortnite Creative tools for everyone to play.  Each game has an individual age rating so you can find what’s right for you.",
       "platforms": [
         "console",
         "pc"
@@ -11384,6 +11327,29 @@
         "userReviewCount": 107
       },
       "titleZhSource": "wikidata",
+      "playtime": null
+    },
+    {
+      "productId": "9N40V65R2R3R",
+      "playAnywhere": false,
+      "title": "FreeStyle Football 2 - Standard Edition",
+      "developer": "WOORE",
+      "publisher": "JOYCITY Corp.",
+      "shortDescription": "A New Football Revolution Begins on the Artificial Island of 'Rana'!\n\nFreestyle Football 2 is an action-packed 5vs5 online team sports game where 5 players form a team, each controlling a single character in real-time. Born in the tight streets and alleys of the utopian island of Rana, Freestyle Football broke away from traditional 11-a-side rules to create a fast, explosive new sport.\n\nDominate t",
+      "categories": [],
+      "releaseDate": "2026-12-03T10:00:00.0000000Z",
+      "image": "https://store-images.s-microsoft.com/image/apps.64518.13997035844336362.b1777ef6-a7db-477e-b74e-987a36867662.c475188c-c6bc-49a8-8bcf-7806a42c6a05",
+      "storeUrl": "https://www.xbox.com/en-us/games/store/_/9N40V65R2R3R",
+      "titleZh": "自由足球2",
+      "shortDescriptionZh": "一场全新的足球革命,即将在人工岛屿“拉纳”拉开序幕!\n\n《自由式足球2》是一款节奏明快的5v5线上团队体育竞技游戏,5名玩家组成一支队伍,每人实时操控一名角色。自由式足球诞生于乌托邦岛屿拉纳狭窄的街巷之中,打破了传统11人制足球的规则,缔造出一项快节奏、火爆刺激的全新运动。\n\n1人1角色操作,称霸球场\n化身个性鲜明的角色,体验融合体育与动作元素的全新玩法。胜负取决于瞬间的传球判断、默契的协防配合与战术技能连携。使出行云流水的盘带,触发角色专属技能,与队友携手上演惊心动魄的绝地逆转。\n\n彰显自我风采,冲击排行榜巅峰\n通过专属角色皮肤、街头服饰与炫酷动作等丰富的自定义内容,展现独一无二的个人风格。在10~20小时的章节式剧情模式中探索拉纳的隐藏故事,或在专为电竞打造的竞技联赛与俱乐部锦标赛中检验自己的实力。\n\n5v5。自由式足球。你敢应战吗?",
+      "platforms": [
+        "console",
+        "pc"
+      ],
+      "xboxOne": false,
+      "xboxSeries": true,
+      "metacritic": null,
+      "titleZhSource": "store",
       "playtime": null
     },
     {
@@ -11897,48 +11863,6 @@
         "main": 25.5,
         "extra": 33.4,
         "complete": 57.4
-      }
-    },
-    {
-      "productId": "C20WW4W29FQ1",
-      "playAnywhere": true,
-      "title": "Generation Zero®",
-      "developer": "Systemic Reaction",
-      "publisher": "Avalanche Studios",
-      "shortDescription": "Generation Zero is a stealth-action shooter where you wage guerilla warfare against lethal mechanical enemies. Explore a vast open world map inspired by the Swedish Cold War era, take part in the resistance alone or with up to three friends in seamless co-op.\n",
-      "categories": [
-        "Action & adventure",
-        "Shooter"
-      ],
-      "releaseDate": "2019-03-26T00:00:00.0000000Z",
-      "image": "https://store-images.s-microsoft.com/image/apps.25529.65743914527603622.b98c7b82-aeb0-44e7-8071-19a17867fd8c.10fd03c8-edbd-4389-964b-9b0a287945cc",
-      "storeUrl": "https://www.xbox.com/en-us/games/store/_/C20WW4W29FQ1",
-      "titleZh": "零世代",
-      "shortDescriptionZh": "Generation Zero is a stealth-action shooter where you wage guerilla warfare against lethal mechanical enemies. Explore a vast open world map inspired by the Swedish Cold War era, take part in the resistance alone or with up to three friends in seamless co-op.\n",
-      "platforms": [
-        "console",
-        "pc"
-      ],
-      "xboxOne": true,
-      "xboxSeries": true,
-      "metacritic": {
-        "score": 51,
-        "title": "Generation Zero",
-        "url": "https://www.metacritic.com/game/generation-zero/",
-        "mustPlay": false,
-        "genres": [
-          "Open-World Action"
-        ],
-        "confidence": 1,
-        "releaseDate": "2019-03-26",
-        "userScore": 5.9,
-        "userReviewCount": 207
-      },
-      "titleZhSource": "wikidata",
-      "playtime": {
-        "main": 18.1,
-        "extra": 49.1,
-        "complete": 87.4
       }
     },
     {
@@ -13143,6 +13067,43 @@
         "extra": 2.5,
         "complete": null
       }
+    },
+    {
+      "productId": "9NMBDPRKK1XF",
+      "playAnywhere": true,
+      "title": "Hela: of Mice & Magic",
+      "developer": "Windup",
+      "publisher": "Knights Peak",
+      "shortDescription": "See the world through the eyes of a brave little mouse in this enchanting 3D co-op adventure. Explore breathtaking landscapes inspired by Northern Sweden, solve puzzles, and be a force for good in a land where heartwarming storytelling and the beauty of nature intertwine.",
+      "categories": [
+        "Action & adventure"
+      ],
+      "releaseDate": "2026-12-01T10:00:00.0000000Z",
+      "image": "https://store-images.s-microsoft.com/image/apps.37680.13695455777746470.b5065f12-4f24-419f-8748-b2862b4eb30c.3be8773f-10df-4d40-a088-e321a9b99f87",
+      "storeUrl": "https://www.xbox.com/en-us/games/store/_/9NMBDPRKK1XF",
+      "titleZh": "Hela：鼠鼠奇旅",
+      "shortDescriptionZh": "在这场迷人的3D合作冒险中，以一只勇敢小老鼠的视角观察这个世界。探索取材于瑞典北部的绝美自然风光，解开各式谜题，在这片温情故事与山野美景交织的土地上，化身传递善意的小小力量。",
+      "platforms": [
+        "console",
+        "pc"
+      ],
+      "xboxOne": false,
+      "xboxSeries": true,
+      "metacritic": {
+        "score": 76,
+        "title": "Hela: of Mice & Magic",
+        "url": "https://www.metacritic.com/game/hela-of-mice-and-magic/",
+        "mustPlay": false,
+        "genres": [
+          "Open-World Action"
+        ],
+        "confidence": 1,
+        "releaseDate": "2026-12-01",
+        "userScore": 8.7,
+        "userReviewCount": 49
+      },
+      "titleZhSource": "steam",
+      "playtime": null
     },
     {
       "productId": "9N9097G0XZMB",
@@ -14716,31 +14677,6 @@
       "xboxSeries": true,
       "metacritic": null,
       "titleZhSource": "steam",
-      "playtime": null
-    },
-    {
-      "productId": "9MXHL3TT792F",
-      "playAnywhere": true,
-      "title": "KILL IT WITH FIRE! 2",
-      "developer": "Casey Donnellan Games LLC",
-      "publisher": "tinyBuild",
-      "shortDescription": "Embark on an epic co-op spider-hunting crusade! It's time to KILL IT WITH FIRE!",
-      "categories": [
-        "Action & adventure"
-      ],
-      "releaseDate": "2025-11-25T15:00:00.0000000Z",
-      "image": "https://store-images.s-microsoft.com/image/apps.30617.13889690924508162.9345444b-8806-473d-9690-5adb9e55317b.5183b21d-d24d-4cbe-9aa6-4c16e0033151",
-      "storeUrl": "https://www.xbox.com/en-us/games/store/_/9MXHL3TT792F",
-      "titleZh": null,
-      "shortDescriptionZh": "参与一场史诗级的合作猎蛛圣战！再一次燃烧吧，小蜘蛛！",
-      "platforms": [
-        "console",
-        "pc"
-      ],
-      "xboxOne": false,
-      "xboxSeries": true,
-      "metacritic": null,
-      "titleZhSource": null,
       "playtime": null
     },
     {
@@ -17329,48 +17265,6 @@
       }
     },
     {
-      "productId": "9P88K6NQW12H",
-      "playAnywhere": true,
-      "title": "Moving Out 2",
-      "developer": "SMG Studio & DEVM Games",
-      "publisher": "Team17",
-      "shortDescription": "Moving Out is back and wackier than ever, and now with ONLINE PLAY! Return to Packmore and use your moving skills across brand new dimensions and some old favourites. Help rebuild Smooth Moves and become an all-star F.A.R.T. (Furniture Arrangement & Relocation Technician)!",
-      "categories": [
-        "Family & kids",
-        "Strategy"
-      ],
-      "releaseDate": "2023-08-14T16:00:00.0000000Z",
-      "image": "https://store-images.s-microsoft.com/image/apps.52583.14092419520193072.64e53d99-3172-4ca7-856b-dd313b69b944.e83589b5-de0e-470f-80a6-21ea4709fe39",
-      "storeUrl": "https://www.xbox.com/en-us/games/store/_/9P88K6NQW12H",
-      "titleZh": "胡闹搬家2",
-      "shortDescriptionZh": "《Moving Out》回来了，并且比之前更古怪，现在还有在线游玩模式！回到 Packmore 利用您的搬家技术在全新的维度与一些旧爱中穿梭。协助重建 Smooth Moves 并成为 F.A.R.T. (家具规划与搬家师傅) 的明星员工！",
-      "platforms": [
-        "console",
-        "pc"
-      ],
-      "xboxOne": true,
-      "xboxSeries": true,
-      "metacritic": {
-        "score": 80,
-        "title": "Moving Out 2",
-        "url": "https://www.metacritic.com/game/moving-out-2/",
-        "mustPlay": false,
-        "genres": [
-          "Virtual Career"
-        ],
-        "confidence": 1,
-        "releaseDate": "2023-08-15",
-        "userScore": 7,
-        "userReviewCount": 41
-      },
-      "titleZhSource": "wikidata",
-      "playtime": {
-        "main": 11,
-        "extra": 13.1,
-        "complete": 23.4
-      }
-    },
-    {
       "productId": "9NDJLXD2X2DM",
       "playAnywhere": true,
       "title": "My Friend Peppa Pig",
@@ -17489,7 +17383,7 @@
     },
     {
       "productId": "9P8SQQJ5T94B",
-      "playAnywhere": false,
+      "playAnywhere": true,
       "title": "NARAKA: BLADEPOINT",
       "developer": null,
       "publisher": "NetEase",
@@ -22428,7 +22322,7 @@
         "Multi-player Online Battle Arena"
       ],
       "releaseDate": "9998-12-30T00:00:00.0000000Z",
-      "image": "https://store-images.s-microsoft.com/image/apps.62277.14402893629943553.6e6c7d04-2186-4859-a2b8-45f1f1799a2e.8d2666eb-bd71-4d2b-be65-e0c1ace35c98",
+      "image": "https://store-images.s-microsoft.com/image/apps.966.14402893629943553.e9132a0c-f925-4165-99e5-45bb886763c2.742424a3-a953-4fda-90de-5989f30a3518",
       "storeUrl": "https://www.xbox.com/en-us/games/store/_/9NV8W1KJSQLL",
       "titleZh": "神之浩劫2",
       "shortDescriptionZh": "此游戏是在制品。 可能会随时间更改，亦可能会作为最终产品发布。 请仅在您熟悉此未完成游戏的当前状态下购买。 \n\n《神之浩劫2》由Unreal Engine 5打造，在这款传奇第三人称动作MOBA续作中，玩家将化身为神，并掀起战争的狂澜。如果你热衷于激烈的竞争、火爆的动作、技能驱动的战斗、回报满满的团队合作，或者热爱神话传说，那么你就能明白为什么超过4千万玩家都喜爱《神之浩劫》",
@@ -23038,48 +22932,6 @@
         "main": 4,
         "extra": 6.1,
         "complete": 9.1
-      }
-    },
-    {
-      "productId": "9MT19Q3CRMQZ",
-      "playAnywhere": true,
-      "title": "Star Trucker",
-      "developer": "Monster and Monster",
-      "publisher": "Raw Fury",
-      "shortDescription": "Haul cargo, trade salvage and keep your space suit close as you search for fame and fortune among the stars in a game that puts an interstellar twist on the truck sim genre. ",
-      "categories": [
-        "Simulation",
-        "Racing & flying"
-      ],
-      "releaseDate": "2024-09-03T14:00:00.0000000Z",
-      "image": "https://store-images.s-microsoft.com/image/apps.44532.13821700683757810.93b2f721-fab5-4d3d-b441-a854a8efa421.7556908b-9456-422f-8836-10c24c5e5e2d",
-      "storeUrl": "https://www.xbox.com/en-us/games/store/_/9MT19Q3CRMQZ",
-      "titleZh": "星际卡车司机",
-      "shortDescriptionZh": "这款游戏在卡车模拟类型中融合星际元素，你将拖运货物，交换打捞来的货品，在星辰之间追寻名与利，只是时刻都要做好穿上宇航服的准备。 ",
-      "platforms": [
-        "console",
-        "pc"
-      ],
-      "xboxOne": false,
-      "xboxSeries": true,
-      "metacritic": {
-        "score": 73,
-        "title": "Star Trucker",
-        "url": "https://www.metacritic.com/game/star-trucker/",
-        "mustPlay": false,
-        "genres": [
-          "Space Sim"
-        ],
-        "confidence": 1,
-        "releaseDate": "2024-09-03",
-        "userScore": 6.5,
-        "userReviewCount": 35
-      },
-      "titleZhSource": "wikidata",
-      "playtime": {
-        "main": 22.9,
-        "extra": 31.5,
-        "complete": 34.1
       }
     },
     {
@@ -23891,7 +23743,7 @@
       "playAnywhere": true,
       "title": "Subnautica 2 (Game Preview)",
       "developer": "Unknown Worlds Entertainment, Inc.",
-      "publisher": "Unknown Worlds Entertainment, Inc.",
+      "publisher": "Unknown Worlds Entertainment, Inc. & KRAFTON, Inc.",
       "shortDescription": "Subnautica 2 is an underwater survival adventure set on an all-new alien world, developed by Unknown Worlds. Play alone or with friends in 4-player co-op. Adapt to survive by building custom bases and crafting tools. Explore the unknown to uncover the mysteries hidden within the depths.",
       "categories": [
         "Action & adventure",
@@ -25917,6 +25769,48 @@
       }
     },
     {
+      "productId": "9NR13RF1V2WV",
+      "playAnywhere": true,
+      "title": "The Outlast Trials",
+      "developer": "Red Barrels",
+      "publisher": "Red Barrels - Montreal",
+      "shortDescription": "Red Barrels invites you to experience mind-numbing terror, this time with friends. Whether you go through the trials alone or in teams, if you survive long enough and complete the therapy, Murkoff will happily let you leave… but will you be the same?",
+      "categories": [
+        "Action & adventure",
+        "Other"
+      ],
+      "releaseDate": "2024-03-05T15:00:00.0000000Z",
+      "image": "https://store-images.s-microsoft.com/image/apps.39196.13759164993259851.afe3e81c-3f73-456d-8531-4dcf681989bc.32da26ec-0ccb-4a9d-a041-1eb79584da9c",
+      "storeUrl": "https://www.xbox.com/en-us/games/store/_/9NR13RF1V2WV",
+      "titleZh": "逃生：试炼",
+      "shortDescriptionZh": "Red Barrels invites you to experience mind-numbing terror, this time with friends. Whether you go through the trials alone or in teams, if you survive long enough and complete the therapy, Murkoff will happily let you leave… but will you be the same?",
+      "platforms": [
+        "console",
+        "pc"
+      ],
+      "xboxOne": true,
+      "xboxSeries": true,
+      "metacritic": {
+        "score": 75,
+        "title": "The Outlast Trials",
+        "url": "https://www.metacritic.com/game/the-outlast-trials/",
+        "mustPlay": false,
+        "genres": [
+          "Survival"
+        ],
+        "confidence": 1,
+        "releaseDate": "2024-03-05",
+        "userScore": 7.6,
+        "userReviewCount": 326
+      },
+      "titleZhSource": "wikidata",
+      "playtime": {
+        "main": 13.5,
+        "extra": 34.9,
+        "complete": 80.6
+      }
+    },
+    {
       "productId": "9N072VV7MFK7",
       "playAnywhere": true,
       "title": "The Planet Crafter",
@@ -27295,50 +27189,6 @@
         "main": 8.6,
         "extra": 16,
         "complete": 37.9
-      }
-    },
-    {
-      "productId": "9NZG72SH3H4W",
-      "playAnywhere": true,
-      "title": "Totally Reliable Delivery Service",
-      "developer": "We’re Five Games",
-      "publisher": "Infogrames, Atari",
-      "shortDescription": "Buckle up your back brace and fire up the delivery truck, it's time to deliver! Join up to three of your friends and haphazardly get the job done in an interactive sandbox world. Delivery attempted, that's a Totally Reliable Delivery Service guarantee!",
-      "categories": [
-        "Action & adventure",
-        "Other",
-        "Family & kids",
-        "Simulation"
-      ],
-      "releaseDate": "2020-04-01T00:00:00.0000000Z",
-      "image": "https://store-images.s-microsoft.com/image/apps.430.14481391283536320.2e278a9d-b63d-454a-a60e-ac81b25b445c.8b233a61-1f88-4fa2-9b47-4f02bebcd44c",
-      "storeUrl": "https://www.xbox.com/en-us/games/store/_/9NZG72SH3H4W",
-      "titleZh": null,
-      "shortDescriptionZh": "系好你的护腰，发动运货卡车，该交货了！与三个好友一起加入，在交互式沙盒世界中随意完成工作。尝试交货才是Totally Reliable Delivery Service的保证！",
-      "platforms": [
-        "console",
-        "pc"
-      ],
-      "xboxOne": true,
-      "xboxSeries": true,
-      "metacritic": {
-        "score": 64,
-        "title": "Totally Reliable Delivery Service",
-        "url": "https://www.metacritic.com/game/totally-reliable-delivery-service/",
-        "mustPlay": false,
-        "genres": [
-          "Open-World Action"
-        ],
-        "confidence": 1,
-        "releaseDate": "2021-04-01",
-        "userScore": 5.1,
-        "userReviewCount": 49
-      },
-      "titleZhSource": null,
-      "playtime": {
-        "main": 3,
-        "extra": 8.1,
-        "complete": 11.1
       }
     },
     {
@@ -30050,6 +29900,44 @@
       }
     },
     {
+      "productId": "9MWBFDRGH1SW",
+      "playAnywhere": false,
+      "title": "World of Tanks Blitz",
+      "developer": "Wargaming Group Limited",
+      "publisher": "Wargaming Group Limited",
+      "shortDescription": "Tanks, not war: jump into a free-to-play MMO action shooter with over 400 tanks. Enjoy stunning graphics and intuitive touch controls. Engage in 7vs7 battles, strategize with your team to conquer diverse maps. Customize tanks, unlock upgrades, and dive into adrenaline-pumping action!",
+      "categories": [
+        "Strategy",
+        "Shooter",
+        "Multi-player Online Battle Arena"
+      ],
+      "releaseDate": "2026-08-06T11:20:46.4991588Z",
+      "image": "https://store-images.s-microsoft.com/image/apps.50769.13842422706067856.a2e4ff58-0c94-4089-9a21-85a92ec1ce34.b6b7fed1-8cc0-44be-9521-f8c163917684",
+      "storeUrl": "https://www.xbox.com/en-us/games/store/_/9MWBFDRGH1SW",
+      "titleZh": "坦克世界闪电战",
+      "shortDescriptionZh": "在这款免费在线7v7坦克射击游戏，尽情宣泄压力、轰飞敌方炮塔！驾驶数百辆坦克（从博物馆典藏经典到令人疑问\"这真的存在过吗？\"的特殊型号应有尽有），在每场5–7分钟的快节奏混战中感受钢铁狂潮。既可单人作战，也可与好友组队，即使在配置一般的设备上也能畅享流畅爽快的战斗体验！",
+      "platforms": [
+        "pc"
+      ],
+      "xboxOne": false,
+      "xboxSeries": false,
+      "metacritic": {
+        "score": 83,
+        "title": "World of Tanks Blitz",
+        "url": "https://www.metacritic.com/game/world-of-tanks-blitz/",
+        "mustPlay": false,
+        "genres": [
+          "Third Person Shooter"
+        ],
+        "confidence": 1,
+        "releaseDate": "2014-06-27",
+        "userScore": 5.9,
+        "userReviewCount": 161
+      },
+      "titleZhSource": "steam",
+      "playtime": null
+    },
+    {
       "productId": "C57L9GR0HHB7",
       "playAnywhere": false,
       "title": "World of Tanks Modern Armor",
@@ -30061,7 +29949,7 @@
         "Shooter"
       ],
       "releaseDate": "2015-07-28T00:00:00.0000000Z",
-      "image": "https://store-images.s-microsoft.com/image/apps.56441.67082279703731056.6e3bd00c-6996-4fb3-aaff-b5a1ec4229ca.e30bf06c-1657-4b9c-8c20-f83420c09d4e",
+      "image": "https://store-images.s-microsoft.com/image/apps.19735.67082279703731056.9daee218-5840-413c-979e-fb3814f9d4a8.9a8ceeb2-ca49-478e-9a71-7328f22933a5",
       "storeUrl": "https://www.xbox.com/en-us/games/store/_/C57L9GR0HHB7",
       "titleZh": null,
       "shortDescriptionZh": "在World of Tanks Modern Armor中指挥超过1,000辆现代和传奇坦克。在15v15的团队对战中挑战自己的极限。选择冷战模式体验快节奏的现代化战斗，或者在二战模式中体验步步为营、强调战术的严谨战斗。",
@@ -30087,7 +29975,7 @@
         "Shooter"
       ],
       "releaseDate": "2026-05-26T07:00:00.0000000Z",
-      "image": "https://store-images.s-microsoft.com/image/apps.28387.13914660851585642.a21c2c87-a21a-4263-9436-669b54cfa894.7bd00d59-6fb9-4b0a-b3d2-eed534f2e0c1",
+      "image": "https://store-images.s-microsoft.com/image/apps.24293.13914660851585642.c86b5e1a-1876-4f90-9d8d-670a48ce5840.32dbf72a-3ea2-414e-a89e-4025a2257295",
       "storeUrl": "https://www.xbox.com/en-us/games/store/_/9N11JM7F5CXK",
       "titleZh": null,
       "shortDescriptionZh": "World of Tanks: HEAT是一款免费的PvP坦克射击游戏，融合了强大的英雄能力和火爆的团队战斗。驾驶可自定义坦克，施展特工技能，在兼具战术博弈与第一人称射击游戏风格激情的线上战斗中主宰战局。",
@@ -30119,17 +30007,17 @@
       "title": "World of Warships",
       "developer": "Wargaming Group Limited",
       "publisher": "Wargaming Group Limited",
-      "shortDescription": "Build a Fleet—Rule the Sea!\n\nKey Features:\n• Over 800 historical ships recreated in breathtaking, true-to-life detail.\n• Five different ship types—submarines, destroyers, cruisers, battleships, and aircraft carriers—all offering distinct gameplay challenges.\n• Tech Tree with 13 distinct nations and dozens of branches to explore.\n• Epic multiplayer naval battles between massive fleets across a mult",
+      "shortDescription": "World of Warships is a free-to-play naval action game where you command over 800 historical warships in tactical team battles. Choose your ship type, master its strengths, and outplay rivals at sea. Build a fleet and rule the sea! ",
       "categories": [
-        "Multi-player Online Battle Arena",
         "Shooter",
-        "Simulation"
+        "Simulation",
+        "Strategy"
       ],
       "releaseDate": "2017-11-03T18:08:36.1008660Z",
-      "image": "https://store-images.s-microsoft.com/image/apps.24728.13660342589962425.83c35c19-74e3-4695-9f5e-d36d0fcd1705.d32f03d7-3c2e-4a7c-9399-971eb467f09f",
+      "image": "https://store-images.s-microsoft.com/image/apps.57774.13660342589962425.ce7012f1-fb7f-4d27-9e07-5d6fa6db6330.6b684dc4-027f-4466-9134-d4fde6a945fb",
       "storeUrl": "https://www.xbox.com/en-us/games/store/_/9NK9K07FDPJV",
       "titleZh": "战舰世界",
-      "shortDescriptionZh": "Build a Fleet—Rule the Sea!\n\nKey Features:\n• Over 800 historical ships recreated in breathtaking, true-to-life detail.\n• Five different ship types—submarines, destroyers, cruisers, battleships, and aircraft carriers—all offering distinct gameplay challenges.\n• Tech Tree with 13 distinct nations and dozens of branches to explore.\n• Epic multiplayer naval battles between massive fleets across a mult",
+      "shortDescriptionZh": "World of Warships is a free-to-play naval action game where you command over 800 historical warships in tactical team battles. Choose your ship type, master its strengths, and outplay rivals at sea. Build a fleet and rule the sea! ",
       "platforms": [
         "pc"
       ],
@@ -30165,7 +30053,7 @@
         "Strategy"
       ],
       "releaseDate": "2019-08-12T00:00:00.0000000Z",
-      "image": "https://store-images.s-microsoft.com/image/apps.58624.65694988112101034.0e2e9b4c-f10e-4538-ab3d-5efb48eaa044.ebfac970-41f8-4252-a1ae-17d5e1993994",
+      "image": "https://store-images.s-microsoft.com/image/apps.41247.65694988112101034.07455ef8-e87d-42ed-a285-fd70801aa3db.2ae53890-4caa-4e11-865b-b317ed40f6d4",
       "storeUrl": "https://www.xbox.com/en-us/games/store/_/C1ZT6N30L1WH",
       "titleZh": null,
       "shortDescriptionZh": "在《战舰世界：传奇》中体验史诗海军行动，这是一款免费的全球多人在线游戏，指挥历史上最伟大的军舰征服大海！招募传奇指挥官，升级您的战舰，和来自全球的玩家合作或对战，争夺海上霸权。",
@@ -30390,7 +30278,7 @@
         "Action & adventure"
       ],
       "releaseDate": "2025-06-05T22:00:00.0000000Z",
-      "image": "https://store-images.s-microsoft.com/image/apps.62467.13974579424110118.f25d72f8-8c3b-4aa5-9d1f-ec335023c9b3.14b194b5-8632-4c40-bcf7-7082df3db95d",
+      "image": "https://store-images.s-microsoft.com/image/apps.23769.13974579424110118.9658d679-e688-455a-8db9-b3d7b8df8238.fb2839db-7448-4e09-9b0a-e71a2b055607",
       "storeUrl": "https://www.xbox.com/en-us/games/store/_/9N4X0WFZ2STM",
       "titleZh": "绝区零",
       "shortDescriptionZh": "踏上一段后末世冒险，探索危机四伏的空洞及文明最后一座灯塔背后的谜团。",

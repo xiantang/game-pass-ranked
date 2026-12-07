@@ -1,7 +1,7 @@
 {
   "service": "psplus",
   "market": "SG",
-  "fetchedAt": "2026-11-30T10:59:21.835Z",
+  "fetchedAt": "2026-12-07T10:57:17.207Z",
   "games": [
     {
       "productId": "10007645",
@@ -813,8 +813,8 @@
       "categories": [
         "ROLE_PLAYING_GAMES"
       ],
-      "releaseDate": "2023-03-22T16:00:00Z",
-      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202209/0107/qiiQyVfE5FrUO1loLJZkn7t7.png",
+      "releaseDate": "2023-03-23T16:00:00Z",
+      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202209/0107/w3plTnuSWMWg5jJbIUe6UMLW.png",
       "storeUrl": "https://store.playstation.com/en-sg/concept/10005432",
       "ps4": true,
       "ps5": true,
@@ -1904,9 +1904,8 @@
       "storeUrl": "https://store.playstation.com/en-sg/concept/201061",
       "ps4": true,
       "ps5": true,
-      "tier": 1,
+      "tier": 2,
       "lists": [
-        "monthly",
         "catalog"
       ],
       "titleZh": null
@@ -2380,6 +2379,27 @@
         "classics"
       ],
       "titleZh": "DOOM II"
+    },
+    {
+      "productId": "217012",
+      "title": "DRAGON BALL XENOVERSE 2",
+      "developer": null,
+      "publisher": null,
+      "categories": [
+        "FIGHTING",
+        "CASUAL",
+        "ACTION"
+      ],
+      "releaseDate": "2024-05-22T16:00:00Z",
+      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202312/2115/0911969d59ca99819b42c35f28287e472fbd30f6952342cc.png",
+      "storeUrl": "https://store.playstation.com/en-sg/concept/217012",
+      "ps4": true,
+      "ps5": true,
+      "tier": 1,
+      "lists": [
+        "monthly"
+      ],
+      "titleZh": "七龙珠 异战2"
     },
     {
       "productId": "10010018",
@@ -2940,7 +2960,7 @@
         "ROLE_PLAYING_GAMES"
       ],
       "releaseDate": "2026-09-15T16:00:00Z",
-      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202608/1214/4240708e955c460e92bcaa1f453f1e50567f29fce6636431.png",
+      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202611/1116/eb7806f0341cd0766af0edcf3c957dbbfa4b15f43d86c9cc.png",
       "storeUrl": "https://store.playstation.com/en-sg/concept/232248",
       "ps4": true,
       "ps5": true,
@@ -3794,8 +3814,9 @@
       "storeUrl": "https://store.playstation.com/en-sg/concept/231096",
       "ps4": true,
       "ps5": true,
-      "tier": 2,
+      "tier": 1,
       "lists": [
+        "monthly",
         "catalog"
       ],
       "titleZh": null
@@ -5408,25 +5429,6 @@
         "catalog"
       ],
       "titleZh": null
-    },
-    {
-      "productId": "10012399",
-      "title": "Monster Train 2",
-      "developer": null,
-      "publisher": null,
-      "categories": [
-        "STRATEGY"
-      ],
-      "releaseDate": "2025-05-21T14:00:00Z",
-      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202502/1815/3ea7456f6925d14bd479d7b9bd251be1575e0e5fc37ad88d.png",
-      "storeUrl": "https://store.playstation.com/en-sg/concept/10012399",
-      "ps4": false,
-      "ps5": true,
-      "tier": 1,
-      "lists": [
-        "monthly"
-      ],
-      "titleZh": "《怪物火车2》"
     },
     {
       "productId": "10000346",
@@ -7199,9 +7201,8 @@
       "storeUrl": "https://store.playstation.com/en-sg/concept/10001738",
       "ps4": true,
       "ps5": false,
-      "tier": 1,
+      "tier": 2,
       "lists": [
-        "monthly",
         "catalog"
       ],
       "titleZh": null
@@ -9154,25 +9155,6 @@
       "titleZh": "TOMB RAIDER DEFINITIVE EDITION 制品版"
     },
     {
-      "productId": "10009064",
-      "title": "Tomb Raider IV-VI Remastered",
-      "developer": null,
-      "publisher": null,
-      "categories": [
-        "ACTION"
-      ],
-      "releaseDate": "2025-12-10T16:00:00Z",
-      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202409/1221/c785b0366d8f84a18dd17a0d046fdee92ccd6195d79c81a1.png",
-      "storeUrl": "https://store.playstation.com/en-sg/concept/10009064",
-      "ps4": true,
-      "ps5": true,
-      "tier": 1,
-      "lists": [
-        "monthly"
-      ],
-      "titleZh": null
-    },
-    {
       "productId": "10013616",
       "title": "Tomb Raider: Anniversary",
       "developer": null,
@@ -9209,6 +9191,25 @@
         "classics"
       ],
       "titleZh": null
+    },
+    {
+      "productId": "10009018",
+      "title": "Tony Hawk's™ Pro Skater™ 3 + 4 - Cross-Gen Edition",
+      "developer": null,
+      "publisher": null,
+      "categories": [
+        "SPORTS"
+      ],
+      "releaseDate": "2025-07-07T16:00:00Z",
+      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202502/2100/90881f77d349bee47f6629b340a2b722925975e587c26bd4.png",
+      "storeUrl": "https://store.playstation.com/en-sg/concept/10009018",
+      "ps4": true,
+      "ps5": true,
+      "tier": 1,
+      "lists": [
+        "monthly"
+      ],
+      "titleZh": "《Tony Hawk's™ Pro Skater™ 3+4》- 跨世代版"
     },
     {
       "productId": "10000393",
@@ -10211,7 +10212,7 @@
       "categories": [
         "STRATEGY"
       ],
-      "releaseDate": "2025-07-24T09:00:00Z",
+      "releaseDate": "2022-05-22T18:00:00Z",
       "image": "https://image.api.playstation.com/vulcan/ap/rnd/202204/2814/1EyzC0GmUPfAM0hil6CVcnLf.png",
       "storeUrl": "https://store.playstation.com/en-sg/concept/10004900",
       "ps4": true,

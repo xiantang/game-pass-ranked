@@ -13012,5 +13012,89 @@
     ],
     "mustPlay": false,
     "confidence": 1
+  },
+  "arc raiders": {
+    "title": "ARC Raiders",
+    "slug": "arc-raiders",
+    "score": 86,
+    "url": "https://www.metacritic.com/game/arc-raiders/",
+    "releaseDate": "2025-10-30",
+    "genres": [
+      "Tactical Third Person Shooter"
+    ],
+    "mustPlay": false,
+    "confidence": 1
+  },
+  "dumpster gang": {
+    "title": "Dumpster Gang",
+    "slug": "dumpster-gang",
+    "score": null,
+    "url": "https://www.metacritic.com/game/dumpster-gang/",
+    "releaseDate": "2026-12-03",
+    "genres": [
+      "Simulation"
+    ],
+    "mustPlay": false,
+    "confidence": 1
+  },
+  "freestyle football 2": {
+    "title": "FreeStyle Football 2",
+    "slug": "freestyle-football-2",
+    "score": null,
+    "url": "https://www.metacritic.com/game/freestyle-football-2/",
+    "releaseDate": "2026-12-03",
+    "genres": [
+      "Soccer"
+    ],
+    "mustPlay": false,
+    "confidence": 1
+  },
+  "the outlast trials": {
+    "title": "The Outlast Trials",
+    "slug": "the-outlast-trials",
+    "score": 75,
+    "url": "https://www.metacritic.com/game/the-outlast-trials/",
+    "releaseDate": "2024-03-05",
+    "genres": [
+      "Survival"
+    ],
+    "mustPlay": false,
+    "confidence": 1
+  },
+  "hela of mice and magic": {
+    "title": "Hela: of Mice & Magic",
+    "slug": "hela-of-mice-and-magic",
+    "score": 76,
+    "url": "https://www.metacritic.com/game/hela-of-mice-and-magic/",
+    "releaseDate": "2026-12-01",
+    "genres": [
+      "Open-World Action"
+    ],
+    "mustPlay": false,
+    "confidence": 1
+  },
+  "a game about digging a hole together": {
+    "title": "A Game About Digging A Hole Together",
+    "slug": "a-game-about-digging-a-hole-together",
+    "score": null,
+    "url": "https://www.metacritic.com/game/a-game-about-digging-a-hole-together/",
+    "releaseDate": "2026-12-04",
+    "genres": [
+      "Simulation"
+    ],
+    "mustPlay": false,
+    "confidence": 1
+  },
+  "world of tanks blitz": {
+    "title": "World of Tanks Blitz",
+    "slug": "world-of-tanks-blitz",
+    "score": 83,
+    "url": "https://www.metacritic.com/game/world-of-tanks-blitz/",
+    "releaseDate": "2014-06-27",
+    "genres": [
+      "Third Person Shooter"
+    ],
+    "mustPlay": false,
+    "confidence": 1
   }
 }
